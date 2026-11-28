@@ -1,11 +1,11 @@
 {
   "procedure": "refresh-catalogue",
-  "refreshedAt": "2026-11-27T12:40:49.099Z",
+  "refreshedAt": "2026-11-28T13:11:37.790Z",
   "sourceHeads": {
     "etalii-adp/etalii.adp.ide.eclipse": "59d855d9f4cd390659fe52746ed29d48309b285f",
     "etalii-adp/etalii.adp.ide.intellij": "06f4c08d19bfcb5a736ff21f5b59f1eda15353b9",
     "etalii-adp/etalii.adp.ide.standalone": "834b1e81658ec803e682b8f6136176b1cc9938ce",
-    "etalii-adp/etalii.adp.ide.vscode": "90e6b6f754899cb5fbd845a819c233ee3e1b6282"
+    "etalii-adp/etalii.adp.ide.vscode": "85103526453e0d59d7daa1068ab81f0b4047bbfb"
   },
   "releases": {
     "etalii-adp/etalii.adp.ide.eclipse": null,
@@ -18,8 +18,8 @@
       "commit": "834b1e81658ec803e682b8f6136176b1cc9938ce"
     },
     "etalii-adp/etalii.adp.ide.vscode": {
-      "tag": "v0.2.5",
-      "commit": "06b4bc774fc7dc42d6579ad4ec016b8a196e41c5"
+      "tag": "v0.2.7",
+      "commit": "85103526453e0d59d7daa1068ab81f0b4047bbfb"
     }
   },
   "config": {
