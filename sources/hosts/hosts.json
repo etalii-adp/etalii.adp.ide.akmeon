@@ -40,12 +40,12 @@
       "usableTools": 9,
       "toolsInProgress": 12,
       "latestRelease": {
-        "tag": "v0.2.5",
-        "commit": "06b4bc774fc7dc42d6579ad4ec016b8a196e41c5"
+        "tag": "v0.2.7",
+        "commit": "85103526453e0d59d7daa1068ab81f0b4047bbfb"
       },
-      "developHead": "90e6b6f754899cb5fbd845a819c233ee3e1b6282"
+      "developHead": "85103526453e0d59d7daa1068ab81f0b4047bbfb"
     },
-    "link": "https://github.com/etalii-adp/etalii.adp.ide.vscode/releases/tag/v0.2.5"
+    "link": "https://github.com/etalii-adp/etalii.adp.ide.vscode/releases/tag/v0.2.7"
   },
   {
     "host": "eclipse",
