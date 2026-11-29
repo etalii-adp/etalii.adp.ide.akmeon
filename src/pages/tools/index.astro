@@ -7,9 +7,8 @@ import CatalogueFilter from '../../components/catalogue/CatalogueFilter.astro';
 import { catalogue } from '../../components/catalogue/data';
 import ToolList from '../../components/catalogue/ToolList.astro';
 import IdeasList from '../../components/catalogue/IdeasList.astro';
-import SourceList from '../../components/catalogue/SourceList.astro';
 
-const { tools, ideas, focusAreas, sources } = await catalogue();
+const { tools, ideas, focusAreas } = await catalogue();
 const groups = focusAreas.map((area) => ({ id: `focus-${area.slug}`, focus: area.slug, name: area.name, tools: tools.filter((tool) => tool.focusAreas.includes(area.slug)) }));
 const known = new Set(focusAreas.map((area) => area.slug));
 const others = tools.filter((tool) => !tool.focusAreas.some((slug) => known.has(slug)));
@@ -44,7 +43,6 @@ if (others.length > 0) groups.push({ id: 'other-tools', focus: '', name: 'Other 
 
 	<IdeasList ideas={ideas} focusAreas={focusAreas} />
 
-	<SourceList sources={sources} compact />
 </StarlightPage>
 
 <style is:global>

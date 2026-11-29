@@ -1,13 +1,13 @@
 ---
 // One page per tool (FR-003 to FR-009, FR-012, FR-015), in the order of contracts/site-addresses.md § A tool
-// page. Every git source is named in an adp:source meta for spec 004's source-record check.
+// page. Every git source is named in an adp:source meta for spec 004's source-record check; the page itself shows
+// no list of commits or Notion rows (Peter, 2026-11-29).
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { agentGuides } from '../../data/agent-guides';
 import { exampleExports } from '../../data/example-exports';
 import AvailabilityTable from './AvailabilityTable.astro';
 import { bestState, filterHref, isUsable, showsScreenshots } from './data';
 import ScreenshotFigure from './ScreenshotFigure.astro';
-import SourceList from './SourceList.astro';
 import TableScroll from './TableScroll.astro';
 import type { Tool, FocusArea } from '../../lib/catalogue/types';
 
@@ -42,7 +42,6 @@ const headings = [
 	...(exports.length > 0 ? [{ depth: 2, slug: 'example-exports', text: 'Example exports' }] : []),
 	{ depth: 2, slug: 'background', text: 'Background' },
 	{ depth: 2, slug: 'focus-areas', text: 'Focus areas' },
-	{ depth: 2, slug: 'sources', text: 'Sources' },
 ];
 ---
 
@@ -204,11 +203,6 @@ const headings = [
 				<p>Not in a focus area yet.</p>
 			)
 		}
-	</section>
-
-	<section aria-labelledby="sources">
-		<h2 id="sources">Sources</h2>
-		<SourceList sources={tool.sources} />
 	</section>
 </StarlightPage>
 

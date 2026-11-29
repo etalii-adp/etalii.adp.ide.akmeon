@@ -69,8 +69,8 @@ export function check(options: AssembleOptions & { dist?: string } = {}): CheckR
 			fail(page, `no page for the tool ${tool.origin}`);
 			continue;
 		}
-		// 1. Sources and adp:source metas.
-		if (!/<ul class="adp-sources[^"]*">\s*<li/.test(content)) fail(page, 'has no Sources list');
+		// 1. adp:source metas, and no list of commits or Notion rows on the page (Peter, 2026-11-29).
+		if (/<ul class="adp-sources[^"]*">/.test(content) || /<h2 id="sources">/.test(content)) fail(page, 'shows a Sources list of commits or Notion rows');
 		const metas = [...content.matchAll(/<meta name="adp:source" content="([^"]+)"/g)].map((match) => match[1]);
 		const git = tool.sources.filter((record) => record.kind === 'git');
 		if (metas.length < git.length || (git.length > 0 && metas.length === 0)) fail(page, `has ${metas.length} adp:source metas for ${git.length} git sources`);
