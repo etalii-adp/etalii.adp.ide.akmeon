@@ -312,7 +312,7 @@ test.describe('tool page', () => {
 	});
 
 	for (const tool of catalogue.tools) {
-		test(`${tool.origin} says what it is for, shows its screenshots and names its sources`, async ({ browser }) => {
+		test(`${tool.origin} says what it is for, shows its screenshots and lists no commits`, async ({ browser }) => {
 			const context = await browser.newContext({ javaScriptEnabled: false });
 			const page = await context.newPage();
 			await page.goto(`/adp/tools/${tool.origin}/`);
@@ -359,16 +359,11 @@ test.describe('tool page', () => {
 			await expect(focus).toHaveCount(tool.focusAreas.length);
 			for (const slug of tool.focusAreas) await expect(page.locator(`a[href="/adp/tools/?focus=${slug}"]`).first()).toBeAttached();
 
-			// FR-009: one entry per source record, and the adp:source metas of spec 004's site-integration contract.
-			const sources = page.locator('ul.adp-sources li');
+			// No list of commits or Notion rows on the page (Peter, 2026-11-29); the adp:source metas of spec 004's
+			// site-integration contract stay.
+			await expect(page.locator('ul.adp-sources')).toHaveCount(0);
+			await expect(page.locator('h2#sources')).toHaveCount(0);
 			const git = tool.sources.filter((record) => record.kind === 'git');
-			const notion = tool.sources.filter((record) => record.kind === 'notion');
-			await expect(sources).toHaveCount(tool.sources.length);
-			for (const record of git) {
-				const link = page.locator(`ul.adp-sources a[href="https://github.com/${record.repository}/blob/${record.revision}/${record.path}"]`);
-				await expect(link.first()).toHaveText(`${record.repository}@${record.revision.slice(0, 7)}`);
-			}
-			for (const record of notion) await expect(page.locator('ul.adp-sources')).toContainText(`Notion, edited ${record.revision.slice(0, 10)}`);
 			const metas = await page.locator('meta[name="adp:source"]').evaluateAll((elements) => elements.map((meta) => meta.getAttribute('content')));
 			expect(metas.sort()).toEqual(git.map((record) => `${record.repository}@${record.revision}:${record.path}`).sort());
 			await expect(page.locator('meta[name="adp:sourced"]')).toHaveAttribute('content', 'true');

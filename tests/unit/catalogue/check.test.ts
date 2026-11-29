@@ -24,7 +24,7 @@ function run(pages: Pages = {}, files: Record<string, Buffer> = {}, overrides: R
 			.filter((record) => record.kind === 'git')
 			.map((record) => `<meta name="adp:source" content="${record.repository}@${record.revision}:${record.path}">`)
 			.join('');
-		write(`/adp/tools/${tool.origin}/`, page(metas, '<ul class="adp-sources"><li>source</li></ul>'));
+		write(`/adp/tools/${tool.origin}/`, page(metas, '<p>tool</p>'));
 	}
 	write('/adp/tools/', page('', '<a href="/adp/tools/wardley/map/">Wardley map</a>'));
 	for (const [address, html] of Object.entries(pages)) write(address, html);
@@ -39,7 +39,7 @@ function page(head: string, main: string): string {
 	return `<!doctype html><html><head>${head}</head><body><header><img src="/adp/logo.svg" alt=""></header><main>${main}</main></body></html>`;
 }
 
-const sources = '<ul class="adp-sources"><li>source</li></ul>';
+const sources = '<p>tool</p>';
 const wardleyMetas = () =>
 	assembleCatalogue(fixtureOptions())
 		.tools.find((tool) => tool.origin === 'wardley/map')!
@@ -51,9 +51,9 @@ test('a correct build passes', () => {
 	assert.equal(run(), '');
 });
 
-test('1. a tool page needs its sources and adp:source metas that match a lock', () => {
+test('1. a tool page needs adp:source metas that match a lock, and shows no list of commits or Notion rows', () => {
 	assert.match(run({ '/adp/tools/wardley/map/': page('', sources) }), /wardley.*adp:source metas/);
-	assert.match(run({ '/adp/tools/wardley/map/': page(wardleyMetas(), '<p>no list</p>') }), /no Sources list/);
+	assert.match(run({ '/adp/tools/wardley/map/': page(wardleyMetas(), '<h2 id="sources">Sources</h2><ul class="adp-sources"><li>source</li></ul>') }), /shows a Sources list/);
 	const stale = `<meta name="adp:source" content="etalii-adp/etalii.adp.ide.standalone@${'0'.repeat(40)}:docs/tools.md">`;
 	assert.match(run({ '/adp/tools/wardley/map/': page(wardleyMetas() + stale, sources) }), /matches no lock entry/);
 });
