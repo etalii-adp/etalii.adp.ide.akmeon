@@ -8,12 +8,12 @@
       "usableTools": 33,
       "toolsInProgress": 39,
       "latestRelease": {
-        "tag": "v0.1.3967-alpha",
-        "commit": "834b1e81658ec803e682b8f6136176b1cc9938ce"
+        "tag": "v0.1.3968-alpha",
+        "commit": "f4a034960687141ae6633b9607941ac4907b79d8"
       },
-      "developHead": "834b1e81658ec803e682b8f6136176b1cc9938ce"
+      "developHead": "f4a034960687141ae6633b9607941ac4907b79d8"
     },
-    "link": "https://github.com/etalii-adp/etalii.adp.ide.standalone/releases/tag/v0.1.3967-alpha"
+    "link": "https://github.com/etalii-adp/etalii.adp.ide.standalone/releases/tag/v0.1.3968-alpha"
   },
   {
     "host": "intellij",
@@ -43,7 +43,7 @@
         "tag": "v0.2.7",
         "commit": "85103526453e0d59d7daa1068ab81f0b4047bbfb"
       },
-      "developHead": "85103526453e0d59d7daa1068ab81f0b4047bbfb"
+      "developHead": "ae3b381707888925abd61971948e278a77fa232f"
     },
     "link": "https://github.com/etalii-adp/etalii.adp.ide.vscode/releases/tag/v0.2.7"
   },
