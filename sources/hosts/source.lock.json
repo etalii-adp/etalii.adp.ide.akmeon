@@ -1,11 +1,11 @@
 {
   "procedure": "refresh-hosts",
-  "refreshedAt": "2026-11-28T13:11:47.114Z",
+  "refreshedAt": "2026-12-01T02:28:32.979Z",
   "sourceHeads": {
     "etalii-adp/etalii.adp.ide.eclipse": "59d855d9f4cd390659fe52746ed29d48309b285f",
     "etalii-adp/etalii.adp.ide.intellij": "06f4c08d19bfcb5a736ff21f5b59f1eda15353b9",
-    "etalii-adp/etalii.adp.ide.standalone": "834b1e81658ec803e682b8f6136176b1cc9938ce",
-    "etalii-adp/etalii.adp.ide.vscode": "85103526453e0d59d7daa1068ab81f0b4047bbfb"
+    "etalii-adp/etalii.adp.ide.standalone": "f4a034960687141ae6633b9607941ac4907b79d8",
+    "etalii-adp/etalii.adp.ide.vscode": "ae3b381707888925abd61971948e278a77fa232f"
   },
   "releases": {
     "etalii-adp/etalii.adp.ide.eclipse": null,
@@ -14,8 +14,8 @@
       "commit": "ca25447faa5c6ffdb79dbbc1d288edc05b1a632f"
     },
     "etalii-adp/etalii.adp.ide.standalone": {
-      "tag": "v0.1.3967-alpha",
-      "commit": "834b1e81658ec803e682b8f6136176b1cc9938ce"
+      "tag": "v0.1.3968-alpha",
+      "commit": "f4a034960687141ae6633b9607941ac4907b79d8"
     },
     "etalii-adp/etalii.adp.ide.vscode": {
       "tag": "v0.2.7",
@@ -49,7 +49,7 @@
   "derived": [
     {
       "path": "hosts.json",
-      "sha256": "bd082bc457c413d1287785fd25b0f635ca082ad6dc629345e4f8b1d6f3a322a6"
+      "sha256": "b66af55c317ecdd1d6224ac0816577ad56ad923752764f543052a6c455cb05fd"
     }
   ],
   "withdrawn": []
