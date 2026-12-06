@@ -7,7 +7,7 @@
     "kind": "git",
     "repository": "etalii-adp/etalii.adp",
     "path": "specifications/ded",
-    "revision": "ddb0daafc988df3e8df71939af2e9e09edc81a2f",
+    "revision": "838cc53f8fda80243552ceedadb64dfb22081d29",
     "licence": "Apache-2.0",
     "copyright": "Copyright © Peter Vrenken 2026"
   },
@@ -15,14 +15,14 @@
     {
       "name": "DED-specification.md",
       "role": "prose",
-      "sha256": "4713023a6b50d3b976d6eef7bb9858175fa0fc07d81de7fdfc728842a89bef6d",
-      "size": 12910
+      "sha256": "e4a32e38fb70bd5a538d9929a5e2e26b7b87fe283ca048e87a3ca959a07218b3",
+      "size": 13059
     },
     {
       "name": "ded.schema.json",
       "role": "schema",
-      "sha256": "54ec008a2333ca7f29c9bb925db1296383992232f01e0959a8a15dba858a5703",
-      "size": 2033
+      "sha256": "22c016c36c8f284f50b32eeb92bc441772a6398f2f5e8f2d79648e2aefc16587",
+      "size": 2029
     },
     {
       "name": "library.ded",
@@ -43,5 +43,5 @@
       "size": 1691
     }
   ],
-  "retrieved": "2026-11-29T02:11:25Z"
+  "retrieved": "2026-12-06T22:00:28Z"
 }

@@ -7,7 +7,7 @@
     "kind": "git",
     "repository": "etalii-adp/etalii.adp",
     "path": "specifications/atd",
-    "revision": "ddb0daafc988df3e8df71939af2e9e09edc81a2f",
+    "revision": "838cc53f8fda80243552ceedadb64dfb22081d29",
     "licence": "Apache-2.0",
     "copyright": "Copyright © Peter Vrenken 2026"
   },
@@ -21,14 +21,14 @@
     {
       "name": "ATD-specification.md",
       "role": "prose",
-      "sha256": "fa64d6c64209b83c56951b41e5a3297400bd4466dd204a431861ec3ad5a15285",
-      "size": 404509
+      "sha256": "470830f40dc71a542116cf85208a2894b9011e4ed1158efa0287e08041be5989",
+      "size": 404721
     },
     {
       "name": "atd.schema.json",
       "role": "schema",
-      "sha256": "17cc4f01094bd99be3831e42270c873a0684046ae5b5818a0976f814a98a6709",
-      "size": 140000
+      "sha256": "f87480404dc65d8b9faadbe9b24dbe7a65f02cd5a4b4615de7a2c72513d77232",
+      "size": 139720
     },
     {
       "name": "binding-blocks.atd",
@@ -103,5 +103,5 @@
       "size": 1344
     }
   ],
-  "retrieved": "2026-11-29T02:11:26Z"
+  "retrieved": "2026-12-06T22:00:29Z"
 }

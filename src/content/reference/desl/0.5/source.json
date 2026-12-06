@@ -7,7 +7,7 @@
     "kind": "git",
     "repository": "etalii-adp/etalii.adp",
     "path": "specifications/desl",
-    "revision": "ddb0daafc988df3e8df71939af2e9e09edc81a2f",
+    "revision": "838cc53f8fda80243552ceedadb64dfb22081d29",
     "licence": "Apache-2.0",
     "copyright": "Copyright © Peter Vrenken 2026"
   },
@@ -15,38 +15,38 @@
     {
       "name": "DESL-specification.md",
       "role": "prose",
-      "sha256": "48311fb3adf472e36d8f13ffdb1852cc5ed6ddeb4b6de9cc573b54961aa94af2",
-      "size": 84270
+      "sha256": "8a0997fae2945e1cc9c94d34807ac1973ecd84d0af1bc5f58737fc235c9553c9",
+      "size": 84530
     },
     {
       "name": "desl.schema.json",
       "role": "schema",
-      "sha256": "779203996d113b8701956c05b4cbc623fdab5af579b767c5e0800870fb2ea32e",
-      "size": 63404
+      "sha256": "76f403c18a5f7355c03adfcd878794b092233d197f36092a940d00b477497792",
+      "size": 63396
     },
     {
       "name": "minimal-hierarchy.des",
       "role": "definition",
-      "sha256": "57634dc433cc5e773d1cc05d3887a9315b406d202dc25ee55bb4fa37add454ee",
-      "size": 4659
+      "sha256": "098570628154511158426564671b6d22755483bd34377355f3b4a07dd7365a5f",
+      "size": 4655
     },
     {
       "name": "minimal-hierarchy.fbl",
       "role": "other",
-      "sha256": "e16eac68fa267d8660f28db851999261ccb6ed480cbef0ebd21632a2cdba6bf5",
-      "size": 4254
+      "sha256": "f82a637ac8b703298829738b77749ed95ed267fa00e27e08147447d5b028e5c0",
+      "size": 4250
     },
     {
       "name": "minimal-sections.des",
       "role": "definition",
-      "sha256": "dcc574aab549b44d7b08b52b661117cbc35a09126cadf792aa64f90933aaaac1",
-      "size": 3214
+      "sha256": "10bfbe466dec8db87ed7ba6a83eb525be171a4d0ebcd842d5b9e0fb77449183c",
+      "size": 3210
     },
     {
       "name": "minimal-sections.fbl",
       "role": "other",
-      "sha256": "84dbe8fa58a0515cd7eaa829ebdaba87e8dae6ef663614d9550ea50127087c88",
-      "size": 2450
+      "sha256": "24b6f9c0cb66099a83f52b76fe9c1307c020402c54d83d0381d43e7f907e714c",
+      "size": 2446
     },
     {
       "name": "minimal-sections.md",
@@ -63,8 +63,8 @@
     {
       "name": "minimal-table.fbl",
       "role": "other",
-      "sha256": "338799c22ebb3a3b19577d1aa9807028eab56c11521ed7b77cbab34da7afa4e5",
-      "size": 2720
+      "sha256": "1a26a36a9d74f1f5da1218e2adb07d6f129bf8e6fdaea2391149eb53a571e529",
+      "size": 2716
     },
     {
       "name": "SPEC.md",
@@ -73,5 +73,5 @@
       "size": 777
     }
   ],
-  "retrieved": "2026-11-29T02:11:24Z"
+  "retrieved": "2026-12-06T22:00:28Z"
 }
