@@ -7,7 +7,7 @@
     "kind": "git",
     "repository": "etalii-adp/etalii.adp",
     "path": "specifications/did",
-    "revision": "ddb0daafc988df3e8df71939af2e9e09edc81a2f",
+    "revision": "838cc53f8fda80243552ceedadb64dfb22081d29",
     "licence": "Apache-2.0",
     "copyright": "Copyright © Peter Vrenken 2026"
   },
@@ -15,14 +15,14 @@
     {
       "name": "DID-specification.md",
       "role": "prose",
-      "sha256": "25c1bfde05005c18257d7f6404642fe3d707b33853e9a101f2077f5b9030a86b",
-      "size": 46308
+      "sha256": "b89d213ca313e505d27e419722b7c370730aaa50290ce3d9e60fff4e5043b259",
+      "size": 46543
     },
     {
       "name": "did.schema.json",
       "role": "schema",
-      "sha256": "d1ab6e4dae9ae6432a27774fd3752b273c7081b8ebe44fa38f9dfcc59e804f4f",
-      "size": 14650
+      "sha256": "0b5dfeddb83ebad42538224aa55d896b812cddcf2651ad64c0112f9602a75e91",
+      "size": 14630
     },
     {
       "name": "SPEC.md",
@@ -39,9 +39,9 @@
     {
       "name": "timeline.did",
       "role": "document",
-      "sha256": "fa1a7fe90d05b64be169d144e321fb35ab8ec5898fe14499e30ec7bb96da4568",
-      "size": 2172
+      "sha256": "d568e0eee642e6ae662077a08eb1d755aca1c27c8bc35dd5507c830424f439d9",
+      "size": 2168
     }
   ],
-  "retrieved": "2026-11-29T02:11:24Z"
+  "retrieved": "2026-12-06T22:00:27Z"
 }

@@ -7,7 +7,7 @@
     "kind": "git",
     "repository": "etalii-adp/etalii.adp",
     "path": "specifications/fbl",
-    "revision": "ddb0daafc988df3e8df71939af2e9e09edc81a2f",
+    "revision": "838cc53f8fda80243552ceedadb64dfb22081d29",
     "licence": "Apache-2.0",
     "copyright": "Copyright © Peter Vrenken 2026"
   },
@@ -15,8 +15,8 @@
     {
       "name": "ansible-structure.fbl",
       "role": "document",
-      "sha256": "9ac5a765cb7072bf3a263b27a954b385054f25ea947a8fb9a2d34705052db577",
-      "size": 2313
+      "sha256": "18fd720f4e42370aa57bb5f4eb99d359c5bdb7835775bfeaf295ea375a322576",
+      "size": 2309
     },
     {
       "name": "azure-devops-pipeline.fbl.draft",
@@ -27,62 +27,62 @@
     {
       "name": "behavior-tree.fbl",
       "role": "document",
-      "sha256": "dbe681837b1f41d71ea7f6895f6bc05961b1d1f7c32016f2d6c868fb43c9f9d7",
-      "size": 16941
+      "sha256": "fe2f85b93bfc59a2006b06b9fb4803c24cda0070f21f47bc05e22aa5f61b89ee",
+      "size": 16937
     },
     {
       "name": "causal-loop-diagram.fbl",
       "role": "document",
-      "sha256": "8a7156489a6135c2a93d162e807ea068c83c45babcd240b5853fbc63680ac69b",
-      "size": 9255
+      "sha256": "eec2b62a0a17b556092c8b1f35da69bd6f2cbe53d639b1101295b165219d9243",
+      "size": 9251
     },
     {
       "name": "databricks-job.fbl",
       "role": "document",
-      "sha256": "aa9cd05009b738075b7091cc839c2e55111140b7e3906774edb20b701c78583f",
-      "size": 4161
+      "sha256": "0f47ad0ad07e6c6e955b6b5e78f8b922f7139964f8727bbf0ec40582d52c5606",
+      "size": 4157
     },
     {
       "name": "databricks-pipeline.fbl",
       "role": "document",
-      "sha256": "74aaa24e915020f978f0525ff1141b7ae1bd331cc8bd542e33e10d01e1c65445",
-      "size": 3112
+      "sha256": "84f1057f419d550784a20f6c1194d1c64cd8a7a37a2b6dd19e731b0fb8d912b5",
+      "size": 3108
     },
     {
       "name": "databricks.fbl",
       "role": "document",
-      "sha256": "736c94c94ca587282dd377590bb26bfb8e82c356dc33692c65d6489b351a294d",
-      "size": 14843
+      "sha256": "3e396285a251895a92410c920cfa4a270880e50e09d8c0a62251ea037a038f0c",
+      "size": 14839
     },
     {
       "name": "dependency-graph.fbl",
       "role": "document",
-      "sha256": "65f2f45b7a0e7024ca723ea3046f97b8ca5922ea322b31468c91667df3cc114c",
-      "size": 4514
+      "sha256": "ff009de2bc7c17a7d272215d2b963c41f29dc9d3f73b780578a99c4fb7817bb9",
+      "size": 4510
     },
     {
       "name": "dotnet-dependency-graph.fbl",
       "role": "document",
-      "sha256": "ff308e35bad8ba43c52383afb1bf517d3f66549c5c829b8b1c2bdbf2a650b4ea",
-      "size": 1646
+      "sha256": "556f5b81d712883fdf76196dcee6f6f94fc197f4c81b057e9c6048996f647fee",
+      "size": 1642
     },
     {
       "name": "FBL-specification.md",
       "role": "prose",
-      "sha256": "6164796789c2253ac8858f6c34358726ad18c57ea1a83b5d01529b6cccbbc44b",
-      "size": 232492
+      "sha256": "808c21beea329bbc7c2f5f107f2025e1c6cfbfb7fdf10eaee1530fab5da089b6",
+      "size": 232746
     },
     {
       "name": "fbl.schema.json",
       "role": "schema",
-      "sha256": "f32a32ee84a2732d9f33764459c7ee5123c9147426ed5445b4629bc34c48aa76",
-      "size": 132179
+      "sha256": "7904dbb4da4e3d6643bbd898c3047124d08ea8db48328c1409ac436324f9fb57",
+      "size": 132175
     },
     {
       "name": "helm-chart.fbl",
       "role": "document",
-      "sha256": "ca8c89be695f6a2ab5328e04639ae9c3445c907de961c4a3af301b74ca2b82fa",
-      "size": 2480
+      "sha256": "477f6e0e60753e8255567b4422fcb33ab75d9a253023ccc9b02181e84818449e",
+      "size": 2476
     },
     {
       "name": "mindmap.fbl",
@@ -93,8 +93,8 @@
     {
       "name": "sankey.fbl",
       "role": "document",
-      "sha256": "020cab121b0bb67f90790f3a969aff820dcbb16eec7106dc9bd4bb1ebc0c566c",
-      "size": 4974
+      "sha256": "c3da240887bb16d2bada80f76b2ba4739c91ad42eba8eef8aa07691c81072763",
+      "size": 4970
     },
     {
       "name": "SPEC.md",
@@ -105,8 +105,8 @@
     {
       "name": "structurizr.fbl",
       "role": "document",
-      "sha256": "2da202fbe8bbb030c93456eeb6fd2dd05cc15ec864fd2772038398fe87aece71",
-      "size": 37206
+      "sha256": "de4d2cb13bd98cb2a8342a02b586750285130e91023b166ae805405e878645a0",
+      "size": 37202
     },
     {
       "name": "structurizr.lark",
@@ -117,32 +117,32 @@
     {
       "name": "supply-chain.fbl",
       "role": "document",
-      "sha256": "061d3d8bad83b3c3a30e2c6760ef30c308f9908f9a1a91e84b2d18a6e26e62e4",
-      "size": 6874
+      "sha256": "51239f81601e01f1b52bc01adcb7f9c5c1d21396cd792d652e8c0ae232c0b983",
+      "size": 6870
     },
     {
       "name": "timeline.fbl",
       "role": "document",
-      "sha256": "26ba65c568e480f9d4fb166a8a124b3a03acc0d4f8ccb4785ec310d2c42df81a",
-      "size": 5025
+      "sha256": "25777ccc0a3d5b851f3e30b1a726ca7ce30b62094f421bd854db5e7b484f93b0",
+      "size": 5021
     },
     {
       "name": "w3c-sparql-query.fbl",
       "role": "document",
-      "sha256": "5c19f26681ffb7f4d3de2b59d8b73aa967c0a78e4684ccac79a612cd0bc75ee9",
-      "size": 1776
+      "sha256": "d9f15f9953447c48f09f9e36054f6a02abcc839ad1a4980cd5b54625d2d71007",
+      "size": 1772
     },
     {
       "name": "w3c-turtle-grammar.fbl",
       "role": "document",
-      "sha256": "922d3391729034b73d6fc95a6cc42ad9d7a5875d6406bcc4efa40ffe5e79a208",
-      "size": 26884
+      "sha256": "02eb1de39214e80764f90b7a06ce670cf6018eb2c0d933728d6cacf4ee62a8a6",
+      "size": 26880
     },
     {
       "name": "w3c-turtle.fbl",
       "role": "document",
-      "sha256": "c2041f9487296d9b8683e6ebf7c05b7ed7973c13ff6d9f66c1c42c67d356a30f",
-      "size": 3313
+      "sha256": "24b81590bcbbe3cf5ee6961a16b9e4822ff8e78c3ac50d15e7f5223bd0a134c0",
+      "size": 3309
     },
     {
       "name": "w3c-turtle.lark",
@@ -153,8 +153,8 @@
     {
       "name": "wardley-map.fbl",
       "role": "document",
-      "sha256": "bb1ea927a6e2eb44164a249e1e60f9730c24d0b476a543972489dfc0d5f0907b",
-      "size": 28531
+      "sha256": "f23b50eac8c667071ddd69db385db691ebbffadda4f23a79eb6b5c23e9b4888e",
+      "size": 28527
     },
     {
       "name": "wardley-map.lark",
@@ -165,9 +165,9 @@
     {
       "name": "work-board.fbl",
       "role": "document",
-      "sha256": "92a2f4aff15e51fd418cbe6be51bb1f7616ab7a0e70d5b7245c83cd3e80ebbfd",
-      "size": 7304
+      "sha256": "071cb8e752452f9b97fde9234010bea440bfe86ea7f3cc48b0a39c2e3c158d2d",
+      "size": 7300
     }
   ],
-  "retrieved": "2026-11-29T02:11:25Z"
+  "retrieved": "2026-12-06T22:00:28Z"
 }

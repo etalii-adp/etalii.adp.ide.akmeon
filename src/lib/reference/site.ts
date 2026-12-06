@@ -47,8 +47,13 @@ export function schemaFileHref(version: LoadedVersion): string {
 /** Whether the schema file at this version's address is this version's: the newest version whose schema has that `$id`
  * is served there, since a draft adds its constructs to the schema at the address it keeps. */
 export function servesSchema(version: LoadedVersion, versions: LoadedVersion[]): boolean {
-	const id = version.schema().$id;
-	return versions.filter((v) => v.language.id === version.language.id && v.schema().$id === id).at(-1) === version;
+	const id = currentSchemaId(version.schema().$id);
+	return versions.filter((v) => v.language.id === version.language.id && currentSchemaId(v.schema().$id) === id).at(-1) === version;
+}
+
+/** A schema's $id as akmeon.net names it: versions snapshotted before the schemas moved (etalii.adp spec 104) name the same address at etalii.net/adp. */
+export function currentSchemaId(id: unknown): string {
+	return String(id).replace(/^https:\/\/etalii\.net\/adp\//, 'https://akmeon.net/');
 }
 
 export interface TocEntry {
