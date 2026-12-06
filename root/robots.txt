@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akmeon.net/sitemap-index.xml
