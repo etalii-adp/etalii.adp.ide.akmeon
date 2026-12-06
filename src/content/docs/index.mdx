@@ -23,7 +23,22 @@ import BuildList from '../../components/BuildList.astro';
 
 ## What ADP is
 
-Some things are understood better as a picture than as prose, and better as a picture made for that one task than as a general-purpose one. ADP gives each such task its own tool, and keeps what the tool shows in plain files beside the work it describes, so a view can be reviewed, branched and merged like any other text.
+ADP, short for A Different Perspective, is a response to the growing amount of data, information and knowledge that people now work with every day. More and more of it is produced, by sensors, by software and by AI, and the people who have to understand it, technical or not, feel the pressure. ADP does not answer that with one more large, general solution. It answers it with simplicity, known practices and pragmatism, along a few lines of thought:
+
+- **Specialization instead of generalization.** A picture made for one task is easier to read and to work with than a general-purpose one. ADP gives each such task its own tool, a diagram, a designer or an editor, and lets people create and share those tools, so that the best tool for a job can be chosen and improved over time.
+- **Understanding the structure is key.** Knowledge that is scattered over separate solutions and data silos is hard to understand. ADP keeps what a tool shows in plain files beside the work it describes, in formats anyone can read, so a view can be reviewed, branched and merged like any other text, and no one is locked in.
+- **Keep it simple.** Rather than invent something new, ADP distills methods and experience that already exist into tools with as little friction as possible.
+- **Pictures for people, text for machines.** People understand visual information best; AI, agents and other software work fastest with text. Every ADP tool shows a picture to the person and keeps text underneath for the software, so both can work on the same thing.
+
+The thinking behind ADP is kept at [etalii.net/adp](https://etalii.net/adp/).
+
+## Akmeon in ADP's stream of thought
+
+ADP's work runs in two streams, both grounded in that one line of thinking. One stream makes the specialized tools. The other ties the tools and their information together into one coherent whole, so that the structure of a solution can be seen and its complexity reduced; that stream is [Plicea](https://plicea.net/), where every context unfolds.
+
+Akmeon is the first stream: the place where tools are made. Its name comes from the Greek *akmōn*, the anvil, the block on which a smith shapes metal into a tool for a particular job. That is what happens here: each tool type is specified once, in a specification language, and shaped for its one task until it fits that task better than a general-purpose diagram or plain text would. The same specification then runs in every host, from an IDE to Notion or a Claude conversation.
+
+Akmeon documents all of it: the tools that exist and how to use them, the languages in which a tool engineer specifies a new one, the reference of every specification and schema, and the research behind each tool. Where Plicea is the place to work with the tools, Akmeon is the place to see how they are made, and to make the next one.
 
 ## Focus areas
 
@@ -37,6 +52,6 @@ Every tool type is specified once, in a specification language, and runs in each
 
 ## Source
 
-ADP is developed in the open by the [etalii-adp organisation on GitHub](https://github.com/etalii-adp). The formats the tools implement are specified in [etalii-adp/etalii.adp](https://github.com/etalii-adp/etalii.adp), and this site is built from [etalii-adp/etalii.adp.site](https://github.com/etalii-adp/etalii.adp.site).
+ADP is developed in the open by the [etalii-adp organisation on GitHub](https://github.com/etalii-adp). The formats the tools implement are specified in [etalii-adp/etalii.adp](https://github.com/etalii-adp/etalii.adp), and this site is built from [etalii-adp/etalii.adp.ide.akmeon](https://github.com/etalii-adp/etalii.adp.ide.akmeon).
 
 <BuildList />
