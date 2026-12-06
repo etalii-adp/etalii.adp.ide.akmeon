@@ -24,7 +24,7 @@ export default defineConfig({
 	],
 	webServer: {
 		command: 'npx sirv dist --port 4321',
-		url: 'http://localhost:4321/adp/',
+		url: 'http://localhost:4321/',
 		reuseExistingServer: !process.env.CI,
 	},
 	use: {

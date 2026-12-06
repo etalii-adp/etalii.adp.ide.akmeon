@@ -16,16 +16,16 @@ const refreshTarget = (file: string) => /http-equiv="refresh" content="0; ?url=(
 
 const redirects = Object.entries(movedReferenceRedirects());
 for (const [from, to] of redirects) {
-	const file = join(dist, 'adp', from, 'index.html');
+	const file = join(dist, from, 'index.html');
 	if (!existsSync(file)) {
-		problems.push(`/adp${from}: no page`);
+		problems.push(`${from}: no page`);
 		continue;
 	}
 	const target = refreshTarget(file);
-	if (target !== to) problems.push(`/adp${from}: redirects to ${target ?? 'nothing'}, not ${to}`);
+	if (target !== to) problems.push(`${from}: redirects to ${target ?? 'nothing'}, not ${to}`);
 	const landing = join(dist, to.replace(/^\//, ''), 'index.html');
-	if (!existsSync(landing)) problems.push(`${to}: the target of /adp${from} does not exist`);
-	else if (refreshTarget(landing)) problems.push(`${to}: the target of /adp${from} is itself a redirect`);
+	if (!existsSync(landing)) problems.push(`${to}: the target of ${from} does not exist`);
+	else if (refreshTarget(landing)) problems.push(`${to}: the target of ${from} is itself a redirect`);
 }
 
 let schemas = 0;

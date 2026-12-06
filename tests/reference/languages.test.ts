@@ -25,8 +25,8 @@ describe('languages.json', () => {
 
 	it('redirects every DEDL page address to the DISL landing', () => {
 		const redirects = movedReferenceRedirects();
-		expect(redirects['/dedl/']).toBe('/adp/disl/');
-		expect(redirects['/dedl/search/']).toBe('/adp/disl/');
-		expect(Object.values(redirects).every((to) => to === '/adp/disl/')).toBe(true);
+		expect(redirects['/dedl/']).toBe('/disl/');
+		expect(redirects['/dedl/search/']).toBe('/disl/');
+		expect(Object.values(redirects).every((to) => to === '/disl/')).toBe(true);
 	});
 });

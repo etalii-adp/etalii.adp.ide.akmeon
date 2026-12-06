@@ -1,5 +1,5 @@
 /**
- * The research articles under /adp/docs/research/, for the sidebar (Peter, 2026-09-29): every page in that folder but
+ * The research articles under /docs/research/, for the sidebar (Peter, 2026-09-29): every page in that folder but
  * its index, titled by its frontmatter, in the order the index lists them; one the index does not list yet follows,
  * by title. Read from the files because the sidebar is built before the content collections are.
  */
@@ -10,7 +10,7 @@ const FOLDER = join('src', 'content', 'docs', 'docs', 'research');
 
 export interface ResearchArticle {
 	title: string;
-	/** Address under /adp/, ending in a slash. */
+	/** Address under /, ending in a slash. */
 	href: string;
 }
 
@@ -24,7 +24,7 @@ export function researchArticles(): ResearchArticle[] {
 	const index = readFileSync(join(FOLDER, 'index.mdx'), 'utf8');
 	const articles = readdirSync(FOLDER)
 		.filter((file) => /\.mdx?$/.test(file) && !/^index\.mdx?$/.test(file))
-		.map((file) => ({ title: titleOf(readFileSync(join(FOLDER, file), 'utf8')), href: `/adp/docs/research/${file.replace(/\.mdx?$/, '')}/` }));
+		.map((file) => ({ title: titleOf(readFileSync(join(FOLDER, file), 'utf8')), href: `/docs/research/${file.replace(/\.mdx?$/, '')}/` }));
 	const listed = (article: ResearchArticle) => {
 		const at = index.indexOf(`(${article.href})`);
 		return at < 0 ? Number.POSITIVE_INFINITY : at;

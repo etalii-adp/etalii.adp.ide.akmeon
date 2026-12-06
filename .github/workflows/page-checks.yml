@@ -78,14 +78,14 @@ jobs:
       - run: npm run check:catalogue
       - run: npm run check:pages -- tests/site.spec.ts
         env:
-          CHECK_PAGES_ONLY: '^/adp/(?:disl|did)/'
+          CHECK_PAGES_ONLY: '^/(?:disl|did)/'
       # Two versions (quickstart 4): banners on the older one, latest addresses and stubs.
       - run: npm run build:versioning-test
       - run: npm run check:reference
         env:
           REFERENCE_CONTENT_DIR: tests/reference/fixtures/.generated/disl-versioning
       # The retired format moved to DISL and DID (etalii.adp spec 002): built from its 0.1 fixture, every former page
-      # of it redirects to /adp/disl/ in one hop, and its 0.1 schema is still served at its own address. The comment
+      # of it redirects to /disl/ in one hop, and its 0.1 schema is still served at its own address. The comment
       # avoids the retired name because the terminology check allows it only in build.yml, where this step began.
       - run: npm run build
         env:

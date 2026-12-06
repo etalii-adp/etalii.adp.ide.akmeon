@@ -10,9 +10,9 @@ import { movedReferenceRedirects } from '../lib/reference/moved.ts';
  * a redirect, so no chain forms (etalii.adp spec 002, T050).
  */
 export const redirects: Record<string, string> = {
-	// The site's start page moved to /adp/about/ (Peter, 2026-11-27). By itself the site sends /adp/ there; in the
-	// published site, deploy puts the start page of etalii.adp's hosted experiment at /adp/ in its place.
-	'/': '/adp/about/',
+	// The site's start page was /about/ from 2026-11-27 until the site moved to the root of akmeon.net, where it is the
+	// start page itself (etalii.adp spec 104, FR-011).
+	'/about/': '/',
 	...facetRedirects(),
 	...designerRedirects(),
 	...movedReferenceRedirects(),
@@ -26,16 +26,16 @@ export const redirects: Record<string, string> = {
 function facetRedirects(): Record<string, string> {
 	const focusAreas = JSON.parse(readFileSync(new URL('../content/catalogue/focus-areas.json', import.meta.url), 'utf8')) as { slug: string }[];
 	const entries: [string, string][] = [
-		...focusAreas.map(({ slug }): [string, string] => [`/designers/focus/${slug}/`, `/adp/tools/?focus=${slug}`]),
-		...ideHostIds.map((id): [string, string] => [`/designers/hosts/${id}/`, `/adp/tools/?hosts=${id}`]),
-		...facetStates.map((state): [string, string] => [`/designers/states/${state}/`, `/adp/tools/?state=${state}`]),
+		...focusAreas.map(({ slug }): [string, string] => [`/designers/focus/${slug}/`, `/tools/?focus=${slug}`]),
+		...ideHostIds.map((id): [string, string] => [`/designers/hosts/${id}/`, `/tools/?hosts=${id}`]),
+		...facetStates.map((state): [string, string] => [`/designers/states/${state}/`, `/tools/?state=${state}`]),
 	];
 	return Object.fromEntries(entries);
 }
 
 /**
- * The designer catalogue became the tool catalogue (etalii.adp spec 002): /adp/designers/ and the page of every tool
- * that was ever published there redirect to /adp/tools/. An origin the catalogue itself redirected (redirects.json)
+ * The designer catalogue became the tool catalogue (etalii.adp spec 002): /designers/ and the page of every tool
+ * that was ever published there redirect to /tools/. An origin the catalogue itself redirected (redirects.json)
  * goes straight to its new origin, so no chain forms; a withdrawn one goes to its withdrawal notice. Read from
  * src/content/catalogue/ directly, for the same reason as the focus areas.
  */
@@ -45,7 +45,7 @@ function designerRedirects(): Record<string, string> {
 	const moved = new Map(read<{ from: string; to: string | null }[]>('redirects.json').map((redirect) => [redirect.from, redirect.to ?? redirect.from]));
 	const origins = new Set([...published, ...moved.keys()]);
 	return Object.fromEntries([
-		['/designers/', '/adp/tools/'],
-		...[...origins].map((origin): [string, string] => [`/designers/${origin}/`, `/adp/tools/${moved.get(origin) ?? origin}/`]),
+		['/designers/', '/tools/'],
+		...[...origins].map((origin): [string, string] => [`/designers/${origin}/`, `/tools/${moved.get(origin) ?? origin}/`]),
 	]);
 }

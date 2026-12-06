@@ -63,7 +63,7 @@ jobs:
           app-id: ${{ secrets.REFRESH_APP_ID }}
           private-key: ${{ secrets.REFRESH_APP_PRIVATE_KEY }}
           owner: etalii-adp
-          repositories: etalii.adp.site,etalii.adp,etalii.adp.ide.standalone,etalii.adp.ide.intellij,etalii.adp.ide.vscode,etalii.adp.ide.eclipse
+          repositories: etalii.adp.ide.akmeon,etalii.adp,etalii.adp.ide.standalone,etalii.adp.ide.intellij,etalii.adp.ide.vscode,etalii.adp.ide.eclipse
 
       - if: env.HAS_APP != 'true' && env.HAS_TOKEN != 'true'
         run: |
@@ -122,7 +122,7 @@ jobs:
           app-id: ${{ secrets.REFRESH_APP_ID }}
           private-key: ${{ secrets.REFRESH_APP_PRIVATE_KEY }}
           owner: etalii-adp
-          repositories: etalii.adp.site
+          repositories: etalii.adp.ide.akmeon
 
       - name: npm run refresh -- ${{ matrix.procedure }} --deliver-only
         if: hashFiles('.refresh/handoff/handoff.json') != ''

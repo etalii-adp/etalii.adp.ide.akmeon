@@ -55,11 +55,11 @@ export function check(options: AssembleOptions & { dist?: string } = {}): CheckR
 
 	const failures: string[] = [];
 	const fail = (page: string, message: string) => failures.push(`${page}: ${message}`);
-	const pageOf = (origin: string) => join(dist, 'adp', 'tools', ...origin.split('/'), 'index.html');
+	const pageOf = (origin: string) => join(dist, 'tools', ...origin.split('/'), 'index.html');
 	const fileFor = (src: string) => join(dist, decodeURI(src.split(/[?#]/)[0]));
 	let heaviest: CheckResult['heaviest'] = null;
 
-	const pages = htmlFiles(join(dist, 'adp', 'tools'));
+	const pages = htmlFiles(join(dist, 'tools'));
 	const html = new Map(pages.map((page) => [page, readFileSync(page, 'utf8')]));
 
 	for (const tool of catalogue.tools) {
@@ -108,7 +108,7 @@ export function check(options: AssembleOptions & { dist?: string } = {}): CheckR
 			if (!why) fail(page, 'a screenshot does not say why it matters');
 		}
 		// 7. Internal links.
-		for (const link of content.matchAll(/\shref="(\/adp\/[^"#?]*)/g)) {
+		for (const link of content.matchAll(/\shref="(\/[^"#?/][^"#?]*)/g)) {
 			const target = link[1].endsWith('/') ? join(fileFor(link[1]), 'index.html') : fileFor(link[1]);
 			if (!existsSync(target)) fail(page, `links to ${link[1]}, which was not built`);
 		}

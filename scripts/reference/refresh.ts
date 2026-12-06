@@ -41,7 +41,11 @@ export interface RefreshResult {
 	report: string;
 }
 
-const SITE = 'https://etalii.net/adp';
+// A schema's `$id` names akmeon.net since etalii.adp spec 104; a version published before names etalii.net/adp, which
+// still serves it (FR-023, FR-033). New addresses are written with the first.
+const SITE = 'https://akmeon.net';
+const SITES = [SITE, 'https://etalii.net/adp'];
+const SITE_PATTERN = `(?:${SITES.map((site) => site.replace(/[.]/g, '\\.')).join('|')})`;
 
 class RefreshError extends Error {}
 
@@ -75,13 +79,13 @@ function snapshotsOf(contentRoot: string, language: string): Snapshot[] {
 /** The schema's own `$id` for any version of this language, capturing the version. */
 function schemaAddressPattern(language: Language): RegExp {
 	const path = language.schemaAddress.replace('{schema}', language.schema).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace('\\{version\\}', '([^/]+)');
-	return new RegExp(`^${SITE.replace(/[.]/g, '\\.')}${path}$`);
+	return new RegExp(`^${SITE_PATTERN}${path}$`);
 }
 
 /** The `$schema` address of an example of this language, for any version, with the `$defs` root it names. */
 function exampleSchemaPattern(language: Language): RegExp {
 	const path = language.schemaAddress.replace('{schema}', language.schema).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace('\\{version\\}', '([^/]+)');
-	return new RegExp(`^${SITE.replace(/[.]/g, '\\.')}${path}#/\\$defs/(Specification|Definition|Document)$`);
+	return new RegExp(`^${SITE_PATTERN}${path}#/\\$defs/(Specification|Definition|Document)$`);
 }
 
 /**

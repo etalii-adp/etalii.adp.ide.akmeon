@@ -5,7 +5,7 @@
 export const visitorCounterOrigin = 'https://hitscounter.dev';
 
 export function visitorCounterUrl(color: string): string {
-	const query = new URLSearchParams({ url: 'https://etalii.net', label: 'Visitors', icon: 'people-fill', color, message: '', style: 'flat', tz: 'UTC' });
+	const query = new URLSearchParams({ url: 'https://akmeon.net', label: 'Visitors', icon: 'people-fill', color, message: '', style: 'flat', tz: 'UTC' });
 	return `${visitorCounterOrigin}/api/hit?${query}`;
 }
 

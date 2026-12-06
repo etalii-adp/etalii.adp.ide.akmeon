@@ -40,7 +40,7 @@ Both files are written in the review of a refresh pull request, never by a scrip
 
 ## Adding or refining a tool
 
-This section is for people and agents alike. The tool catalogue (spec 003) is built entirely from its sources; there is no page to write per tool. A tool appears on `/adp/tools/`, gets its own page at `/adp/tools/<vendor>/<type>/` and can be filtered once its sources say so and a refresh has brought that in. Read [spec 003](../../../specs/003-designer-catalogue/spec.md) and the [refresh procedures](../../../procedures/README.md) before changing anything here.
+This section is for people and agents alike. The tool catalogue (spec 003) is built entirely from its sources; there is no page to write per tool. A tool appears on `/tools/`, gets its own page at `/tools/<vendor>/<type>/` and can be filtered once its sources say so and a refresh has brought that in. Read [spec 003](../../../specs/003-designer-catalogue/spec.md) and the [refresh procedures](../../../procedures/README.md) before changing anything here.
 
 ### Where each part of a tool comes from
 

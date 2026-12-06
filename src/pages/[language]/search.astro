@@ -1,6 +1,6 @@
 ---
 // Search across the reference (FR-014, FR-020, research D12): Pagefind's static index, self-hosted under
-// /adp/pagefind/, over one version at a time — the latest unless `?v=` names another — with `?q=` as the
+// /pagefind/, over one version at a time — the latest unless `?v=` names another — with `?q=` as the
 // query. Each result names its section and version. Without scripting the page offers the ways in that need none.
 import ReferenceLayout from '../../components/reference/ReferenceLayout.astro';
 import { glossaryOf } from '../../lib/reference/remark-link-references';
@@ -55,8 +55,8 @@ const glossaryPage = glossaryOf(latest.split()).page;
 			{' '}and the <a href={schemaPageHref(language.id, version)}>schema browser</a> of {language.short} {version}.
 		</p>
 	</noscript>
-	<link rel="stylesheet" href="/adp/pagefind/pagefind-ui.css" />
-	<script is:inline src="/adp/pagefind/pagefind-ui.js"></script>
+	<link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+	<script is:inline src="/pagefind/pagefind-ui.js"></script>
 	<script is:inline>
 		(() => {
 			const root = document.getElementById('ref-search');

@@ -25,7 +25,7 @@ function sample(overrides = {}) {
 		reviewNotes: [],
 		verification: [
 			{ step: 'build', status: 'passed', output: '' },
-			{ step: 'check', status: 'failed', output: 'broken link: /adp/disl/missing/' },
+			{ step: 'check', status: 'failed', output: 'broken link: /disl/missing/' },
 			{ step: 'sources', status: 'not available', output: '' },
 		],
 		...overrides,
@@ -66,7 +66,7 @@ describe('renderPrBody', () => {
 		assert.ok(body.includes('| Site builds (`npm run build`) | ✅ passed |'));
 		assert.ok(body.includes('| Links and accessibility (`npm run check`) | ❌ failed |'));
 		assert.ok(body.includes('| Source records (`npm run refresh:verify`) | ⚪ not available |'));
-		assert.match(body, /<details><summary><code>npm run check<\/code> output<\/summary>\n\n```text\nbroken link: \/adp\/disl\/missing\/\n```\n\n<\/details>/);
+		assert.match(body, /<details><summary><code>npm run check<\/code> output<\/summary>\n\n```text\nbroken link: \/disl\/missing\/\n```\n\n<\/details>/);
 	});
 
 	it('ends with the footer line naming the procedure, the run and the previous scheduled run', () => {

@@ -1,19 +1,19 @@
 /**
  * Addresses and navigation of the reference (contracts/site-addresses.md). Every address sits under the
- * site base /adp and ends in a slash, as the rest of the site does.
+ * site's root and ends in a slash, as the rest of the site does.
  */
 import { examplesOf } from './examples';
 import type { LoadedVersion } from './load';
 
-export const SITE_BASE = '/adp';
+export const SITE_BASE = '';
 export const LATEST = 'latest';
 
-/** `/adp/<language>/`. */
+/** `/<language>/`. */
 export function languageHref(language: string): string {
 	return `${SITE_BASE}/${language}/`;
 }
 
-/** `/adp/<language>/<segment>/`, where the segment is a version or `latest`. */
+/** `/<language>/<segment>/`, where the segment is a version or `latest`. */
 export function versionHref(language: string, segment: string): string {
 	return `${SITE_BASE}/${language}/${segment}/`;
 }
@@ -39,7 +39,9 @@ export function searchHref(language: string): string {
 /** The address of the schema file, which equals the path of its `$id` (FR-009). While a version is a draft, its schema
  * may keep an earlier version's address (DISL 0.3 and 0.4 at the 0.2 address, FBL 0.2 to 0.6 at the 0.1 address). */
 export function schemaFileHref(version: LoadedVersion): string {
-	return new URL(String(version.schema().$id)).pathname;
+	// A `$id` names https://akmeon.net/<language>/schema/... since etalii.adp spec 104, or the former
+	// https://etalii.net/adp/<language>/schema/...; either is served at /<language>/schema/... of this site.
+	return new URL(String(version.schema().$id)).pathname.replace(/^\/adp\//, '/');
 }
 
 /** Whether the schema file at this version's address is this version's: the newest version whose schema has that `$id`

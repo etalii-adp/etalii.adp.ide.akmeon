@@ -17,7 +17,7 @@ const areas = (await getCollection('catalogueFocusAreas')).map(({ data }) => dat
 				<li class="adp-card">
 					{illustration && <img src={illustration.src} alt="" width="160" height="120" loading="lazy" decoding="async" />}
 					<h3>
-						<a href={`/adp/tools/?focus=${area.slug}`}>{area.name}</a>
+						<a href={`/tools/?focus=${area.slug}`}>{area.name}</a>
 					</h3>
 					<p>{area.problem}</p>
 				</li>

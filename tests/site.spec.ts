@@ -30,15 +30,15 @@ function addressOf(file: string): string {
 // The DISL and DID references (spec 002) build some sixty pages per version from one template each; its checks here
 // cover one page of each kind (spec 002 quickstart 8): the landing, a cover, section 6, the schema browser,
 // one example, the examples index, a latest copy and search. check:reference covers every page.
-const referencePage = /^\/adp\/(?:disl|did)\/(?!$|search\/$)/;
-const referenceSample = /^\/adp\/(?:disl|did)\/(?:[0-9.]+\/(?:layer-3-notation-visual-definition\/|schema\/|examples\/(?:statemachine\/)?)?|latest\/foundations\/)$/;
+const referencePage = /^\/(?:disl|did)\/(?!$|search\/$)/;
+const referenceSample = /^\/(?:disl|did)\/(?:[0-9.]+\/(?:layer-3-notation-visual-definition\/|schema\/|examples\/(?:statemachine\/)?)?|latest\/foundations\/)$/;
 const redirectsAway = (file: string) => /<meta http-equiv="refresh"/.test(readFileSync(file, 'utf8'));
 // An exported flow page is the desktop host's output, the prototype the maintainer accepted, and no page of the site (etalii.adp spec 074, FR-035); tests/catalogue.spec.ts and tests/flow-pages hold it to what it must be.
-const isFlowPage = (address: string) => /^\/adp\/docs\/causal-loop-flow-pages\/[^/]+\.html$/.test(address);
+const isFlowPage = (address: string) => /^\/docs\/causal-loop-flow-pages\/[^/]+\.html$/.test(address);
 // CHECK_PAGES_ONLY narrows the per-page checks to the addresses its pattern matches. The reference-fixture job of
 // page-checks.yml sets it to the DISL and DID references, the only pages of its build the real build does not have.
 const only = process.env.CHECK_PAGES_ONLY ? new RegExp(process.env.CHECK_PAGES_ONLY) : undefined;
-const pages = [...htmlFiles(join(dist, 'adp')), join(dist, '404.html')]
+const pages = htmlFiles(dist)
 	.filter((file) => !redirectsAway(file))
 	.map(addressOf)
 	.filter((address) => !isFlowPage(address))
@@ -52,7 +52,7 @@ const pages = [...htmlFiles(join(dist, 'adp')), join(dist, '404.html')]
 // three shards: 293 s against 136 s and 120 s (CI speed analysis, 2026-10-12). So they are spread evenly through
 // the list, ordered by version and then language so that each version's two land apart. ATD's schema browser and its
 // appendix C, which carries DISL, DESL and FBL in ATD, joined them on 2026-10-25: their WCAG checks outran 30 s.
-const slowPage = /^\/adp\/(?:(?:disl|did|atd)\/[^/]+\/schema|atd\/[^/]+\/appendix-c-[^/]+)\/$/;
+const slowPage = /^\/(?:(?:disl|did|atd)\/[^/]+\/schema|atd\/[^/]+\/appendix-c-[^/]+)\/$/;
 function spreadSlowPages(addresses: string[]): string[] {
 	const slow = addresses
 		.filter((address) => slowPage.test(address))
@@ -80,13 +80,13 @@ async function expectNoViolations(page: Page) {
 
 test('the build contains the pages of this feature', () => {
 	test.skip(only !== undefined, 'CHECK_PAGES_ONLY narrows the page list on purpose');
-	expect(pages).toEqual(expect.arrayContaining(['/404.html', '/adp/about/', '/adp/docs/', '/adp/docs/specification-and-definition/', '/adp/disl/', '/adp/did/', '/adp/tools/']));
+	expect(pages).toEqual(expect.arrayContaining(['/404.html', '/', '/docs/', '/docs/specification-and-definition/', '/disl/', '/did/', '/tools/']));
 });
 
 for (const address of checkOrder) {
-	// The site's start page is /adp/about/ (Peter, 2026-11-27). /adp/ itself only redirects there in this build; the
-	// published site has the start page of etalii.adp's hosted experiment at /adp/ (deploy.yml).
-	const isHome = address === '/adp/about/';
+	// The site's start page is / (Peter, 2026-11-27). / itself only redirects there in this build; the
+	// published site has the start page of etalii.adp's hosted experiment at / (deploy.yml).
+	const isHome = address === '/';
 	const isNotFound = address.endsWith('404.html');
 
 	test.describe(address, () => {
@@ -175,21 +175,17 @@ for (const address of checkOrder) {
 }
 
 test.describe('addresses (contracts/site-addresses.md)', () => {
-	test('the domain root redirects to /adp/ without scripting', async ({ request }) => {
-		const html = await (await request.get('/')).text();
-		expect(html).toContain('<meta http-equiv="refresh" content="0; url=/adp/">');
-		expect(html).toContain('<link rel="canonical" href="https://etalii.net/adp/">');
-		expect(html).toMatch(/<a href="\/adp\/">Continue to ADP – A Different Perspective<\/a>/);
-		expect(html).not.toMatch(/<script|<img|<link rel="stylesheet"/);
+	test('the former start page /about/ redirects to the root without scripting', async ({ request }) => {
+		const html = await (await request.get('/about/')).text();
+		expect(html).toMatch(/<meta http-equiv="refresh" content="0; ?url=\/"/);
 	});
 
 	test('the domain root lands on the home page', async ({ page }) => {
 		// The home page's badges come from github.com and img.shields.io; its load event waits for them, which is not
 		// what these address tests are about, so they wait for the document alone.
 		await page.goto('/', { waitUntil: 'domcontentloaded' });
-		// The root leads to /adp/, which by itself leads on to the site's start page at /adp/about/.
-		await page.waitForURL('**/adp/about/', { waitUntil: 'domcontentloaded' });
-		await expect(page.locator('h1')).toHaveText('A Different Perspective');
+		// The start page is the root of akmeon.net itself (etalii.adp spec 104, FR-011).
+		await expect(page.locator('h1')).toHaveText('Akmeon');
 	});
 
 	test('the page-not-found page carries the site navigation', async ({ page }) => {
@@ -197,7 +193,7 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 		await expect(page.locator('h1')).toHaveText('Page not found');
 		await expect(page.getByRole('navigation', { name: 'Site parts' })).toBeVisible();
 		await expect(page.getByRole('navigation', { name: 'Site map' })).toBeAttached();
-		await expect(page.getByRole('main').getByRole('link', { name: 'Go to the home page' })).toHaveAttribute('href', '/adp/about/');
+		await expect(page.getByRole('main').getByRole('link', { name: 'Go to the home page' })).toHaveAttribute('href', '/');
 	});
 
 	test('one sidebar: the reference of each language is a collapsible group under Specification & Definition (Peter, 2026-09-29)', async ({ page }) => {
@@ -205,12 +201,12 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 		expect(references.length).toBeGreaterThan(0);
 		const sidebar = page.locator('.sidebar-content');
 		const group = (label: string) => sidebar.locator('details').filter({ has: page.locator(':scope > summary', { hasText: label }) });
-		await page.goto('/adp/docs/');
+		await page.goto('/docs/');
 		// The documentation start page is the Introduction; the header keeps its Documentation part link.
 		await expect(page.locator('h1')).toHaveText('Introduction');
 		await expect(sidebar.getByRole('link').first()).toHaveText('Introduction');
-		await expect(page.getByRole('navigation', { name: 'Site parts' }).getByRole('link', { name: 'Documentation' })).toHaveAttribute('href', '/adp/docs/');
-		await expect(group('Specification & Definition').getByRole('link', { name: 'Overview' })).toHaveAttribute('href', '/adp/docs/specification-and-definition/');
+		await expect(page.getByRole('navigation', { name: 'Site parts' }).getByRole('link', { name: 'Documentation' })).toHaveAttribute('href', '/docs/');
+		await expect(group('Specification & Definition').getByRole('link', { name: 'Overview' })).toHaveAttribute('href', '/docs/specification-and-definition/');
 		for (const version of references) {
 			const label = `${version.language.short} ${version.record.version}`;
 			const reference = group('Specification & Definition').locator('details').filter({ has: page.locator(':scope > summary', { hasText: label }) });
@@ -218,18 +214,18 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 			await expect(schema).toBeHidden();
 			await reference.locator(':scope > summary').click();
 			await expect(schema).toBeVisible();
-			await expect(schema).toHaveAttribute('href', `/adp/${version.language.id}/${version.record.version}/schema/`);
+			await expect(schema).toHaveAttribute('href', `/${version.language.id}/${version.record.version}/schema/`);
 			// Every example is its own page in a collapsible Examples group.
 			const examples = reference.locator('details').filter({ has: page.locator(':scope > summary', { hasText: 'Examples' }) });
 			await examples.locator(':scope > summary').click();
-			await expect(examples.getByRole('link', { name: 'Overview' })).toHaveAttribute('href', `/adp/${version.language.id}/${version.record.version}/examples/`);
+			await expect(examples.getByRole('link', { name: 'Overview' })).toHaveAttribute('href', `/${version.language.id}/${version.record.version}/examples/`);
 			const stems = examplesOf(version).map((example) => example.stem);
 			expect(stems.length).toBeGreaterThan(0);
-			for (const stem of stems) await expect(examples.locator(`a[href="/adp/${version.language.id}/${version.record.version}/examples/${stem}/"]`)).toBeVisible();
+			for (const stem of stems) await expect(examples.locator(`a[href="/${version.language.id}/${version.record.version}/examples/${stem}/"]`)).toBeVisible();
 		}
 		// A reference page shows the same sidebar, its own language opened at the current page.
 		const [first] = references;
-		await page.goto(`/adp/${first.language.id}/${first.record.version}/schema/`);
+		await page.goto(`/${first.language.id}/${first.record.version}/schema/`);
 		await expect(sidebar.getByRole('link', { name: 'Tools', exact: true })).toBeVisible();
 		await expect(sidebar.locator('[aria-current="page"]')).toHaveText('Schema');
 	});
@@ -239,7 +235,7 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 		const page = await context.newPage();
 		// The counter never arrives: its slot must already have its final size.
 		await page.route(`${visitorCounterOrigin}/**`, () => {});
-		await page.goto('/adp/about/', { waitUntil: 'domcontentloaded' });
+		await page.goto('/', { waitUntil: 'domcontentloaded' });
 		const slot = await page.locator('.adp-visitors').boundingBox();
 		expect(slot?.width).toBe(120);
 		expect(slot?.height).toBe(20);
@@ -250,9 +246,9 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 		const articles = researchArticles();
 		expect(articles.length).toBeGreaterThan(0);
 		const research = page.locator('.sidebar-content details').filter({ has: page.locator(':scope > summary', { hasText: 'Research' }) });
-		await page.goto('/adp/docs/');
+		await page.goto('/docs/');
 		await expect(research.locator(`a[href="${articles[0].href}"]`)).toBeVisible();
-		await expect(research.getByRole('link', { name: 'Overview' })).toHaveAttribute('href', '/adp/docs/research/');
+		await expect(research.getByRole('link', { name: 'Overview' })).toHaveAttribute('href', '/docs/research/');
 		for (const article of articles) await expect(research.getByRole('link', { name: article.title, exact: true })).toHaveAttribute('href', article.href);
 		// An article's own page opens the group at that article.
 		await page.goto(articles[0].href);
@@ -266,24 +262,24 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 			await expect(date, article.href).toHaveText(/^[1-9]\d? (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$/);
 			await expect(date).toHaveAttribute('datetime', /^\d{4}-\d{2}-\d{2}$/);
 		}
-		await page.goto('/adp/docs/research/structuring-insight/');
+		await page.goto('/docs/research/structuring-insight/');
 		await expect(page.locator('.adp-page-date time')).toHaveText('28 September 2026');
 	});
 
 	test('the part marker follows the page', async ({ page }) => {
 		const current = page.getByRole('navigation', { name: 'Site parts' }).locator('[aria-current="true"]');
-		await page.goto('/adp/about/', { waitUntil: 'domcontentloaded' });
+		await page.goto('/', { waitUntil: 'domcontentloaded' });
 		await expect(current).toHaveText('About');
-		for (const address of ['/adp/docs/', '/adp/docs/specification-and-definition/', '/adp/disl/', '/adp/did/', '/adp/tools/']) {
+		for (const address of ['/docs/', '/docs/specification-and-definition/', '/disl/', '/did/', '/tools/']) {
 			await page.goto(address);
 			await expect(current).toHaveText('Documentation');
 		}
 	});
 
 	test('a coming section shows its breadcrumbs', async ({ page }) => {
-		await page.goto('/adp/disl/');
+		await page.goto('/disl/');
 		const crumbs = page.getByRole('navigation', { name: 'Breadcrumb' });
-		await expect(crumbs.getByRole('link', { name: 'Documentation' })).toHaveAttribute('href', '/adp/docs/');
+		await expect(crumbs.getByRole('link', { name: 'Documentation' })).toHaveAttribute('href', '/docs/');
 		await expect(crumbs.locator('[aria-current="page"]')).toHaveText('DISL reference');
 	});
 });

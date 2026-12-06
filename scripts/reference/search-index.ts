@@ -1,14 +1,14 @@
 /**
  * npm run build:search — after astro build, indexes the reference with Pagefind (research D12). Only the
- * pages of published versions are indexed (`dist/adp/<language>/<version>/…`), never the `latest` copies or
- * stubs. The index, script and WebAssembly are written to dist/adp/pagefind/, served from the site itself.
+ * pages of published versions are indexed (`dist/<language>/<version>/…`), never the `latest` copies or
+ * stubs. The index, script and WebAssembly are written to dist/pagefind/, served from the site itself.
  * With no published version there is nothing to index, and the step says so and succeeds.
  */
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import * as pagefind from 'pagefind';
 
-const site = join('dist', 'adp');
+const site = 'dist';
 const output = join(site, 'pagefind');
 
 function htmlFiles(dir: string): string[] {

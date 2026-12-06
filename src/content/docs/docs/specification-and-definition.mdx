@@ -5,7 +5,7 @@ part: documentation
 section: specification
 ---
 
-ADP's tools are specified once and then used many times. This page introduces the words for that, and the languages it happens in. The source of these definitions is [`docs/terminology.md` in etalii.adp](https://github.com/etalii-adp/etalii.adp/blob/develop/docs/terminology.md); the [Terminology](/adp/docs/terminology/) page has the full vocabulary.
+ADP's tools are specified once and then used many times. This page introduces the words for that, and the languages it happens in. The source of these definitions is [`docs/terminology.md` in etalii.adp](https://github.com/etalii-adp/etalii.adp/blob/develop/docs/terminology.md); the [Terminology](/docs/terminology/) page has the full vocabulary.
 
 ## The concepts
 
@@ -22,12 +22,12 @@ There is one specification language and one definition language per kind:
 
 | Kind | Specification language | Extension | Definition language | Extension |
 |---|---|---|---|---|
-| Diagram | [DISL, Diagram Specification Language](/adp/disl/) | `.dis` | [DID, Diagram Definition Language](/adp/did/) | `.did` |
-| Designer | [DESL, Designer Specification Language](/adp/desl/) | `.des` | [DED, Designer Definition Language](/adp/ded/) | `.ded`, or a format the designer type{"'"}s bindings read, such as `.md` |
+| Diagram | [DISL, Diagram Specification Language](/disl/) | `.dis` | [DID, Diagram Definition Language](/did/) | `.did` |
+| Designer | [DESL, Designer Specification Language](/desl/) | `.des` | [DED, Designer Definition Language](/ded/) | `.ded`, or a format the designer type{"'"}s bindings read, such as `.md` |
 | Editor | EDSL, Editor Specification Language | `.eds` | EDD, Editor Definition Language | `.edd` |
 
-DISL, DID, DESL and DED have content: follow their names to their references. [DISL at a glance](/adp/docs/disl-overview/) shows DISL's main concepts and how they group together. EDSL and EDD are placeholders, with their content to come when an editor needs them. DID here always means ADP's Diagram Definition Language, not the W3C's Decentralized Identifiers.
+DISL, DID, DESL and DED have content: follow their names to their references. [DISL at a glance](/docs/disl-overview/) shows DISL's main concepts and how they group together. EDSL and EDD are placeholders, with their content to come when an editor needs them. DID here always means ADP's Diagram Definition Language, not the W3C's Decentralized Identifiers.
 
-Beside the six, the [FBL, Format Binding Language](/adp/fbl/) (`.fbl`) serves every kind. When a tool's model lives in another tool's file, such as a Structurizr DSL workspace, a YAML file or a `.mm` mind map, an FBL document declares how the tool reads that file and writes its changes back while leaving every byte it did not change as it was. It also defines the `.adp` registration beside such a file, which names its tool type and keeps the positions a user placed, so they never have to be written into the file.
+Beside the six, the [FBL, Format Binding Language](/fbl/) (`.fbl`) serves every kind. When a tool's model lives in another tool's file, such as a Structurizr DSL workspace, a YAML file or a `.mm` mind map, an FBL document declares how the tool reads that file and writes its changes back while leaving every byte it did not change as it was. It also defines the `.adp` registration beside such a file, which names its tool type and keeps the positions a user placed, so they never have to be written into the file.
 
-The [ATD, ADP Tool Language](/adp/atd/) (`.atd`) serves every kind too. A tool type of any kind is described in it completely, in one tool description written as text under one grammar. For now the tool descriptions are written and checked beside the JSON files, which every host still runs.
+The [ATD, ADP Tool Language](/atd/) (`.atd`) serves every kind too. A tool type of any kind is described in it completely, in one tool description written as text under one grammar. For now the tool descriptions are written and checked beside the JSON files, which every host still runs.

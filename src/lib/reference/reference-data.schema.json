@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://etalii.net/adp/site/contracts/reference-data.schema.json",
+  "$id": "https://akmeon.net/site/contracts/reference-data.schema.json",
   "title": "DISL and DID reference: stored data",
   "description": "Shapes of src/content/reference/languages.json and src/content/reference/<language>/<version>/source.json (data-model.md).",
   "$defs": {

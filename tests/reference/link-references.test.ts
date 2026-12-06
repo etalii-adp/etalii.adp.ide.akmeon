@@ -8,7 +8,7 @@ import { fixtureProse } from './fixture';
 const split = splitProse(fixtureProse());
 const glossary = glossaryOf(split);
 
-const base = '/adp/disl/0.1/';
+const base = '/disl/0.1/';
 const layer2 = `${base}layer-2-coordinate-systems-placement-and-snapping/`;
 const cel = `${base}the-cel-environment/`;
 

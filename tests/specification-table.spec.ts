@@ -29,7 +29,7 @@ function markdownTable(markdown: string): string[][] {
 	return rows;
 }
 
-for (const address of ['/adp/docs/specification-and-definition/', '/adp/docs/terminology/']) {
+for (const address of ['/docs/specification-and-definition/', '/docs/terminology/']) {
 	test(`${address} shows the glossary's table of the six languages`, async ({ page }) => {
 		const expected = markdownTable(await glossary());
 		await page.goto(address);

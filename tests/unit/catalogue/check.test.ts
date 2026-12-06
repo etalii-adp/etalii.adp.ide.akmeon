@@ -24,9 +24,9 @@ function run(pages: Pages = {}, files: Record<string, Buffer> = {}, overrides: R
 			.filter((record) => record.kind === 'git')
 			.map((record) => `<meta name="adp:source" content="${record.repository}@${record.revision}:${record.path}">`)
 			.join('');
-		write(`/adp/tools/${tool.origin}/`, page(metas, '<p>tool</p>'));
+		write(`/tools/${tool.origin}/`, page(metas, '<p>tool</p>'));
 	}
-	write('/adp/tools/', page('', '<a href="/adp/tools/wardley/map/">Wardley map</a>'));
+	write('/tools/', page('', '<a href="/tools/wardley/map/">Wardley map</a>'));
 	for (const [address, html] of Object.entries(pages)) write(address, html);
 	for (const [path, bytes] of Object.entries(files)) {
 		mkdirSync(join(dist, ...path.split('/').slice(0, -1).filter(Boolean)), { recursive: true });
@@ -36,7 +36,7 @@ function run(pages: Pages = {}, files: Record<string, Buffer> = {}, overrides: R
 }
 
 function page(head: string, main: string): string {
-	return `<!doctype html><html><head>${head}</head><body><header><img src="/adp/logo.svg" alt=""></header><main>${main}</main></body></html>`;
+	return `<!doctype html><html><head>${head}</head><body><header><img src="/logo.svg" alt=""></header><main>${main}</main></body></html>`;
 }
 
 const sources = '<p>tool</p>';
@@ -52,14 +52,14 @@ test('a correct build passes', () => {
 });
 
 test('1. a tool page needs adp:source metas that match a lock, and shows no list of commits or Notion rows', () => {
-	assert.match(run({ '/adp/tools/wardley/map/': page('', sources) }), /wardley.*adp:source metas/);
-	assert.match(run({ '/adp/tools/wardley/map/': page(wardleyMetas(), '<h2 id="sources">Sources</h2><ul class="adp-sources"><li>source</li></ul>') }), /shows a Sources list/);
+	assert.match(run({ '/tools/wardley/map/': page('', sources) }), /wardley.*adp:source metas/);
+	assert.match(run({ '/tools/wardley/map/': page(wardleyMetas(), '<h2 id="sources">Sources</h2><ul class="adp-sources"><li>source</li></ul>') }), /shows a Sources list/);
 	const stale = `<meta name="adp:source" content="etalii-adp/etalii.adp.ide.standalone@${'0'.repeat(40)}:docs/tools.md">`;
-	assert.match(run({ '/adp/tools/wardley/map/': page(wardleyMetas() + stale, sources) }), /matches no lock entry/);
+	assert.match(run({ '/tools/wardley/map/': page(wardleyMetas() + stale, sources) }), /matches no lock entry/);
 });
 
 test('2. an image in the content needs alt text', () => {
-	assert.match(run({ '/adp/tools/': page('', '<img src="/adp/x.webp">') }), /no alt text/);
+	assert.match(run({ '/tools/': page('', '<img src="/x.webp">') }), /no alt text/);
 });
 
 test('3. a tool that is not in progress or better shows no image, on its page or its card', () => {
@@ -68,15 +68,15 @@ test('3. a tool that is not in progress or better shows no image, on its page or
 		.filter((record) => record.kind === 'git')
 		.map((record) => `<meta name="adp:source" content="${record.repository}@${record.revision}:${record.path}">`)
 		.join('');
-	assert.match(run({ '/adp/tools/neo4j/cypher/': page(metas, `${sources}<img src="/adp/x.webp" alt="A graph">`) }), /not in progress in any host but its page shows an image/);
-	const card = '<ul><li class="adp-tool" data-origin="neo4j/cypher"><img src="/adp/x.webp" alt="A graph"></li></ul>';
-	assert.match(run({ '/adp/tools/': page('', card) }), /card of neo4j\/cypher shows an image/);
+	assert.match(run({ '/tools/neo4j/cypher/': page(metas, `${sources}<img src="/x.webp" alt="A graph">`) }), /not in progress in any host but its page shows an image/);
+	const card = '<ul><li class="adp-tool" data-origin="neo4j/cypher"><img src="/x.webp" alt="A graph"></li></ul>';
+	assert.match(run({ '/tools/': page('', card) }), /card of neo4j\/cypher shows an image/);
 });
 
 test('4. a tool page loads at most 1 MiB of images', () => {
 	const big = Buffer.alloc(1_100_000);
-	const picture = '<picture><source srcset="/adp/_astro/small.webp 600w, /adp/_astro/big.webp 1200w"><img src="/adp/_astro/small.webp" alt="A map"></picture>';
-	const failures = run({ '/adp/tools/wardley/map/': page(wardleyMetas(), sources + picture) }, { '/adp/_astro/big.webp': big, '/adp/_astro/small.webp': Buffer.alloc(10) });
+	const picture = '<picture><source srcset="/_astro/small.webp 600w, /_astro/big.webp 1200w"><img src="/_astro/small.webp" alt="A map"></picture>';
+	const failures = run({ '/tools/wardley/map/': page(wardleyMetas(), sources + picture) }, { '/_astro/big.webp': big, '/_astro/small.webp': Buffer.alloc(10) });
 	assert.match(failures, /wardley.*loads 1100010 bytes of images, more than 1048576/);
 });
 
@@ -86,10 +86,10 @@ test('5. every redirect has a page at its old address', () => {
 });
 
 test('6. a screenshot says why it matters', () => {
-	const figure = '<figure class="adp-screenshot"><img src="/adp/x.webp" alt="A map"><figcaption><p><strong>Why it matters:</strong> </p></figcaption></figure>';
-	assert.match(run({ '/adp/tools/wardley/map/': page(wardleyMetas(), sources + figure) }), /does not say why it matters/);
+	const figure = '<figure class="adp-screenshot"><img src="/x.webp" alt="A map"><figcaption><p><strong>Why it matters:</strong> </p></figcaption></figure>';
+	assert.match(run({ '/tools/wardley/map/': page(wardleyMetas(), sources + figure) }), /does not say why it matters/);
 });
 
 test('7. internal links resolve', () => {
-	assert.match(run({ '/adp/tools/': page('', '<a href="/adp/tools/nowhere/">?</a>') }), /links to \/adp\/tools\/nowhere\/, which was not built/);
+	assert.match(run({ '/tools/': page('', '<a href="/tools/nowhere/">?</a>') }), /links to \/tools\/nowhere\/, which was not built/);
 });

@@ -24,6 +24,8 @@ export const builds: readonly Build[] = [
 	{ repository: 'etalii.adp.ide.thinkrail', public: true, workflow: 'build.yml' },
 	{ repository: 'etalii.adp.ide.plicea', public: true, workflow: 'build.yml' },
 	{ repository: 'etalii.adp.ide.plicea.site', public: true, workflow: 'build.yml' },
+	{ repository: 'etalii.adp.ide.akmeon', public: true, workflow: 'build.yml' },
+	{ repository: 'etalii.adp.ide.akmeon.site', public: true, workflow: 'build.yml' },
 	{ repository: 'etalii.adp.site', public: true, workflow: 'build.yml' },
 ];
 

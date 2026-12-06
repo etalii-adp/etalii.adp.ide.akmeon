@@ -10,15 +10,15 @@ import { docsSidebar } from './src/data/sidebar.ts';
 const sidebar = docsSidebar();
 
 export default defineConfig({
-	site: 'https://etalii.net',
-	base: '/adp',
+	site: 'https://akmeon.net',
+	base: '/',
 	trailingSlash: 'always',
-	outDir: './dist/adp',
+	outDir: './dist',
 	build: { format: 'directory' },
 	redirects,
 	integrations: [
 		starlight({
-			title: 'ADP',
+			title: 'Akmeon',
 			defaultLocale: 'root',
 			locales: { root: { label: 'English', lang: 'en' } },
 			favicon: '/favicon.svg',
@@ -26,11 +26,11 @@ export default defineConfig({
 			pagination: false,
 			// One sharing card for every page, so a link posted anywhere shows the mark and the tagline.
 			head: [
-				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://etalii.net/adp/og-image.png' } },
+				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://akmeon.net/og-image.png' } },
 				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
 				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
-				{ tag: 'meta', attrs: { property: 'og:image:alt', content: 'ADP, A Different Perspective: specialized diagrams, designers and editors' } },
-				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://etalii.net/adp/og-image.png' } },
+				{ tag: 'meta', attrs: { property: 'og:image:alt', content: 'Akmeon, the documentation of ADP: specialized diagrams, designers and editors' } },
+				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://akmeon.net/og-image.png' } },
 			],
 			customCss: ['./src/styles/theme.css', './src/styles/reference.css', './src/styles/article.css'],
 			sidebar,

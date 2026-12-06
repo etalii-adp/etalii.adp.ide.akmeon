@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://etalii.net/adp/contracts/source-lock.schema.json",
+  "$id": "https://akmeon.net/contracts/source-lock.schema.json",
   "title": "Source lock",
   "description": "sources/<short>/source.lock.json: the source record of every file a refresh procedure brought into this repository (spec 004 FR-005).",
   "type": "object",

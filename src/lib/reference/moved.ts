@@ -9,7 +9,7 @@ import { stemOf } from './examples';
 import { stubsOf } from './stubs';
 import { LATEST, languageHref } from './site';
 
-/** Old address without the base (`/dedl/0.1/schema/`) → new address with it (`/adp/disl/`). */
+/** Old address without the base (`/dedl/0.1/schema/`) → new address with it (`/disl/`). */
 export function movedReferenceRedirects(): Record<string, string> {
 	const entries: [string, string][] = [];
 	for (const language of registeredLanguages().filter((candidate) => candidate.movedTo)) {

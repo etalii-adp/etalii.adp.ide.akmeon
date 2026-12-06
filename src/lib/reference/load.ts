@@ -27,7 +27,7 @@ function validate(def: 'Languages' | 'Version', data: unknown, where: string): v
 		addFormats(validator);
 		validator.addSchema(JSON.parse(readFileSync(CONTRACT, 'utf8')));
 	}
-	const check = validator.getSchema(`https://etalii.net/adp/site/contracts/reference-data.schema.json#/$defs/${def}`)!;
+	const check = validator.getSchema(`https://akmeon.net/site/contracts/reference-data.schema.json#/$defs/${def}`)!;
 	if (!check(data)) {
 		const errors = check.errors!.map((e) => `${e.instancePath || '/'} ${e.message}`).join('; ');
 		throw new Error(`${where} does not match $defs/${def} of ${CONTRACT}: ${errors}`);

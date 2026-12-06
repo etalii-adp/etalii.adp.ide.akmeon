@@ -7,7 +7,7 @@ section: disl-overview
 
 import MermaidFigure from '../../../components/MermaidFigure.astro';
 
-DISL, the Diagram Specification Language, is the language in which a tool engineer specifies a diagram type: not one diagram, but the kind of diagram people can draw, and everything a runtime needs to support it. This page shows its main concepts and how they group together. It is an overview, not the specification: every term below is defined, with its rules, in the [DISL reference](/adp/disl/), and the section numbers given here point into it.
+DISL, the Diagram Specification Language, is the language in which a tool engineer specifies a diagram type: not one diagram, but the kind of diagram people can draw, and everything a runtime needs to support it. This page shows its main concepts and how they group together. It is an overview, not the specification: every term below is defined, with its rules, in the [DISL reference](/disl/), and the section numbers given here point into it.
 
 The source of this page is [`docs/disl-overview.md` in etalii.adp](https://github.com/etalii-adp/etalii.adp/blob/develop/docs/disl-overview.md); it describes the specification on etalii.adp's `develop` branch, which can be newer than the latest version published in the reference.
 
@@ -76,7 +76,7 @@ Every other layer refers to the metamodel; the metamodel refers to none of them.
 
 ## Storage: how it is kept
 
-**Persistence** (layer 8, section 11) declares exactly how a diagram is stored: its format, how it is split over files, how ids are generated, how elements and keys are ordered, which view data is kept, how precise numbers are, how old diagrams are migrated and how several people can edit at once. Two conforming runtimes saving the same diagram write byte-identical files. The stored diagram is a **DID definition**, specified by [DID](/adp/did/). When the model lives in a file that another tool owns, such as a Structurizr workspace or a FreeMind mind map, persistence names an [FBL](/adp/fbl/) binding instead, which reads that file and writes each change back as a minimal splice.
+**Persistence** (layer 8, section 11) declares exactly how a diagram is stored: its format, how it is split over files, how ids are generated, how elements and keys are ordered, which view data is kept, how precise numbers are, how old diagrams are migrated and how several people can edit at once. Two conforming runtimes saving the same diagram write byte-identical files. The stored diagram is a **DID definition**, specified by [DID](/did/). When the model lives in a file that another tool owns, such as a Structurizr workspace or a FreeMind mind map, persistence names an [FBL](/fbl/) binding instead, which reads that file and writes each change back as a minimal splice.
 
 ## Cross-cutting
 

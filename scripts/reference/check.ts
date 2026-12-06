@@ -16,7 +16,7 @@ export interface CheckContext {
 	dist: string;
 	/** Every published version of every language. */
 	versions: LoadedVersion[];
-	/** Addresses (`/adp/…/`) of every HTML page under `/adp/<language>/`, per language. */
+	/** Addresses (`/…/`) of every HTML page under `/<language>/`, per language. */
 	pages(language: string): string[];
 	/** The HTML of a page by address, or undefined when there is none. */
 	html(address: string): string | undefined;
@@ -138,7 +138,7 @@ checks.push({
 				const page = html(address)!;
 				if (page.includes('class="ref-stub"')) continue;
 				const canonical = /<link rel="canonical" href="([^"]*)"/.exec(page)?.[1];
-				const twin = new URL(twinPrefix + address.slice(latestPrefix.length), 'https://etalii.net').href;
+				const twin = new URL(twinPrefix + address.slice(latestPrefix.length), 'https://akmeon.net').href;
 				if (canonical !== twin) fail(`latest copy has rel="canonical" ${canonical ?? 'missing'}, expected ${twin}`, address);
 				if (page.includes('data-pagefind-body')) fail('latest copy is marked for the search index', address);
 			}
@@ -238,9 +238,9 @@ checks.push({
 	name: 'search',
 	run({ versions, bytes, fail }) {
 		if (versions.length === 0) return;
-		const listing = bytes('/adp/pagefind/indexed.json');
+		const listing = bytes('/pagefind/indexed.json');
 		if (!listing) {
-			fail('there is no search index; run npm run build, which runs build:search', '/adp/pagefind/');
+			fail('there is no search index; run npm run build, which runs build:search', '/pagefind/');
 			return;
 		}
 		const indexed = new Set(JSON.parse(listing.toString('utf8')) as string[]);
@@ -290,7 +290,7 @@ export async function runChecks(dist = 'dist'): Promise<{ failures: string[]; wa
 			dist,
 			versions,
 			pages: (language) =>
-				htmlFiles(join(dist, 'adp', language))
+				htmlFiles(join(dist, language))
 					.map((file) => '/' + relative(dist, file).split(sep).join('/'))
 					.map((address) => address.replace(/index\.html$/, ''))
 					.sort(),

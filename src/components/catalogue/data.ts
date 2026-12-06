@@ -35,7 +35,7 @@ export function uniqueSources(records: SourceRecord[]): SourceRecord[] {
 }
 
 export function toolHref(origin: string): string {
-	return `/adp/tools/${origin}/`;
+	return `/tools/${origin}/`;
 }
 
 export { bestState, isUsable, showsScreenshots };
@@ -50,5 +50,5 @@ export function screenshotImage(screenshot: Screenshot): ImageMetadata | undefin
 
 /** The tools overview with one filter option ticked: `focus` (a focus-area slug), `hosts` (a host id) or `state`. */
 export function filterHref(key: 'kind' | 'focus' | 'hosts' | 'state', value: string): string {
-	return `/adp/tools/?${key}=${encodeURIComponent(value)}`;
+	return `/tools/?${key}=${encodeURIComponent(value)}`;
 }

@@ -10,7 +10,7 @@ export function getStaticPaths() {
 		const versions = versionsOf(language.id);
 		return versions.filter((version) => servesSchema(version, versions)).map((version) => {
 			const id = String(version.schema().$id);
-			const pattern = new RegExp(`^https://etalii\\.net/adp${language.schemaAddress.replace('{version}', '([^/]+)').replace('{schema}', language.schema.replace(/[.]/g, '\\.'))}$`);
+			const pattern = new RegExp(`^https://(?:akmeon\\.net|etalii\\.net/adp)${language.schemaAddress.replace('{version}', '([^/]+)').replace('{schema}', language.schema.replace(/[.]/g, '\\.'))}$`);
 			const addressVersion = pattern.exec(id)?.[1];
 			if (!addressVersion || compareVersions(addressVersion, version.record.version) > 0) {
 				throw new Error(`The schema of ${language.short} ${version.record.version} has $id ${id}, which is not the address of this or an earlier version (schemaAddress in languages.json) (FR-009).`);
