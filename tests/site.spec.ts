@@ -2,7 +2,6 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { badgeOrigin, statsOrigin } from '../src/data/builds';
 import { visitorCounterOrigin } from '../src/data/visitors';
 import { examplesOf } from '../src/lib/reference/examples';
 import { latestOf } from '../src/lib/reference/load';
@@ -138,14 +137,11 @@ for (const address of checkOrder) {
 			await context.close();
 		});
 
-		test('loads nothing from another origin, bar the home page\'s build and statistics badges and the visitor counter, and sets no cookies', async ({ page, context, baseURL }) => {
+		test('loads nothing from another origin, bar the visitor counter, and sets no cookies', async ({ page, context, baseURL }) => {
 			const origins = new Set<string>();
 			page.on('request', (request) => {
 				const url = new URL(request.url());
-				// The build status and repository statistics badges on the home page are the allowed exceptions (FR-015).
-				if (isHome && url.origin === badgeOrigin && url.pathname.endsWith('/badge.svg')) return;
-				if (isHome && url.origin === statsOrigin && url.pathname.startsWith('/github/')) return;
-				// So is the visitor counter in the header, amended 2026-09-28.
+				// The visitor counter in the header is the one allowed exception (amended 2026-09-28).
 				if (url.origin === visitorCounterOrigin && url.pathname === '/api/hit') return;
 				origins.add(url.origin);
 			});
@@ -181,8 +177,6 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 	});
 
 	test('the domain root lands on the home page', async ({ page }) => {
-		// The home page's badges come from github.com and img.shields.io; its load event waits for them, which is not
-		// what these address tests are about, so they wait for the document alone.
 		await page.goto('/', { waitUntil: 'domcontentloaded' });
 		// The start page is the root of akmeon.net itself (etalii.adp spec 104, FR-011).
 		await expect(page.locator('h1')).toHaveText('Akmeon');
