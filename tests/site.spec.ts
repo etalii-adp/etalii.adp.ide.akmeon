@@ -68,7 +68,10 @@ function spreadSlowPages(addresses: string[]): string[] {
 	}
 	return ordered;
 }
-const checkOrder = spreadSlowPages(pages);
+// The root is Akmeon's splash, a page of its own outside the site's frame (Peter, 2026-12-07); it has checks of its
+// own below, in 'the splash at the root'.
+const splash = '/';
+const checkOrder = spreadSlowPages(pages.filter((address) => address !== splash));
 const wcagTags = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 
 async function expectNoViolations(page: Page) {
@@ -79,13 +82,13 @@ async function expectNoViolations(page: Page) {
 
 test('the build contains the pages of this feature', () => {
 	test.skip(only !== undefined, 'CHECK_PAGES_ONLY narrows the page list on purpose');
-	expect(pages).toEqual(expect.arrayContaining(['/404.html', '/', '/docs/', '/docs/specification-and-definition/', '/disl/', '/did/', '/tools/']));
+	expect(pages).toEqual(expect.arrayContaining(['/404.html', '/', '/about/', '/docs/', '/docs/specification-and-definition/', '/disl/', '/did/', '/tools/']));
 });
 
 for (const address of checkOrder) {
-	// The site's start page is / (Peter, 2026-11-27). / itself only redirects there in this build; the
-	// published site has the start page of etalii.adp's hosted experiment at / (deploy.yml).
-	const isHome = address === '/';
+	// The start page's text is /about/, behind the splash at the root (Peter, 2026-12-07); like the root before it, it
+	// has no breadcrumb.
+	const isHome = address === '/about/';
 	const isNotFound = address.endsWith('404.html');
 
 	test.describe(address, () => {
@@ -171,16 +174,12 @@ for (const address of checkOrder) {
 }
 
 test.describe('addresses (contracts/site-addresses.md)', () => {
-	test('the former start page /about/ redirects to the root without scripting', async ({ request }) => {
-		const html = await (await request.get('/about/')).text();
-		expect(html).toMatch(/<meta http-equiv="refresh" content="0; ?url=\/"/);
+	test('the start page\'s text is at /about/', async ({ page }) => {
+		await page.goto('/about/');
+		await expect(page.locator('h1')).toHaveText('About Akmeon');
+		await expect(page.getByRole('navigation', { name: 'Site parts' }).getByRole('link', { name: 'About' })).toHaveAttribute('aria-current', 'true');
 	});
 
-	test('the domain root lands on the home page', async ({ page }) => {
-		await page.goto('/', { waitUntil: 'domcontentloaded' });
-		// The start page is the root of akmeon.net itself (etalii.adp spec 104, FR-011).
-		await expect(page.locator('h1')).toHaveText('Where every tool is forged for its task');
-	});
 
 	test('the page-not-found page carries the site navigation', async ({ page }) => {
 		await page.goto('/404.html');
@@ -229,7 +228,7 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 		const page = await context.newPage();
 		// The counter never arrives: its slot must already have its final size.
 		await page.route(`${visitorCounterOrigin}/**`, () => {});
-		await page.goto('/', { waitUntil: 'domcontentloaded' });
+		await page.goto('/about/', { waitUntil: 'domcontentloaded' });
 		const slot = await page.locator('.adp-visitors').boundingBox();
 		expect(slot?.width).toBe(120);
 		expect(slot?.height).toBe(20);
@@ -262,7 +261,7 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 
 	test('the part marker follows the page', async ({ page }) => {
 		const current = page.getByRole('navigation', { name: 'Site parts' }).locator('[aria-current="true"]');
-		await page.goto('/', { waitUntil: 'domcontentloaded' });
+		await page.goto('/about/', { waitUntil: 'domcontentloaded' });
 		await expect(current).toHaveText('About');
 		for (const address of ['/docs/', '/docs/specification-and-definition/', '/disl/', '/did/', '/tools/']) {
 			await page.goto(address);
@@ -275,5 +274,60 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 		const crumbs = page.getByRole('navigation', { name: 'Breadcrumb' });
 		await expect(crumbs.getByRole('link', { name: 'Documentation' })).toHaveAttribute('href', '/docs/');
 		await expect(crumbs.locator('[aria-current="page"]')).toHaveText('DISL reference');
+	});
+});
+
+// The root of akmeon.net is Akmeon's splash, a page of its own before the site (Peter, 2026-12-07): the site's name in
+// a plain header with nothing beside it, the cloud, the stage's line and story, and the ways on.
+test.describe('the splash at the root', () => {
+	for (const colorScheme of ['light', 'dark'] as const) {
+		test(`passes WCAG 2.2 AA in the ${colorScheme} scheme`, async ({ browser }) => {
+			const context = await browser.newContext({ colorScheme });
+			const page = await context.newPage();
+			await page.goto(splash);
+			await expectNoViolations(page);
+			await context.close();
+		});
+	}
+
+	test('is complete with scripting disabled, and leads to the start page\'s text and the documentation', async ({ browser }) => {
+		const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 360, height: 800 } });
+		const page = await context.newPage();
+		await page.goto(splash);
+		await expect(page.locator('h1')).toHaveText('Where every tool is forged for its task');
+		await expect(page.locator('header')).toContainText('Akmeon');
+		await expect(page.getByRole('navigation', { name: 'Site parts' })).toHaveCount(0);
+		await expect(page.getByRole('link', { name: 'About', exact: true })).toHaveAttribute('href', '/about/');
+		await expect(page.getByRole('link', { name: 'Documentation' })).toHaveAttribute('href', '/docs/');
+		await expect(page.getByRole('link', { name: 'Tools' })).toHaveAttribute('href', '/tools/');
+		await context.close();
+	});
+
+	test('fits a 360 px wide screen', async ({ browser }) => {
+		const context = await browser.newContext({ viewport: { width: 360, height: 800 } });
+		const page = await context.newPage();
+		await page.goto(splash);
+		const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+		expect(overflow, 'horizontal overflow in px').toBeLessThanOrEqual(0);
+		await context.close();
+	});
+
+	test('keeps its buttons in place when the stage changes', async ({ page }) => {
+		await page.goto(splash);
+		const at = () => page.locator('.adp-splash-actions').evaluate((actions) => actions.getBoundingClientRect().top);
+		const first = await at();
+		for (const name of ['Specialized', 'Insight', 'Generic']) {
+			await page.getByRole('button', { name, exact: true }).click();
+			await page.waitForTimeout(600);
+			expect(await at()).toBe(first);
+		}
+	});
+
+	test('loads nothing from another origin and sets no cookies', async ({ page, context, baseURL }) => {
+		const origins = new Set<string>();
+		page.on('request', (request) => origins.add(new URL(request.url()).origin));
+		await page.goto(splash, { waitUntil: 'networkidle' });
+		expect([...origins]).toEqual([new URL(baseURL!).origin]);
+		expect(await context.cookies()).toEqual([]);
 	});
 });

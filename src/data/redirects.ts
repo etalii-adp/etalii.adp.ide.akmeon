@@ -10,9 +10,6 @@ import { movedReferenceRedirects } from '../lib/reference/moved.ts';
  * a redirect, so no chain forms (etalii.adp spec 002, T050).
  */
 export const redirects: Record<string, string> = {
-	// The site's start page was /about/ from 2026-11-27 until the site moved to the root of akmeon.net, where it is the
-	// start page itself (etalii.adp spec 104, FR-011).
-	'/about/': '/',
 	...facetRedirects(),
 	...designerRedirects(),
 	...movedReferenceRedirects(),

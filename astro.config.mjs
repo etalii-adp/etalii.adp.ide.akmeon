@@ -36,7 +36,6 @@ export default defineConfig({
 			sidebar,
 			components: {
 				Header: './src/components/Header.astro',
-				Hero: './src/components/Splash.astro',
 				PageTitle: './src/components/PageTitle.astro',
 				Footer: './src/components/Footer.astro',
 				SiteTitle: './src/components/Logo.astro',

@@ -1,0 +1,41 @@
+---
+// The root of akmeon.net is Akmeon's splash, a page of its own before the site (Peter, 2026-12-07): no part of the
+// documentation's frame, only the splash, whose About leads to the start page's text at /about/.
+import '@fontsource-variable/space-grotesk';
+import Splash from '../components/Splash.astro';
+
+const description =
+	'Akmeon is where the tools and languages of ADP are documented: specialized diagrams, designers and editors, each tuned for one task where a specialized visualization beats a generic diagram or plain text.';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Akmeon</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href="https://akmeon.net/" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<meta property="og:title" content="Akmeon" />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content="https://akmeon.net/og-image.png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="Akmeon, the documentation of ADP: specialized diagrams, designers and editors" />
+		<meta name="twitter:image" content="https://akmeon.net/og-image.png" />
+		<style>
+			html {
+				color-scheme: dark light;
+			}
+			body {
+				margin: 0;
+				font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+				line-height: 1.6;
+			}
+		</style>
+	</head>
+	<body>
+		<Splash />
+	</body>
+</html>
