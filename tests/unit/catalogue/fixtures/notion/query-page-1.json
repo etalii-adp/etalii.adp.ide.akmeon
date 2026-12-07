@@ -164,6 +164,10 @@
           "type": "select",
           "select": null
         },
+        "Plicea": {
+          "type": "select",
+          "select": null
+        },
         "Desktop": {
           "type": "select",
           "select": null
@@ -339,6 +343,10 @@
           "type": "select",
           "select": null
         },
+        "Plicea": {
+          "type": "select",
+          "select": null
+        },
         "Desktop": {
           "type": "select",
           "select": null
@@ -489,6 +497,10 @@
           "select": null
         },
         "Claude": {
+          "type": "select",
+          "select": null
+        },
+        "Plicea": {
           "type": "select",
           "select": null
         },

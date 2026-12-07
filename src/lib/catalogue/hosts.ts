@@ -23,10 +23,11 @@ const details: Record<HostId, Omit<CatalogueHost, 'id'>> = {
 	thinkrail: { name: 'ThinkRail', repository: 'etalii-adp/etalii.adp.ide.thinkrail', notionColumns: notionColumnNames.thinkrail },
 	notion: { name: 'Notion', repository: 'etalii-adp/etalii.adp.ide.notion', notionColumns: notionColumnNames.notion },
 	claude: { name: 'Claude', repository: 'etalii-adp/etalii.adp.ide.claude', notionColumns: notionColumnNames.claude },
+	plicea: { name: 'Plicea', repository: 'etalii-adp/etalii.adp.ide.plicea', notionColumns: notionColumnNames.plicea },
 };
 
 /**
- * The eight hosts, in the site's fixed order (src/data/order.ts). Desktop, ThinkRail, Notion and Claude keep no
+ * The nine hosts, in the site's fixed order (src/data/order.ts). Desktop, ThinkRail, Notion, Claude and Plicea keep no
  * catalogue the refresh reads, so their states come from their own Notion column.
  */
 export const catalogueHosts: readonly CatalogueHost[] = hostIds.map((id) => ({ id, ...details[id] }));
