@@ -179,7 +179,7 @@ test.describe('addresses (contracts/site-addresses.md)', () => {
 	test('the domain root lands on the home page', async ({ page }) => {
 		await page.goto('/', { waitUntil: 'domcontentloaded' });
 		// The start page is the root of akmeon.net itself (etalii.adp spec 104, FR-011).
-		await expect(page.locator('h1')).toHaveText('Akmeon');
+		await expect(page.locator('h1')).toHaveText('Where every tool is forged for its task');
 	});
 
 	test('the page-not-found page carries the site navigation', async ({ page }) => {
