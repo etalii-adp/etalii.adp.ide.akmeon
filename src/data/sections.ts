@@ -30,13 +30,15 @@ export interface Section {
 }
 
 export const parts: readonly Part[] = [
-	{ id: 'about', label: 'About', href: '/' },
+	{ id: 'about', label: 'About', href: '/about/' },
 	{ id: 'documentation', label: 'Documentation', href: '/docs/' },
 ];
 
 export const sections: readonly Section[] = [
-	// The site's start page, the root of akmeon.net (etalii.adp spec 104); /about/ redirects here.
+	// The root of akmeon.net is Akmeon's splash, a page of its own (src/pages/index.astro), and the start page's text is
+	// /about/ (Peter, 2026-12-07; it was the root from etalii.adp spec 104 until then).
 	{ id: 'home', label: 'Home', part: 'about', href: '/', status: 'available', deliveredBy: '001' },
+	{ id: 'about', label: 'About Akmeon', part: 'about', href: '/about/', status: 'available', deliveredBy: '001' },
 	{ id: 'docs', label: 'Introduction', part: 'documentation', href: '/docs/', status: 'available', deliveredBy: '001' },
 	// The six languages in which tools are specified and stored (etalii.adp spec 002, research R7).
 	{ id: 'specification', label: 'Specification & Definition', part: 'documentation', href: '/docs/specification-and-definition/', status: 'available', deliveredBy: 'etalii.adp 002' },

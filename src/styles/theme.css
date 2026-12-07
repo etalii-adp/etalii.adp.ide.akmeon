@@ -185,9 +185,3 @@ h4,
 		max-width: none;
 	}
 }
-
-/* The start page's splash (src/components/Splash.astro) paints its band from one edge of the window to the other;
-   the window never scrolls sideways for it. */
-html[data-has-hero] {
-	overflow-x: clip;
-}
