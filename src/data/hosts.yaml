@@ -1,4 +1,4 @@
-# The hosts ADP runs in, in their fixed order: the six IDE hosts (standalone, desktop, IntelliJ, VS Code, Eclipse, ThinkRail last), then Notion and Claude (data-model "IDE host", contracts/hosts.schema.json).
+# The hosts ADP runs in, in their fixed order: the six IDE hosts (standalone, desktop, IntelliJ, VS Code, Eclipse, ThinkRail last), then Notion, Claude and Plicea (data-model "IDE host", contracts/hosts.schema.json).
 # A host links only to something a visitor can reach; while a repository is private it says so instead.
 # Each host has an illustration on the home page, in the style of the focus-area ones; it is decorative.
 # Taken by hand on 2026-09-26 (plan, Complexity Tracking); spec 004 replaces this with a procedure.
@@ -114,5 +114,20 @@
     path: README.md
     revision: 313db618abd8b26eb9725f70d133d8a5fe80838d
     taken: 2026-10-25
+    method: manual
+    licence: Apache-2.0
+
+- id: plicea
+  name: Plicea
+  summary: A hosted solution IDE, in the browser and on your own computer, that holds a whole solution as one hierarchy and opens each of its parts in the specialized tool made for it, so the structure that ties the tools together can be seen and changed in one place.
+  state: available
+  link: https://plicea.net/
+  linkLabel: Plicea at plicea.net
+  illustration: ../assets/illustrations/host-plicea.svg
+  source:
+    repository: etalii-adp/etalii.adp.ide.plicea
+    path: README.md
+    revision: 3d6c8b856945086cd8dc90870110fcf127432214
+    taken: 2026-12-07
     method: manual
     licence: Apache-2.0

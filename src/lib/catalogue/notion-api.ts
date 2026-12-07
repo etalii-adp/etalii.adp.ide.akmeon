@@ -54,6 +54,7 @@ export const notionColumnNames = {
 	thinkrail: ['ThinkRail'],
 	notion: ['Notion'],
 	claude: ['Claude'],
+	plicea: ['Plicea'],
 } as const satisfies Record<string, readonly string[]>;
 
 export type NotionField = keyof typeof notionColumnNames;
@@ -158,6 +159,7 @@ export function parseNotionPages(pages: NotionPage[], previous: NotionSnapshot =
 				thinkrail: select(get('thinkrail')),
 				notion: select(get('notion')),
 				claude: select(get('claude')),
+				plicea: select(get('plicea')),
 			},
 			previousOrigin: text(get('previousOrigin')),
 		};
@@ -220,7 +222,7 @@ export interface NotionExport {
 	rows: Record<string, unknown>[];
 }
 
-const selectFields = new Set<NotionField>(['type', 'family', 'subfamily', 'standalone', 'desktop', 'intellij', 'vscode', 'eclipse', 'thinkrail', 'notion', 'claude']);
+const selectFields = new Set<NotionField>(['type', 'family', 'subfamily', 'standalone', 'desktop', 'intellij', 'vscode', 'eclipse', 'thinkrail', 'notion', 'claude', 'plicea']);
 
 /** The page id in a Notion page URL (its last 32 hex digits), as a dashed UUID. */
 export function pageIdFromUrl(url: string): string | null {

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Original artwork for akmeon.net, Apache-2.0: a folded sheet unfolding into one hierarchy of a solution, one of its parts holding a small diagram. -->
+  <style>
+    .a { stroke: #32cd32; }
+    .af { fill: #32cd32; }
+    .g { stroke: #aeb6be; }
+    .gf { fill: #aeb6be; }
+    .t { fill: #32cd32; fill-opacity: 0.15; }
+    @media (prefers-color-scheme: light) {
+      .a { stroke: #16782a; } .af { fill: #16782a; } .g { stroke: #49525b; } .gf { fill: #49525b; } .t { fill: #16782a; fill-opacity: 0.12; }
+    }
+  </style>
+  <path class="g" d="M12 34 L24 28 L36 34 L48 28 V88 L36 94 L24 88 L12 94 Z M24 28 V88 M36 34 V94" stroke-width="1.5"/>
+  <path class="g" d="M52 60 H62 M58 56 L62 60 L58 64" stroke-width="1.5"/>
+  <rect class="a t" x="88" y="14" width="40" height="20" rx="4"/>
+  <path class="a" d="M108 34 V44 M78 44 H138 M78 44 V52 M108 44 V52 M138 44 V52" stroke-width="2"/>
+  <rect class="a" x="68" y="52" width="20" height="16" rx="3" stroke-width="2"/>
+  <rect class="a t" x="96" y="52" width="24" height="44" rx="3"/>
+  <rect class="a" x="128" y="52" width="20" height="16" rx="3" stroke-width="2"/>
+  <circle class="af" cx="102" cy="64" r="3"/>
+  <circle class="af" cx="114" cy="74" r="3"/>
+  <circle class="af" cx="104" cy="86" r="3"/>
+  <path class="a" d="M102 64 L114 74 L104 86" stroke-width="1.5"/>
+</svg>

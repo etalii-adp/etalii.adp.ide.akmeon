@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Original artwork for akmeon.net, Apache-2.0: a running service with its heartbeat, above a strip of days with one incident. -->
+  <style>
+    .a { stroke: #32cd32; }
+    .af { fill: #32cd32; }
+    .g { stroke: #aeb6be; }
+    .gf { fill: #aeb6be; }
+    .t { fill: #32cd32; fill-opacity: 0.15; }
+    @media (prefers-color-scheme: light) {
+      .a { stroke: #16782a; } .af { fill: #16782a; } .g { stroke: #49525b; } .gf { fill: #49525b; } .t { fill: #16782a; fill-opacity: 0.12; }
+    }
+  </style>
+  <rect class="a t" x="36" y="16" width="88" height="48" rx="6"/>
+  <path class="a" d="M46 42 H62 L68 30 L76 54 L82 36 L88 42 H114" stroke-width="2"/>
+  <path class="g" d="M80 64 V76" stroke-width="1.5"/>
+  <rect class="af" x="14" y="82" width="8" height="18" rx="2"/>
+  <rect class="af" x="26" y="82" width="8" height="18" rx="2"/>
+  <rect class="af" x="38" y="82" width="8" height="18" rx="2"/>
+  <rect class="af" x="50" y="82" width="8" height="18" rx="2"/>
+  <rect class="af" x="62" y="82" width="8" height="18" rx="2"/>
+  <rect class="af" x="74" y="82" width="8" height="18" rx="2"/>
+  <rect class="af" x="86" y="82" width="8" height="18" rx="2"/>
+  <rect class="g" x="98" y="82" width="8" height="18" rx="2" stroke-width="2"/>
+  <rect class="af" x="110" y="82" width="8" height="18" rx="2"/>
+  <rect class="af" x="122" y="82" width="8" height="18" rx="2"/>
+  <rect class="af" x="134" y="82" width="8" height="18" rx="2"/>
+  <path class="g" d="M102 76 V70 M99 73 L102 70 L105 73" stroke-width="1.5"/>
+</svg>
