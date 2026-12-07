@@ -1,0 +1,47 @@
+{
+  "language": "ded",
+  "version": "0.3",
+  "status": "Draft",
+  "date": "2026-10-14",
+  "source": {
+    "kind": "git",
+    "repository": "etalii-adp/etalii.adp",
+    "path": "specifications/ded",
+    "revision": "0a95736782b8fdc0eac9beb12b9cc699f30468db",
+    "licence": "Apache-2.0",
+    "copyright": "Copyright © Peter Vrenken 2026"
+  },
+  "files": [
+    {
+      "name": "DED-specification.md",
+      "role": "prose",
+      "sha256": "e4595ca9865b4f8dc955c427a1a54458e94ba6051d81895b79f37678ed653788",
+      "size": 13059
+    },
+    {
+      "name": "ded.schema.json",
+      "role": "schema",
+      "sha256": "22c016c36c8f284f50b32eeb92bc441772a6398f2f5e8f2d79648e2aefc16587",
+      "size": 2029
+    },
+    {
+      "name": "library.ded",
+      "role": "other",
+      "sha256": "b4ee25f358d2e86476751745cd8525c14306f9877537e1f5ec5850cfeecc524d",
+      "size": 860
+    },
+    {
+      "name": "SPEC.md",
+      "role": "other",
+      "sha256": "c6d81bc37bdc1bfca6bfd3c80a01b9e183da1a3afa93abf2dbc5a655a6e2443c",
+      "size": 936
+    },
+    {
+      "name": "web-shop.md",
+      "role": "other",
+      "sha256": "21686afe706bf0bda543a1975abc2678ca1e0b4b575ed5c1f43006f9d937ef7f",
+      "size": 1691
+    }
+  ],
+  "retrieved": "2026-12-07T00:32:21Z"
+}
