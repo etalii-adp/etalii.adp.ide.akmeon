@@ -2,10 +2,13 @@
 // Replaces Starlight's Hero on the start page: Akmeon's splash (Peter, 2026-12-07). One cloud of points turns through
 // three pictures, generic diagrams, specialized tools and a handshake under a rising sun, and the line and the story
 // under it follow the picture. The first stage is in the page itself, so the page is complete without scripting.
+// The splash is a screen of its own before the start page's text: it fills the window under the header, edge to edge
+// (Peter, 2026-12-07). Every stage's line and story are in the page, laid over each other with only the current one
+// visible, so the space they take is always that of the longest and the buttons below never move.
 import { stages } from '../data/splash.ts';
 ---
 
-<div class="hero adp-splash">
+<div class="adp-splash">
 	<div class="adp-splash-stage">
 		<canvas role="img" aria-label="A cloud of points that turns from identical generic diagrams in separate frames into distinct specialized tools joined at one centre, and then into a handshake between flowing human lines and digital circuit traces, under a rising sun"></canvas>
 	</div>
@@ -27,9 +30,13 @@ import { stages } from '../data/splash.ts';
 			))
 		}
 	</div>
-	<p class="adp-splash-line" aria-live="polite">{stages[0].line}</p>
+	<div class="adp-splash-lines" aria-live="polite">
+		{stages.map((stage, index) => <p class:list={['adp-splash-line', { shown: index === 0 }]}>{stage.line}</p>)}
+	</div>
 	<h1 id="_top">Where every tool is <em>forged</em> for its task</h1>
-	<p class="adp-splash-story">{stages[0].story}</p>
+	<div class="adp-splash-stories">
+		{stages.map((stage, index) => <p class:list={['adp-splash-story', { shown: index === 0 }]}>{stage.story}</p>)}
+	</div>
 	<div class="adp-splash-actions">
 		<a class="primary" href="#what-adp-is">About</a>
 		<a href="/docs/">Documentation</a>
@@ -49,8 +56,8 @@ import { stages } from '../data/splash.ts';
 		const canvas = splash.querySelector('canvas')!;
 		const buttons = [...splash.querySelectorAll<HTMLButtonElement>('.adp-splash-pick button')];
 		const bars = [...splash.querySelectorAll<HTMLElement>('.adp-splash-bars i')];
-		const line = splash.querySelector<HTMLElement>('.adp-splash-line')!;
-		const story = splash.querySelector<HTMLElement>('.adp-splash-story')!;
+		const lines = [...splash.querySelectorAll<HTMLElement>('.adp-splash-line')];
+		const stories = [...splash.querySelectorAll<HTMLElement>('.adp-splash-story')];
 		// The cloud takes its colours from the band's own properties.
 		const rgbOf = (name: string): Rgb => {
 			const hex = getComputedStyle(splash).getPropertyValue(name).trim().replace('#', '');
@@ -65,14 +72,7 @@ import { stages } from '../data/splash.ts';
 		);
 		cloud.onturn = (index) => {
 			buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-			line.classList.add('out');
-			story.classList.add('out');
-			setTimeout(() => {
-				line.textContent = stages[index].line;
-				story.textContent = stages[index].story;
-				line.classList.remove('out');
-				story.classList.remove('out');
-			}, 260);
+			[lines, stories].forEach((texts) => texts.forEach((text, i) => text.classList.toggle('shown', i === index)));
 		};
 		buttons.forEach((button, index) => button.addEventListener('click', () => cloud.show(index, true)));
 		canvas.addEventListener('click', () => cloud.show((cloud.index + 1) % stages.length, true));
@@ -95,17 +95,28 @@ import { stages } from '../data/splash.ts';
 		--adp-splash-insight: #6ee76e;
 		--adp-splash-muted: #aeb6be;
 		--adp-splash-line: #3a4048;
+		color-scheme: dark;
+		position: relative;
+		isolation: isolate;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		/* the band fills the window under the header, with its content in the middle from top to bottom, as on
-		   etalii.net/adp; the rest of the start page follows below it */
 		justify-content: center;
-		min-height: calc(100svh - var(--sl-nav-height) - 2.5rem);
+		/* the whole window under the header: the content panel's padding is taken back above it */
+		min-height: calc(100svh - var(--sl-nav-height));
+		margin-block-start: -1.5rem;
+		padding: 2rem 0;
 		text-align: center;
-		border-color: rgb(233 151 90 / 0.22);
+		color: var(--adp-band-text);
+	}
+	/* the band behind it runs from one edge of the window to the other, with no frame */
+	.adp-splash::before {
+		content: '';
+		position: absolute;
+		inset: 0 calc(50% - 50vw);
+		z-index: -1;
 		background:
-			radial-gradient(ellipse 70% 60% at 50% 30%, rgb(233 151 90 / 0.12), transparent 70%),
+			radial-gradient(ellipse 60% 60% at 50% 34%, rgb(233 151 90 / 0.12), transparent 70%),
 			repeating-linear-gradient(0deg, var(--adp-band-line) 0 1px, transparent 1px 2.5rem),
 			repeating-linear-gradient(90deg, var(--adp-band-line) 0 1px, transparent 1px 2.5rem),
 			var(--adp-band-bg);
@@ -171,9 +182,31 @@ import { stages } from '../data/splash.ts';
 		transform-origin: left;
 		transform: scaleX(0);
 	}
+	.adp-splash-lines,
+	.adp-splash-stories {
+		display: grid;
+		width: 100%;
+	}
+	.adp-splash-line,
+	.adp-splash-story {
+		grid-area: 1 / 1;
+		visibility: hidden;
+		opacity: 0;
+		transform: translateY(4px);
+		transition:
+			opacity 0.26s,
+			transform 0.26s,
+			visibility 0s 0.26s;
+	}
+	.adp-splash-line.shown,
+	.adp-splash-story.shown {
+		visibility: visible;
+		opacity: 1;
+		transform: none;
+		transition-delay: 0.26s, 0.26s, 0s;
+	}
 	.adp-splash-line {
 		margin: 0.65rem 0 0;
-		min-height: 1.6em;
 		color: var(--adp-splash-accent);
 		font-weight: 600;
 	}
@@ -189,22 +222,11 @@ import { stages } from '../data/splash.ts';
 		color: var(--adp-splash-accent);
 	}
 	.adp-splash-story {
+		justify-self: center;
 		max-width: 62ch;
-		min-height: 8em;
 		margin: 0.9rem 0 0;
 		color: var(--adp-splash-muted);
 		text-wrap: pretty;
-	}
-	.adp-splash-line,
-	.adp-splash-story {
-		transition:
-			opacity 0.26s,
-			transform 0.26s;
-	}
-	.adp-splash-line.out,
-	.adp-splash-story.out {
-		opacity: 0;
-		transform: translateY(4px);
 	}
 	.adp-splash-actions {
 		display: flex;
