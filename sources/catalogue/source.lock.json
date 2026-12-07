@@ -1,11 +1,11 @@
 {
   "procedure": "refresh-catalogue",
-  "refreshedAt": "2026-12-01T02:28:13.293Z",
+  "refreshedAt": "2026-12-07T02:34:23.320Z",
   "sourceHeads": {
-    "etalii-adp/etalii.adp.ide.eclipse": "59d855d9f4cd390659fe52746ed29d48309b285f",
-    "etalii-adp/etalii.adp.ide.intellij": "06f4c08d19bfcb5a736ff21f5b59f1eda15353b9",
-    "etalii-adp/etalii.adp.ide.standalone": "f4a034960687141ae6633b9607941ac4907b79d8",
-    "etalii-adp/etalii.adp.ide.vscode": "ae3b381707888925abd61971948e278a77fa232f"
+    "etalii-adp/etalii.adp.ide.eclipse": "44e890050aa435acc31a5797047b152fdcb9b66b",
+    "etalii-adp/etalii.adp.ide.intellij": "1e0b035fc51db0587670cfd39e106f46dd361f00",
+    "etalii-adp/etalii.adp.ide.standalone": "1cd04850a42af3b8671290ace44963bebc6a2458",
+    "etalii-adp/etalii.adp.ide.vscode": "574ead57c2cc6b829a2d143290c2fa0f69c7db37"
   },
   "releases": {
     "etalii-adp/etalii.adp.ide.eclipse": null,
@@ -14,8 +14,8 @@
       "commit": "ca25447faa5c6ffdb79dbbc1d288edc05b1a632f"
     },
     "etalii-adp/etalii.adp.ide.standalone": {
-      "tag": "v0.1.3968-alpha",
-      "commit": "f4a034960687141ae6633b9607941ac4907b79d8"
+      "tag": "v0.1.3971-alpha",
+      "commit": "1cd04850a42af3b8671290ace44963bebc6a2458"
     },
     "etalii-adp/etalii.adp.ide.vscode": {
       "tag": "v0.2.7",
@@ -23,16 +23,16 @@
     }
   },
   "config": {
-    "procedures/config/states.json": "d30bec77756dbf5449d20c4d0537be0098b3f5e6ab6f6e0f109be37c366b7d27"
+    "procedures/config/states.json": "cfe8f38759ff6a3a69cd736da6ed6f2c991725e5aa021f00abd0a6a124db125a"
   },
   "files": [
     {
       "path": "intellij/tools.md",
       "repository": "etalii-adp/etalii.adp.ide.intellij",
       "sourcePath": "docs/tools.md",
-      "commit": "dc9c6973fa1a9e1580d14bbd9b85840a0106dabd",
-      "gitBlob": "a9f8f21933584f58d78d96d4fabc8d2ba1c66aaf",
-      "sha256": "535ca8c2874dc1c823913806bc77c1862d5d8b18694a3aa990bc75fdd0dbe47d",
+      "commit": "f6c0f9751e37e200d92e2049a32184a7eddfd95f",
+      "gitBlob": "ead1212aa4babf77ca1c4a0ab044ee5394923015",
+      "sha256": "a838bc5c1376d91bced076731aada6c751502de43f423b99ae7e63a0284384cb",
       "licence": "Apache-2.0"
     },
     {
@@ -48,9 +48,9 @@
       "path": "vscode/tools.md",
       "repository": "etalii-adp/etalii.adp.ide.vscode",
       "sourcePath": "docs/tools.md",
-      "commit": "44d71e260a2a4228f583fd1303dd2ff8a6980e03",
-      "gitBlob": "f1f00ddf1fd36aed804499e63b612e4b930f6c28",
-      "sha256": "8665cddda16e30267938b31faf9cb791feaaef5878379cbf453c217be9daa5e7",
+      "commit": "c889ca544e173461db19b7c81c84e4746c2bc3dc",
+      "gitBlob": "3f6abbce35d8f6a2c7e2e4a916f89ced3fe229a3",
+      "sha256": "b509551009cfc1a0c367ca8f30722f9a97db9b3f131bbf26566e2fc215d3cc1f",
       "licence": "Apache-2.0"
     }
   ],
