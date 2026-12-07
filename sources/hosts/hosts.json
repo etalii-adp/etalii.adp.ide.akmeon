@@ -20,14 +20,14 @@
     "repository": "etalii-adp/etalii.adp.ide.intellij",
     "state": "available",
     "facts": {
-      "catalogueCommit": "dc9c6973fa1a9e1580d14bbd9b85840a0106dabd",
+      "catalogueCommit": "f6c0f9751e37e200d92e2049a32184a7eddfd95f",
       "usableTools": 2,
       "toolsInProgress": 2,
       "latestRelease": {
         "tag": "v0.1.0",
         "commit": "ca25447faa5c6ffdb79dbbc1d288edc05b1a632f"
       },
-      "developHead": "06f4c08d19bfcb5a736ff21f5b59f1eda15353b9"
+      "developHead": "1e0b035fc51db0587670cfd39e106f46dd361f00"
     },
     "link": "https://github.com/etalii-adp/etalii.adp.ide.intellij/releases/tag/v0.1.0"
   },
@@ -36,14 +36,14 @@
     "repository": "etalii-adp/etalii.adp.ide.vscode",
     "state": "available",
     "facts": {
-      "catalogueCommit": "44d71e260a2a4228f583fd1303dd2ff8a6980e03",
+      "catalogueCommit": "c889ca544e173461db19b7c81c84e4746c2bc3dc",
       "usableTools": 9,
       "toolsInProgress": 12,
       "latestRelease": {
         "tag": "v0.2.7",
         "commit": "85103526453e0d59d7daa1068ab81f0b4047bbfb"
       },
-      "developHead": "ae3b381707888925abd61971948e278a77fa232f"
+      "developHead": "574ead57c2cc6b829a2d143290c2fa0f69c7db37"
     },
     "link": "https://github.com/etalii-adp/etalii.adp.ide.vscode/releases/tag/v0.2.7"
   },
@@ -56,7 +56,7 @@
       "usableTools": 0,
       "toolsInProgress": 0,
       "latestRelease": null,
-      "developHead": "59d855d9f4cd390659fe52746ed29d48309b285f"
+      "developHead": "44e890050aa435acc31a5797047b152fdcb9b66b"
     },
     "link": "https://github.com/etalii-adp/etalii.adp.ide.eclipse"
   }
