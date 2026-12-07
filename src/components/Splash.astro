@@ -98,6 +98,10 @@ import { stages } from '../data/splash.ts';
 		display: flex;
 		flex-direction: column;
 		align-items: center;
+		/* the band fills the window under the header, with its content in the middle from top to bottom, as on
+		   etalii.net/adp; the rest of the start page follows below it */
+		justify-content: center;
+		min-height: calc(100svh - var(--sl-nav-height) - 2.5rem);
 		text-align: center;
 		border-color: rgb(233 151 90 / 0.22);
 		background:
