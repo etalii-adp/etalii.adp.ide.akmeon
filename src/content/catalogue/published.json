@@ -1,4 +1,5 @@
 [
+  "adp/ai-prompt-queue",
   "ansible/structure",
   "azure-devops/pipeline",
   "c4/code",
