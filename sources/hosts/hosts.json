@@ -8,12 +8,12 @@
       "usableTools": 33,
       "toolsInProgress": 39,
       "latestRelease": {
-        "tag": "v0.1.3971-alpha",
-        "commit": "1cd04850a42af3b8671290ace44963bebc6a2458"
+        "tag": "v0.1.3975-alpha",
+        "commit": "967a6866644bfedf93b6a81bae27697e67f05579"
       },
-      "developHead": "1cd04850a42af3b8671290ace44963bebc6a2458"
+      "developHead": "967a6866644bfedf93b6a81bae27697e67f05579"
     },
-    "link": "https://github.com/etalii-adp/etalii.adp.ide.standalone/releases/tag/v0.1.3971-alpha"
+    "link": "https://github.com/etalii-adp/etalii.adp.ide.standalone/releases/tag/v0.1.3975-alpha"
   },
   {
     "host": "intellij",
@@ -27,7 +27,7 @@
         "tag": "v0.1.0",
         "commit": "ca25447faa5c6ffdb79dbbc1d288edc05b1a632f"
       },
-      "developHead": "1e0b035fc51db0587670cfd39e106f46dd361f00"
+      "developHead": "299c08437c699fe6090600ebb782ec84ac5822e8"
     },
     "link": "https://github.com/etalii-adp/etalii.adp.ide.intellij/releases/tag/v0.1.0"
   },
