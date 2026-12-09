@@ -7,7 +7,7 @@
     "kind": "git",
     "repository": "etalii-adp/etalii.adp",
     "path": "specifications/fbl",
-    "revision": "838cc53f8fda80243552ceedadb64dfb22081d29",
+    "revision": "4ce2b9cbd19290b2fec3bb3ee297f89f2f6988ba",
     "licence": "Apache-2.0",
     "copyright": "Copyright © Peter Vrenken 2026"
   },
@@ -69,8 +69,8 @@
     {
       "name": "FBL-specification.md",
       "role": "prose",
-      "sha256": "808c21beea329bbc7c2f5f107f2025e1c6cfbfb7fdf10eaee1530fab5da089b6",
-      "size": 232746
+      "sha256": "e23b4c21bbf631ae5d0b905a4d4a5b0621ed6269bc8ec72ad801274be099a7a9",
+      "size": 233258
     },
     {
       "name": "fbl.schema.json",
@@ -93,8 +93,8 @@
     {
       "name": "sankey.fbl",
       "role": "document",
-      "sha256": "c3da240887bb16d2bada80f76b2ba4739c91ad42eba8eef8aa07691c81072763",
-      "size": 4970
+      "sha256": "caeac7abc65d37a2e8e445bc8c1f28e895ef57d789c1fa0e79e696bbd64b96e1",
+      "size": 5030
     },
     {
       "name": "SPEC.md",
@@ -117,8 +117,8 @@
     {
       "name": "supply-chain.fbl",
       "role": "document",
-      "sha256": "51239f81601e01f1b52bc01adcb7f9c5c1d21396cd792d652e8c0ae232c0b983",
-      "size": 6870
+      "sha256": "10ca1b4ae791d71b22d516a8292a3218c317134389f5bda356d69bae0b675441",
+      "size": 6930
     },
     {
       "name": "timeline.fbl",
@@ -169,5 +169,5 @@
       "size": 7300
     }
   ],
-  "retrieved": "2026-12-06T22:00:28Z"
+  "retrieved": "2026-12-09T02:10:44Z"
 }
