@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-14T15:52:10.534Z",
+  "retrievedAt": "2026-12-14T16:16:11.480Z",
   "rows": [
     {
       "page": "430be2fd-05b6-812a-b4d3-e115d72018d7",
@@ -48,7 +48,7 @@
       ],
       "family": null,
       "subfamily": null,
-      "theory": "Threshold cascade (knockout) models, as in cascading failure and dependency analysis; states are worked out as a least fixed point, so a cycle never turns itself red. First built in Plicea, read with an LALR(1) grammar of Lark.",
+      "theory": "Threshold cascade (knockout) models, as in cascading failure and dependency analysis; states are worked out as a least fixed point, so a cycle never turns itself red. Why it exists, with examples and a city power outage: [When does a system fail?](https://akmeon.net/docs/cascading-dependency-graph/)",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
