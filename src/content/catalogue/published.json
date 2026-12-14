@@ -1,5 +1,6 @@
 [
   "adp/ai-prompt-queue",
+  "adp/cascading-dependency-graph",
   "ansible/structure",
   "azure-devops/pipeline",
   "c4/code",
