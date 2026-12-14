@@ -3,6 +3,7 @@
 import './scripts/reference/versioning-mode.ts';
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import sitemap from '@astrojs/sitemap';
 import { redirects } from './src/data/redirects.ts';
 import { docsSidebar } from './src/data/sidebar.ts';
 
@@ -17,6 +18,9 @@ export default defineConfig({
 	build: { format: 'directory' },
 	redirects,
 	integrations: [
+		// The sitemap lists every page a search engine should find. The `latest` copies of the reference say their
+		// versioned twin is the canonical page, so only the twin is listed; scripts/assemble-root.mjs checks the rest.
+		sitemap({ filter: page => !/^https:\/\/akmeon\.net\/[^/]+\/latest\//.test(page) }),
 		starlight({
 			title: 'Akmeon',
 			defaultLocale: 'root',
