@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-14T16:16:11.480Z",
+  "retrievedAt": "2026-12-14T16:21:00.805Z",
   "rows": [
     {
       "page": "430be2fd-05b6-812a-b4d3-e115d72018d7",
@@ -49,6 +49,94 @@
       "family": null,
       "subfamily": null,
       "theory": "Threshold cascade (knockout) models, as in cascading failure and dependency analysis; states are worked out as a least fixed point, so a cycle never turns itself red. Why it exists, with examples and a city power outage: [When does a system fail?](https://akmeon.net/docs/cascading-dependency-graph/)",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "🛠️ Work-in-progress"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "436be2fd-05b6-81b1-989e-df09615bd40e",
+      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "origin": "adp/knowledge-base",
+      "name": "Knowledge base",
+      "type": "Designer",
+      "purpose": "Keep the decisions, insights and questions of a project as one list, beside the work they are about.",
+      "description": "A knowledge base keeps what a team learns along the way, its decisions, insights and open questions, as a list of entries in the project itself. Each entry has its kind and its text, so a decision can be found again with the reason it was taken, and an open question is not forgotten once the meeting is over.",
+      "whySpecialized": "Decisions and questions scattered over chats and documents are lost; a designer that keeps them as typed entries in one file of the project makes them findable and versioned with the work.",
+      "fileExtension": ".kb.yaml",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "🛠️ Work-in-progress"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "436be2fd-05b6-8152-8b27-ebd687c0f42a",
+      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "origin": "adp/scribbles",
+      "name": "Scribbles",
+      "type": "Diagram",
+      "purpose": "Draw by hand, with shapes, arrows and text, on a surface several people can draw on at once.",
+      "description": "Scribbles is a surface to draw on by hand, beside the structured tools of a project: strokes, shapes, connection lines, callouts and text, selected, moved and changed like any other element. It is where a thought is sketched before it has a shape of its own, and it stays in the project next to the diagrams and designers it leads to. Several people can draw on the same Scribbles at once through Collaborate, each seeing the others' strokes as they are drawn.",
+      "whySpecialized": "A sketch belongs next to the work it is about; a drawing surface that is one file of the project keeps it versioned, shareable and in the same hierarchy as the tools it leads to, rather than in a separate whiteboard app.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Humans and agents together",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; drawing kept as one file of the project, shared live through Collaborate.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "436be2fd-05b6-812c-be8e-daa9f48264bc",
+      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "origin": "adp/technology-radar",
+      "name": "Technology radar",
+      "type": "Diagram",
+      "purpose": "Show how far along the curve of the hype each technology is.",
+      "description": "The technology radar places every technology a team follows on the curve of the hype: the trigger, the peak of inflated expectations, the trough of disillusionment, the slope of enlightenment and the plateau of productivity. Each one is a point at its place along the curve, so a team sees at a glance which technologies are still promises, which have disappointed and which are ready to rely on.",
+      "whySpecialized": "Where a technology is in its life cycle is a position on one curve; a dedicated diagram keeps every technology on that curve, which a list or a generic chart leaves to the reader.",
+      "fileExtension": ".radar.yaml",
+      "focusAreas": [
+        "Technology assessment"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "After the Gartner hype cycle; see also the [Gartner hype cycle graph](https://akmeon.net/tools/gartner/hypecycle-graph/), which follows trends through their phases over the years.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -1063,6 +1151,35 @@
       "previousOrigin": null
     },
     {
+      "page": "436be2fd-05b6-8187-ba0e-d3396cf354bc",
+      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "origin": "editor/html",
+      "name": "HTML editor",
+      "type": "Editor",
+      "purpose": "Edit an HTML document where it shows, as a browser shows it, without touching the rest of the file.",
+      "description": "The HTML editor shows an HTML document as a browser shows its body, with its own style and nothing that runs or loads. Paragraphs, headings, lists, quotes and blocks of code are typed in where they show, and a change changes that element and nothing else of the file: the head, the scripts and every element left out are kept byte for byte. Everything else, such as a table or a form, shows as it looks and is changed as text. The document can be looked at in the widths of a desktop, a tablet and a phone.",
+      "whySpecialized": "Editing HTML as source hides what a reader sees; editing it in a generic rich text editor rewrites the whole file. An editor that changes only the element typed in keeps the file as it was written.",
+      "fileExtension": ".html",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[HTML Living Standard](https://html.spec.whatwg.org/). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "3f8be2fd-05b6-8145-9b9b-de7ca80eb232",
       "lastEditedTime": "2026-12-14T15:51:32.807Z",
       "origin": "editor/json",
@@ -1114,7 +1231,7 @@
         "thinkrail": null,
         "notion": null,
         "claude": null,
-        "plicea": null
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
@@ -1826,6 +1943,36 @@
         "notion": null,
         "claude": null,
         "plicea": null
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "436be2fd-05b6-8109-a152-c77a1c46bd5f",
+      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "origin": "github/spec-kit",
+      "name": "Spec Kit designer",
+      "type": "Designer",
+      "purpose": "See the features a project specifies with GitHub Spec Kit as a dashboard: how far each one is and what is left to do.",
+      "description": "The Spec Kit designer shows the features a project specifies with GitHub Spec Kit the way a dashboard would: how many there are, how far each one is, and what is left to do. Every feature shows its stage (specified, planned, tasks written, implementing or done), which of its documents exist, and how many of its tasks are done. Open a feature to read its specification, plan, research, data model, quickstart, contracts, checklists and tasks as tabs, as formatted text with a table of contents or as the file's own text; the constitution the plans are checked against is one click away. Its Tasks tab lists the tasks of a feature by phase. Tick a task when it is done and untick it when it is not; the designer changes only the box of that task in tasks.md, so the file stays exactly as Spec Kit and your agent wrote it. Right-click a task, or a selection of tasks, to copy a prompt that asks an agent to implement them, or to copy their ids. A Spec Kit is added to a level from the Toolbox: its file, ending in .speckit.yaml, names the folder that holds .specify/ and specs/.",
+      "whySpecialized": "Spec Kit keeps a feature in a folder of Markdown files; a designer reads the whole folder at once and shows the stage, documents and task progress of every feature side by side, which a file tree and a text editor leave to the reader.",
+      "fileExtension": ".speckit.yaml",
+      "focusAreas": [
+        "Software delivery",
+        "Humans and agents together"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[GitHub Spec Kit](https://github.com/github/spec-kit): spec-driven development, with a specification, plan and tasks per feature. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
