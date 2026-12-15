@@ -69,5 +69,15 @@
   "notion": {
     "gartner-hype-cycle-graph-light.png": "gartner/hypecycle-graph",
     "gartner-hype-cycle-graph.png": "gartner/hypecycle-graph"
+  },
+  "plicea": {
+    "cascading-dependency-graph.png": "adp/cascading-dependency-graph",
+    "html-editor.png": "editor/html",
+    "knowledge-base.png": "adp/knowledge-base",
+    "nato-vector-graphics.png": "nato/nvg",
+    "prompt-queue.png": "adp/ai-prompt-queue",
+    "scribbles.png": "adp/scribbles",
+    "spec-kit.png": "github/spec-kit",
+    "technology-radar.png": "adp/technology-radar"
   }
 }

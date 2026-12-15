@@ -14,6 +14,30 @@
   "notion--gartner-hype-cycle-graph-light": {
     "whyItMatters": "In Notion's light appearance the add-on takes the page's look, with the toolbox and the property grid beside the drawing, so the graph reads as a part of the page it is embedded in."
   },
+  "plicea--cascading-dependency-graph": {
+    "whyItMatters": "One failed service is marked critical and the colours show at once how far the failure reaches: what goes down with it, what only wavers and what keeps working, which an ordinary dependency graph leaves to the reader to work out."
+  },
+  "plicea--html-editor": {
+    "whyItMatters": "An HTML page is edited as it will look, with a formatting bar and the widths of a desktop, tablet and phone, so release notes or a web page are written without reading markup."
+  },
+  "plicea--knowledge-base": {
+    "whyItMatters": "A decision log is a table of entries with their type, status, owner and date as labels, each linked to the diagram it is about, so decisions, insights and open questions are kept and found in one place."
+  },
+  "plicea--nato-vector-graphics": {
+    "whyItMatters": "An NVG overlay of an outage response is drawn on its map with the military symbols its codes stand for, so a file that is otherwise XML with symbol codes is read as the situation it describes."
+  },
+  "plicea--prompt-queue": {
+    "whyItMatters": "Prompts wait in the order they will be sent, each with its state, so it shows at a glance which one the agent already took, which one it is working on and which are still to come, while the next prompts are written in the meantime."
+  },
+  "plicea--scribbles": {
+    "whyItMatters": "A rough sketch of a platform drawn with pens, markers, shapes and lines, the way it would be drawn on a whiteboard, but kept as a file in the project beside the documents it explains."
+  },
+  "plicea--spec-kit": {
+    "whyItMatters": "The features a team specified with Spec Kit are counted and shown as cards, each with its state and the steps it went through, so how far the specifications are is read from one page instead of a folder of Markdown files."
+  },
+  "plicea--technology-radar": {
+    "whyItMatters": "Technologies are placed on the curve of the hype and coloured by how long until they are productive, so where each one stands, and when to act on it, is read from one picture."
+  },
   "standalone--agent-activity-diagram": {
     "whyItMatters": "One picture shows which agents work on which specification of which project, where and on what system: projects in the middle, their specifications with tasks by status around them, then agents, branches with their pull requests, and environments, so a day of human and agent work reads at a glance."
   },
@@ -155,6 +179,12 @@
   "vscode--agent-behavior-modelling": {
     "whyItMatters": "An agent's Markdown instructions open as a behavior tree inside VS Code, with the ADP Toolbox offering every kind of step and ADP Properties showing the selected node, so the behavior can be read and changed beside the code the agent works on."
   },
+  "vscode--causal-loop": {
+    "whyItMatters": "A causal loop diagram kept in a plain .cld text file opens inside VS Code: its variables joined by links that show their polarity and delays, and each claimed loop marked reinforcing or balancing from the signs on its own links, while every change is written back to the file."
+  },
+  "vscode--dependency-graph": {
+    "whyItMatters": "A dependency graph kept in a plain .dgr file opens inside VS Code with its named nodes on rows and every depends-on edge drawn with an arrowhead, so what waits on what is read from the picture, and each change is written back to the file."
+  },
   "vscode--gartner-hypecycle-graph-light": {
     "whyItMatters": "A hype cycle file opens as its graph inside VS Code, each trend a banner coloured by phase on the year axis, with the ADP Toolbox and the selected trend's dates and phases in ADP Properties, here in the light theme."
   },
@@ -164,22 +194,16 @@
   "vscode--mindmap": {
     "whyItMatters": "A FreeMind map opens inside VS Code with its root in the middle and its branches to both sides, and the selected node's text, notes and link in ADP Properties, so a map kept beside the code is read and edited without leaving the editor."
   },
-  "vscode--causal-loop": {
-    "whyItMatters": "A causal loop diagram kept in a plain .cld text file opens inside VS Code: its variables joined by links that show their polarity and delays, and each claimed loop marked reinforcing or balancing from the signs on its own links, while every change is written back to the file."
-  },
-  "vscode--dependency-graph": {
-    "whyItMatters": "A dependency graph kept in a plain .dgr file opens inside VS Code with its named nodes on rows and every depends-on edge drawn with an arrowhead, so what waits on what is read from the picture, and each change is written back to the file."
-  },
-  "vscode--value-stream-map": {
-    "whyItMatters": "A value stream kept in a plain .vsm file opens inside VS Code as one flow from trigger to outcome, each step with its performer, process time and wait time, and the state's totals beside it, so where the time goes, and how two states compare, is read without adding anything up."
+  "vscode--post-incident-review": {
+    "whyItMatters": "A post-incident review kept as Markdown opens inside VS Code as a page of sections, its summary times, impact and a timeline strip of the events, so the review is written and read in its shape while the file stays plain Markdown."
   },
   "vscode--slo-map": {
     "whyItMatters": "An OpenSLO YAML file opens inside VS Code as a map of the SLO, its objective, SLI, alert policy and notification targets, with placeholders for what the file only names, so how an objective is measured and who is told when it slips is seen at a glance while the YAML stays the source."
   },
-  "vscode--post-incident-review": {
-    "whyItMatters": "A post-incident review kept as Markdown opens inside VS Code as a page of sections, its summary times, impact and a timeline strip of the events, so the review is written and read in its shape while the file stays plain Markdown."
-  },
   "vscode--timeline": {
     "whyItMatters": "A timeline kept in a plain .tml file opens inside VS Code with its periods as bars on their rows under a ruler of years and the connections between them drawn with arrowheads, so what happened when, and what led to what, is read from one picture while the file stays the source."
+  },
+  "vscode--value-stream-map": {
+    "whyItMatters": "A value stream kept in a plain .vsm file opens inside VS Code as one flow from trigger to outcome, each step with its performer, process time and wait time, and the state's totals beside it, so where the time goes, and how two states compare, is read without adding anything up."
   }
 }

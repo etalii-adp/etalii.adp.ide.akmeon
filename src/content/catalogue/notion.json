@@ -2451,6 +2451,36 @@
       "previousOrigin": null
     },
     {
+      "page": "437be2fd-05b6-8113-8ee8-e6159bc91ddb",
+      "lastEditedTime": "2026-12-15T00:10:00.000Z",
+      "origin": "nato/nvg",
+      "name": "NATO Vector Graphics data",
+      "type": "Designer",
+      "purpose": "Draw and read a NATO Vector Graphics overlay on its map, with its military symbols, areas and lines, and see what is wrong in the file at its line.",
+      "description": "NATO Vector Graphics data opens an NVG overlay, the XML format NATO uses to exchange the symbols and shapes of a situation, on a map. Its units, posts and sites are drawn as the military symbols they stand for, beside the areas and lines of the overlay, each with its label. Switch to a table to see every element of the overlay with what its symbol stands for, and link an element to an item of another document. Draw points, lines and areas from the Toolbox, pick a symbol from its group, and change an element in its Properties. The file is checked against the NVG schema whenever it changes, and every mistake shows in Problems at its line and column. The overlay is a plain file in your project, shared live with others through Collaborate, and an agent can add, change and remove its elements.",
+      "whySpecialized": "An NVG file is XML that names its symbols by codes; a dedicated designer draws those codes as the symbols they stand for, in their places on a map, and checks the file against its schema, which a text editor or a generic diagram cannot.",
+      "fileExtension": ".nvg",
+      "focusAreas": [
+        "Service management",
+        "Humans and agents together"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "NATO Vector Graphics (NVG) 2.0.2, NATO's XML format for overlays of military symbols, read against its XSD; symbols per APP-6 (B by default, D selectable), drawn by mil-sym-ts.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "🛠️ Work-in-progress"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "3e7be2fd-05b6-81ab-a342-ec180cfbdee0",
       "lastEditedTime": "2026-12-14T15:51:32.807Z",
       "origin": "neo4j/cypher",

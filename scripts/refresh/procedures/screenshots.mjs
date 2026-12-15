@@ -15,6 +15,8 @@ export const NOT_A_DESIGNER = 'none';
 const ide = (host) => ({ repository: `etalii-adp/etalii.adp.ide.${host}`, ref: 'develop', paths: ['docs/screenshots/*.png', README, ...CATALOGUE_PATHS], host });
 /** Notion, the fifth host: the same screenshots folder, and no catalogue (its tools' states come from Notion's own column). */
 const notion = { repository: 'etalii-adp/etalii.adp.ide.notion', ref: 'develop', paths: ['docs/screenshots/*.png', README], host: 'notion' };
+/** Plicea: the same screenshots folder, and no catalogue either (its tools' states come from Notion's Plicea column). */
+const plicea = { repository: 'etalii-adp/etalii.adp.ide.plicea', ref: 'develop', paths: ['docs/screenshots/*.png', README], host: 'plicea' };
 
 const cells = (line) => line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((cell) => cell.trim());
 const unquote = (cell) => cell.replace(/^`(.*)`$/, '$1');
@@ -97,7 +99,7 @@ export default {
 	id: 'refresh-screenshots',
 	short: 'screenshots',
 	what: 'screenshots',
-	sources: [...['standalone', 'intellij', 'vscode', 'eclipse'].map(ide), notion],
+	sources: [...['standalone', 'intellij', 'vscode', 'eclipse'].map(ide), notion, plicea],
 	usesReleases: true,
 	derivedFiles: ['*/screenshots.json'],
 	configFiles: ['screenshots.json', 'states.json'],
