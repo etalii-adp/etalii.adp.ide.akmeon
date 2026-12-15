@@ -38,7 +38,7 @@ The images of the ADP tools in Notion, and how each was taken.
 | \`gartner-hype-cycle-graph-light.png\` | \`gartner-hype-cycle-graph/digital-trends/\` → \`digital-trends.ghg\` | The same in the light appearance. |
 `;
 
-/** The standalone fixture with four valid screenshots and a release, the other hosts as empty repositories unless `notion` gives the Notion repository's files. */
+/** The standalone fixture with four valid screenshots and a release, the other hosts (Plicea's included) as empty repositories unless `notion` gives the Notion repository's files. */
 function setup({ mapping = MAPPING, notion = { 'README.md': 'notion\n' } } = {}) {
 	const source = makeRepo(
 		{
@@ -50,7 +50,7 @@ function setup({ mapping = MAPPING, notion = { 'README.md': 'notion\n' } } = {})
 		},
 		{ tags: ['v1.0.0'] },
 	);
-	const others = [...['intellij', 'vscode', 'eclipse'].map((host) => [host, makeRepo({ 'README.md': `${host}\n` })]), ['notion', makeRepo(notion)]];
+	const others = [...['intellij', 'vscode', 'eclipse'].map((host) => [host, makeRepo({ 'README.md': `${host}\n` })]), ['notion', makeRepo(notion)], ['plicea', makeRepo({ 'README.md': 'plicea\n' })]];
 	const site = makeSite({ config: { 'screenshots.json': mapping } });
 	cleanups.push(source.cleanup, site.cleanup, ...others.map(([, repo]) => repo.cleanup));
 	const args = ['--source', `etalii-adp/etalii.adp.ide.standalone=${source.dir}`, ...others.flatMap(([host, repo]) => ['--source', `etalii-adp/etalii.adp.ide.${host}=${repo.dir}`])];
