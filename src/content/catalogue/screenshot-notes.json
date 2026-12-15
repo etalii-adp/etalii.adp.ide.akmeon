@@ -205,5 +205,125 @@
   },
   "vscode--value-stream-map": {
     "whyItMatters": "A value stream kept in a plain .vsm file opens inside VS Code as one flow from trigger to outcome, each step with its performer, process time and wait time, and the state's totals beside it, so where the time goes, and how two states compare, is read without adding anything up."
+  },
+  "plicea--causal-loop-diagram": {
+    "whyItMatters": "The congestion of a grid operator's charging strategy drawn as variables and causal links in Plicea, with each loop marked as reinforcing or balancing, so the feedback behind a problem is read at a glance."
+  },
+  "plicea--dependency-graph": {
+    "whyItMatters": "The steps of a rollout laid out from left to right in Plicea, each with what it waits for and the state it is in, so the order of the work and what holds it up are plain."
+  },
+  "plicea--hierarchical-requirements": {
+    "whyItMatters": "Goals and the requirements under them as one indented list in Plicea, each with its id, priority and state, kept in a Markdown file the whole team can read."
+  },
+  "plicea--hype-cycle-graph": {
+    "whyItMatters": "Technologies drawn as bars through the phases of the hype over the years in Plicea, with the events on them and a filter by tag, so a portfolio's expectations can be followed over time."
+  },
+  "plicea--knowledge-table": {
+    "whyItMatters": "The work of a platform's releases as a table in Plicea, with its states, areas and owners as labels and the totals under the columns, so a team keeps its knowledge in one place it can sort and filter."
+  },
+  "plicea--markdown-editor": {
+    "whyItMatters": "An architecture overview edited in place as rich text in Plicea, with the formatting bar above it, while the file stays plain Markdown in the project."
+  },
+  "plicea--mind-map": {
+    "whyItMatters": "Smart charging in the middle of a mind map in Plicea, its branches spreading to both sides in their own colours, so the options of a question are explored without losing the whole."
+  },
+  "plicea--timeline": {
+    "whyItMatters": "The elements and moments of a rollout on a scale of months in Plicea, with the links between them, so a roadmap shows both its dates and what follows from what."
+  },
+  "plicea--wardley-map": {
+    "whyItMatters": "A value chain mapped from the visible to the invisible and from genesis to commodity in Plicea, so the choice of what to build and what to buy rests on where each component stands."
+  },
+  "plicea--ai-agent": {
+    "whyItMatters": "An outage triage agent described in one form in Plicea: its model, instructions, tools and guardrails, with its evaluation set linked, so what an agent may do is written down where the team can review it."
+  },
+  "plicea--ai-evaluation-set": {
+    "whyItMatters": "The scenarios an AI is judged by as a table in Plicea, a failed one standing out among those that passed, so the quality of a model or agent is read at a glance."
+  },
+  "plicea--ai-model": {
+    "whyItMatters": "A load forecast model described in one form in Plicea, from its training data to the error it must stay below and where it is served, each linked to the item it names."
+  },
+  "plicea--ai-prompt": {
+    "whyItMatters": "A prompt kept as its own Markdown file in Plicea, beside the agents that use it, so the words an AI is given are reviewed and versioned like code."
+  },
+  "plicea--map-view": {
+    "whyItMatters": "Open outages drawn on the base map of Utrecht in Plicea, with the districts, feeders and substations as layers switched on beside the map and a filter above it, so a situation is read where it happens."
+  },
+  "plicea--notebook": {
+    "whyItMatters": "A forecast error analysis opened as a notebook in Plicea, beside the queries and data it reads."
+  },
+  "plicea--query": {
+    "whyItMatters": "A SQL query kept as its own item in Plicea, highlighted, so the question asked of the data lives beside the views and notebooks built on it."
+  },
+  "plicea--csharp-console-application": {
+    "whyItMatters": "A C# console application shown as a canvas in Plicea: its program and the groups of its code, with how they depend on each other, while the files stay ordinary C#."
+  },
+  "plicea--csharp-file": {
+    "whyItMatters": "A C# program opened in the place it has in its application in Plicea, highlighted, next to the designs it implements."
+  },
+  "plicea--python-project": {
+    "whyItMatters": "A Python project shown as a canvas in Plicea: its package and its tests, each card listing the modules it holds."
+  },
+  "plicea--python-file": {
+    "whyItMatters": "A Python module opened in the place it has in its project in Plicea, highlighted, next to the designs it implements."
+  },
+  "plicea--mobile-app": {
+    "whyItMatters": "A technicians' mobile app shown as a canvas in Plicea: the group of its screens and its theme, each opening in its own designer."
+  },
+  "plicea--geojson-data": {
+    "whyItMatters": "The substations of a grid as points on the base map of Utrecht in Plicea, the map data that map views and overlays draw on."
+  },
+  "plicea--graph-query": {
+    "whyItMatters": "A query over a knowledge graph with its result as a table under it in Plicea, so a question and its answer are read together."
+  },
+  "plicea--graph-view": {
+    "whyItMatters": "The network of one substation drawn from a knowledge graph in Plicea, from the substation down to its service points, each kind of node in its colour."
+  },
+  "plicea--knowledge-graph": {
+    "whyItMatters": "The nodes of a grid's knowledge graph as a table in Plicea, a tab per type and how many relations each has, with its queries and views kept inside it."
+  },
+  "plicea--ontology-model": {
+    "whyItMatters": "The entity types of an asset model drawn with their attributes and relations in Plicea, the shared meaning that schemas map their fields to."
+  },
+  "plicea--data-pipeline": {
+    "whyItMatters": "A data pipeline from its sources to Bronze and Silver drawn in Plicea, each step in the colour of its kind and the one with a problem marked."
+  },
+  "plicea--schema": {
+    "whyItMatters": "A JSON Schema edited as a form in Plicea, each field with its type, constraint and the ontology attribute it maps to, and the unmapped ones marked."
+  },
+  "plicea--data-source": {
+    "whyItMatters": "Where smart meter readings come from, described in one form in Plicea: connection, schedule, format, schema and the pipeline it feeds."
+  },
+  "plicea--vocabulary": {
+    "whyItMatters": "A SKOS vocabulary of asset types kept as Turtle in the ontology in Plicea, beside the models that use its terms."
+  },
+  "plicea--environment": {
+    "whyItMatters": "A production environment described in one form in Plicea: region, tier, replicas, address and how it is released to."
+  },
+  "plicea--release-pipeline": {
+    "whyItMatters": "A release to production drawn as its stages in Plicea, with the approval gate marked, so what a change passes through is plain."
+  },
+  "plicea--test-suite": {
+    "whyItMatters": "The cases of an end-to-end test suite as a table in Plicea, each with its result, owner and duration, and Run All above them."
+  },
+  "plicea--validation-procedure": {
+    "whyItMatters": "Data quality rules as a table in Plicea, the failed rule and the rules without an owner standing out."
+  },
+  "plicea--web-page": {
+    "whyItMatters": "The home page of a customer portal designed as it will look in Plicea, with the desktop, tablet and phone widths above it and its components in the Toolbox."
+  },
+  "plicea--theme": {
+    "whyItMatters": "The look of a portal set in one form in Plicea: its colours, fonts, base size, corner radius and density."
+  },
+  "plicea--typescript-component": {
+    "whyItMatters": "A TypeScript component linked in from another repository and shown as a canvas in Plicea: its source, tests and stories."
+  },
+  "plicea--typescript-file": {
+    "whyItMatters": "The TypeScript of a map component opened in the place it has in its component in Plicea, highlighted."
+  },
+  "plicea--solution": {
+    "whyItMatters": "A whole platform on one canvas in Plicea: its areas, what each holds and how they depend on each other, with a note beside them."
+  },
+  "plicea--area": {
+    "whyItMatters": "The data analysis area of a platform as a canvas in Plicea: its groups of views, queries, notebooks, maps and map data."
   }
 }

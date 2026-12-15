@@ -2,6 +2,125 @@
   "retrievedAt": "2026-12-14T16:21:00.805Z",
   "rows": [
     {
+      "page": "437be2fd-05b6-81ed-b0c0-d31af38a38dd",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/ai-agent",
+      "name": "Agent",
+      "type": "Designer",
+      "purpose": "Describe an AI agent as a form: its model, its instructions, the tools it may use and the guardrails it works within.",
+      "description": "Agent describes an AI agent of your solution in one form: the model it runs on, its instructions, the tools it may call, and its guardrails, such as the actions that need a person's approval, the evaluation set it is measured against and whether it hands over to a person. The agent's tools and evaluation set link to the items of the project that describe them, so you follow them with one click.",
+      "whySpecialized": "An agent is a set of related choices, not free text: a form keeps its model, tools and guardrails in fields that link to the rest of the project, where a text file would leave them as words nobody checks.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Humans and agents together"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea, kept as a folder of the project.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-815c-b1fa-d3ccd51b917c",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/ai-evaluation-set",
+      "name": "Evaluation set",
+      "type": "Designer",
+      "purpose": "Keep the scenarios an AI is evaluated on as a table, each with its result, owner and duration, and run them all.",
+      "description": "Evaluation set keeps the scenarios an AI model or agent is judged by, one row each, with whether it passed or failed, who owns it and how long it took. Run All runs the set again. Because the set is a JSON Lines file of the project, a model and an agent both point to it, and a change to it is versioned with the work.",
+      "whySpecialized": "An evaluation set is a list of cases with a result each: a table shows at a glance what passed and what failed, which a JSON Lines file read line by line does not.",
+      "fileExtension": ".eval.jsonl",
+      "focusAreas": [
+        "Humans and agents together",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; stored as JSON Lines.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81bb-b576-f63379311b12",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/ai-model",
+      "name": "AI model",
+      "type": "Designer",
+      "purpose": "Describe an AI model as a form: its base model, target, training data, quality bar, retraining and where it is served.",
+      "description": "AI model describes a model of your solution in one form: its base model and what it predicts, the features and training data it learns from, the evaluation set and the error it must stay below, how often it is retrained, and the environment it is served in. Each of these links to the item in the project that describes it.",
+      "whySpecialized": "A model's description is a set of linked choices; a form keeps them in fields that point to the data, evaluation set and environment they name, which a text file cannot.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Humans and agents together",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea, kept as a folder of the project.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8128-b895-c855c70eee1d",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/ai-prompt",
+      "name": "Prompt",
+      "type": "Editor",
+      "purpose": "Write a prompt for an AI as a Markdown file of the project, kept beside the agents and models that use it.",
+      "description": "Prompt is the editor for one prompt of your solution: the instructions an agent or model is given, written as Markdown with numbered lines. It sits in the project beside the agents that use it, so a prompt is reviewed, versioned and changed like the rest of the work.",
+      "whySpecialized": "A prompt is part of the solution, not a note: keeping it as its own kind of file lets the project show it with the agents that use it and an agent find and change it.",
+      "fileExtension": ".prompt.md",
+      "focusAreas": [
+        "Humans and agents together",
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; stored as Markdown.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "430be2fd-05b6-812a-b4d3-e115d72018d7",
       "lastEditedTime": "2026-12-14T15:51:32.807Z",
       "origin": "adp/ai-prompt-queue",
@@ -18,6 +137,35 @@
       "family": null,
       "subfamily": null,
       "theory": "Defined in etalii.adp as a DESL specification with an FBL binding to Markdown (definitions/designers/prompt-queue.*), so every host can build the same designer; first built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-817d-b988-c1795d1b51d5",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/area",
+      "name": "Area",
+      "type": "Diagram",
+      "purpose": "See an area of a solution as a canvas of its groups and items, each card listing what it holds.",
+      "description": "Area is one part of a solution, such as data analysis, shown as a canvas of its groups and items, each as a card listing what it holds. Items are added from the Toolbox, and any of them opens in its own tool.",
+      "whySpecialized": "An area gathers related work; its canvas shows what is in it and how it is organised at a glance.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; kept as the .adp of its folder.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -63,6 +211,241 @@
       "previousOrigin": null
     },
     {
+      "page": "437be2fd-05b6-8156-a156-c5610de9be73",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/csharp-console-application",
+      "name": "C# console application",
+      "type": "Diagram",
+      "purpose": "See a C# console application as a canvas of its program and the groups of its code, with the links between them.",
+      "description": "C# console application shows an application of your solution as a canvas: its program, and the groups its code is organised in, each as a card listing what it holds, with arrows for how they depend on each other. Open any file from it in the C# editor. The application is a folder of the project with its own project file, so it builds as any .NET console application does.",
+      "whySpecialized": "The structure of an application is easier to grasp as parts and their links than as a folder listing; the canvas shows both while the files stay ordinary C#.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; a .NET console project.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81c2-9d5c-f55204686b68",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/csharp-file",
+      "name": "C# file",
+      "type": "Editor",
+      "purpose": "Read and edit a C# file of the solution, highlighted, in the place it has in its application.",
+      "description": "C# file is the editor for one C# source file, highlighted, with numbered lines. It opens from the application it belongs to, so the code is read in the place it has in the solution.",
+      "whySpecialized": "Code belongs in the hierarchy of the solution it serves; opening it there keeps it next to the designs it implements.",
+      "fileExtension": ".cs",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8105-aa0e-ff44e2d63365",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/data-pipeline",
+      "name": "Data pipeline",
+      "type": "Diagram",
+      "purpose": "Draw a data pipeline as its steps from sources to sinks, each with its kind, and see a step's problem marked.",
+      "description": "Data pipeline draws how data flows through your solution: from its sources through steps that validate, transform and map it, to the tables it lands in. Each step shows its kind in its colour, a step with a problem is marked and listed in Problems, and Run runs the pipeline. New steps come from the Toolbox.",
+      "whySpecialized": "A pipeline is a flow; drawing its steps in order shows where data comes from and where it goes, which a configuration file does not.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery",
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-812d-acd0-d97026c19429",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/data-source",
+      "name": "Data source",
+      "type": "Designer",
+      "purpose": "Describe where data comes from as a form: its connection, schedule, format, schema, the pipeline it feeds and its owner.",
+      "description": "Data source describes one source of your solution's data in a form: how it is reached and how often, where its credentials are kept, its format and schema, the pipeline it feeds and who owns it. The schema and pipeline link to their items.",
+      "whySpecialized": "A source is a handful of linked facts; a form keeps them complete and linked to the schema and pipeline they name.",
+      "fileExtension": ".source.yaml",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; stored as YAML.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-817a-989e-ef14df246d3a",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/environment",
+      "name": "Environment",
+      "type": "Designer",
+      "purpose": "Describe a deployment environment as a form: region, tier, replicas, address and how it is released to.",
+      "description": "Environment describes one environment your solution runs in, in a form: its region and tier, how many replicas it runs, its address, the release pipeline that deploys to it, whether that needs an approval, and where its secrets are kept.",
+      "whySpecialized": "An environment is a set of settings that pipelines and models refer to; a form keeps them complete and linked.",
+      "fileExtension": ".env.yaml",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; stored as YAML.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81a2-a5e4-dba389153bb7",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/geojson-data",
+      "name": "GeoJSON data",
+      "type": "Designer",
+      "purpose": "Read and edit GeoJSON map data on a map, or as a table of features with their geometry and properties.",
+      "description": "GeoJSON data opens a GeoJSON file of your project on a map, its points, lines and areas drawn with their names on the base map, and draws new ones from the Toolbox. Switch to a table to see its features with their kind of geometry and their properties, each property a column. The file is used as a layer by map views and as the base of NVG overlays.",
+      "whySpecialized": "A GeoJSON file is a list of features in places: a map shows where they are and a table edits them like data, neither of which a JSON editor does.",
+      "fileExtension": ".geojson",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[RFC 7946, The GeoJSON Format](https://www.rfc-editor.org/rfc/rfc7946)",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8187-a94a-efe2ef86e1b1",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/graph-query",
+      "name": "Graph query",
+      "type": "Editor",
+      "purpose": "Write a query over a knowledge graph and see its result as a table or a graph, with Run.",
+      "description": "Graph query is the editor for one query over a knowledge graph of your project: the pattern of nodes and relations it matches and what it returns, highlighted, with its result as a table below it after Run. Switch to a graph to see what it found drawn as nodes and relations.",
+      "whySpecialized": "A graph query is read best next to what it finds: showing the result as a table or a graph under the query makes a mistake visible at once.",
+      "fileExtension": ".gql",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; its grammar is the library tool graph-query.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81d5-b37a-e7802e147c2e",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/graph-view",
+      "name": "Graph view",
+      "type": "Diagram",
+      "purpose": "Draw what a query finds in a knowledge graph as nodes and relations, each kind of node in its colour.",
+      "description": "Graph view draws a part of a knowledge graph: the nodes a query finds and the relations between them, laid out as a tree or in rings, each kind of node in its own colour as the legend says. The query is shown above the drawing and can be changed there.",
+      "whySpecialized": "Relations are what a graph is about; drawing them shows paths and clusters that rows of a table hide.",
+      "fileExtension": ".gview",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "436be2fd-05b6-81b1-989e-df09615bd40e",
       "lastEditedTime": "2026-12-14T15:51:32.807Z",
       "origin": "adp/knowledge-base",
@@ -92,6 +475,298 @@
       "previousOrigin": null
     },
     {
+      "page": "437be2fd-05b6-818c-bb0e-fdab07b8e10e",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/knowledge-graph",
+      "name": "Knowledge graph",
+      "type": "Designer",
+      "purpose": "Keep a knowledge graph's nodes and relations as tables per type, with its queries and views beside them.",
+      "description": "Knowledge graph keeps the nodes of a graph and the relations between them, shown as a table of nodes with their type and how many relations lead to and from them, with a tab per type. Its queries and graph views are items inside it, so the questions asked of the graph live with it. Switch to a canvas to see what it holds.",
+      "whySpecialized": "A graph needs both its data and the questions asked of it; one item holding nodes, relations, queries and views keeps them together.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81b8-8366-ea5fd4c42baa",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/map-view",
+      "name": "Map view",
+      "type": "Diagram",
+      "purpose": "Show map data on a map in layers, each in its colour, filtered by a query, with a table of what it shows beside it.",
+      "description": "Map view draws the map data of your project on a map: areas, lines and points from GeoJSON files as layers, each in its own colour and switched on or off beside the map, and filtered by a condition above it, such as only the outages that are open. Switch to a table to see the features it shows. The view is a small file that names its layers and filter, so the same data is shown in several ways without copying it.",
+      "whySpecialized": "Geographic data only makes sense in its place: a map with layers and a filter shows where things are and how they relate, which a table of coordinates cannot.",
+      "fileExtension": ".gmap",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; layers read from GeoJSON map data, base map from OpenStreetMap.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-810c-b210-ed7749aef57e",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/mobile-app",
+      "name": "Mobile app",
+      "type": "Diagram",
+      "purpose": "See a mobile app as a canvas of its screens and its theme, each opened in its own designer.",
+      "description": "Mobile app shows an app of your solution as a canvas: the groups of its screens and its theme, each as a card. A screen opens in the web page designer and the theme in the theme designer, so the whole app is designed in one place.",
+      "whySpecialized": "An app is screens plus a look; showing them together as one item lets you see and change the app as a whole.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8183-b8ee-f04ce5dff785",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/notebook",
+      "name": "Notebook",
+      "type": "Editor",
+      "purpose": "Read and edit a Jupyter notebook's code in the project, beside the queries and data it analyses.",
+      "description": "Notebook opens a Jupyter notebook of your project and shows its code, highlighted, so an analysis is read and changed beside the queries, views and data it works on.",
+      "whySpecialized": "A notebook is an analysis that belongs to the data it reads; keeping it as an item of the project places it with that data, rather than in a separate notebook server.",
+      "fileExtension": ".ipynb",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Jupyter notebook format](https://nbformat.readthedocs.io/)",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81a3-a62a-cda46e3cd772",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/ontology-model",
+      "name": "Ontology model",
+      "type": "Diagram",
+      "purpose": "Draw the entity types of a domain with their attributes and the relations between them.",
+      "description": "Ontology model draws the types of things your solution knows about, such as substations, feeders and meters, as boxes with their attributes and types, with the relations between them labelled. Schemas map their fields to these entity types, so the model is the shared meaning of the data.",
+      "whySpecialized": "A domain model is entities and relations; a diagram shows how they connect, which a list of definitions does not.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81ec-a8dc-d4a22fde27bd",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/python-file",
+      "name": "Python file",
+      "type": "Editor",
+      "purpose": "Read and edit a Python module of the solution, highlighted, in the place it has in its project.",
+      "description": "Python file is the editor for one Python module, highlighted, with numbered lines. It opens from the project it belongs to, so the code is read in the place it has in the solution.",
+      "whySpecialized": "Code belongs in the hierarchy of the solution it serves; opening it there keeps it next to the designs it implements.",
+      "fileExtension": ".py",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81b9-b6d0-eb246e36ff39",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/python-project",
+      "name": "Python project",
+      "type": "Diagram",
+      "purpose": "See a Python project as a canvas of its packages and tests, with the cards of what each holds.",
+      "description": "Python project shows a Python project of your solution as a canvas: its packages and its tests, each as a card listing the modules it holds, with arrows for how they relate. Open any module from it in the Python editor. The project keeps its own pyproject.toml, so it runs as any Python project does.",
+      "whySpecialized": "A project's structure is easier to grasp as parts and their links than as a folder listing; the canvas shows both while the files stay ordinary Python.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8183-a86f-f7eca27d0c35",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/query",
+      "name": "Query",
+      "type": "Editor",
+      "purpose": "Write a SQL query over the project's data, highlighted, kept beside the views and notebooks that use it.",
+      "description": "Query is the editor for one SQL query of your solution, highlighted, with numbered lines. It sits beside the views, notebooks and maps that use it, so the question asked of the data is kept, reviewed and versioned with the answers built on it.",
+      "whySpecialized": "A query is shared by several views and notebooks; keeping it as its own item lets the project show who uses it and keep it in one place.",
+      "fileExtension": ".sql",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; stored as SQL.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81b4-8473-c1e47928f692",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/release-pipeline",
+      "name": "Release pipeline",
+      "type": "Diagram",
+      "purpose": "Draw a release pipeline as its stages, gates, deployments and tests, with a gate's problem marked.",
+      "description": "Release pipeline draws how a change reaches an environment: its stages, approval gates, deployments and tests in order, each in the colour of its kind. A stage with a problem is marked and listed in Problems, and Run runs the pipeline. New stages come from the Toolbox.",
+      "whySpecialized": "A release is a sequence with gates; drawing it shows what a change passes through, which a CI file hides.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81c2-8d3b-df8fdf3724fa",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/schema",
+      "name": "Schema",
+      "type": "Designer",
+      "purpose": "Edit a JSON Schema as a form of its fields, with their types, constraints and where each maps to in the ontology.",
+      "description": "Schema edits a JSON Schema of your solution as a form: its format, version and compatibility, what uses it, and a table of its fields with their type, whether they are required, their constraints and the entity attribute in the ontology each maps to. A field that maps to nothing is marked.",
+      "whySpecialized": "A schema is a list of fields with rules; a form shows each field's rules and meaning in one row, which raw JSON Schema spreads over many lines.",
+      "fileExtension": ".schema.json",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[JSON Schema](https://json-schema.org/)",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "436be2fd-05b6-8152-8b27-ebd687c0f42a",
       "lastEditedTime": "2026-12-14T15:51:32.807Z",
       "origin": "adp/scribbles",
@@ -108,6 +783,36 @@
       "family": null,
       "subfamily": null,
       "theory": "First built in Plicea; drawing kept as one file of the project, shared live through Collaborate.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8163-92f5-e56ccf7d16ba",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/solution",
+      "name": "Solution",
+      "type": "Diagram",
+      "purpose": "See a whole solution as a canvas of its areas, each with what it holds, the links between them and notes.",
+      "description": "Solution is the top of a project in Plicea: its areas, such as ingestion, ontology, AI and portal, each as a card listing what it holds, laid out on a canvas with arrows for how they depend on each other and notes beside them. Open any area or item from it.",
+      "whySpecialized": "A solution is easier to grasp as its parts and their links than as a tree of folders; the canvas shows both.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Systems and strategy",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; kept as the .adp of the project's root folder.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -147,6 +852,210 @@
         "notion": "⛔ Not planned",
         "claude": "⛔ Not planned",
         "plicea": "🛠️ Work-in-progress"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-81be-9cfe-c44e26ade1bc",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/test-suite",
+      "name": "Test suite",
+      "type": "Designer",
+      "purpose": "Keep a test suite's cases as a table, each with its result, owner and duration, and run them all.",
+      "description": "Test suite keeps the cases of one suite, one row each, with whether it passed, failed or has not run, who owns it and how long it took. Run All runs the suite again.",
+      "whySpecialized": "A suite is a list of cases with a result each; a table shows the state of the whole at a glance.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8178-8eee-db630d178761",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/theme",
+      "name": "Theme",
+      "type": "Designer",
+      "purpose": "Set the colours, fonts, sizes, corner radius and density of a portal or app in one form.",
+      "description": "Theme sets the look of a portal or app in one form: its brand, surface and text colours, the fonts of headings and body, the base size, the corner radius and the density. Every page that uses the theme follows it.",
+      "whySpecialized": "A theme is a small set of choices every page depends on; a form keeps them in one place.",
+      "fileExtension": ".theme.json",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; stored as JSON.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-812c-a128-fc33d45a0e1d",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/typescript-component",
+      "name": "TypeScript component",
+      "type": "Diagram",
+      "purpose": "See a TypeScript component as a canvas of its source, tests and stories, with the cards of what each holds.",
+      "description": "TypeScript component shows a component of your solution as a canvas: its source, its tests and its stories, each as a card listing the files it holds. A component can live in another repository and be linked into the project at a branch or tag; it then opens read-only from there.",
+      "whySpecialized": "A component is code, tests and stories together; the canvas shows them as one part of the solution.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8172-95e2-eb00c4ecfb37",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/typescript-file",
+      "name": "TypeScript file",
+      "type": "Editor",
+      "purpose": "Read and edit a TypeScript file of the solution, highlighted, in the place it has in its component.",
+      "description": "TypeScript file is the editor for one TypeScript or TSX source file, highlighted, with numbered lines. It opens from the component it belongs to, so the code is read in the place it has in the solution.",
+      "whySpecialized": "Code belongs in the hierarchy of the solution it serves; opening it there keeps it next to the designs it implements.",
+      "fileExtension": ".ts",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-812a-b908-e5a9c42f8b66",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/validation-procedure",
+      "name": "Validation procedure",
+      "type": "Designer",
+      "purpose": "Keep the rules a check consists of as a table, each with its result, owner and duration, and run them all.",
+      "description": "Validation procedure keeps the rules or steps of a check, such as the data quality rules of a platform, one row each, with its result, its owner and how long it took. A rule without an owner is marked. Run All runs the procedure again.",
+      "whySpecialized": "A procedure is a list of rules with an outcome each; a table makes the failing and unowned ones stand out.",
+      "fileExtension": ".procedure.ded",
+      "focusAreas": [
+        "Software delivery",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; stored as DED.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8192-b99b-eb4ee321f91c",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/vocabulary",
+      "name": "Vocabulary",
+      "type": "Editor",
+      "purpose": "Write a SKOS vocabulary in Turtle, highlighted, as one item of the project's ontology.",
+      "description": "Vocabulary is the editor for one SKOS vocabulary of your solution, written in Turtle and highlighted: its concept scheme, its concepts and their labels. It sits in the ontology beside the models that use its terms.",
+      "whySpecialized": "A vocabulary is shared meaning; keeping it as its own item in the ontology lets models and data point to it.",
+      "fileExtension": ".skos.ttl",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[W3C SKOS](https://www.w3.org/TR/skos-reference/), written in Turtle.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8178-bb1a-fa9b52decd19",
+      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "origin": "adp/web-page",
+      "name": "Web page",
+      "type": "Designer",
+      "purpose": "Design a web page as it will look, at desktop, tablet and phone width, from components in the Toolbox.",
+      "description": "Web page designs a page of your portal or app as it will look: its header, sections and components drawn in place, at desktop, tablet or phone width. Components come from the Toolbox, and the page uses the theme of its portal.",
+      "whySpecialized": "A page is judged by how it looks; designing it as it is drawn, at each width, shows what a file of markup does not.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea; kept as a folder with its HTML and CSS.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
