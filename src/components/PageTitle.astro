@@ -4,6 +4,7 @@
 // the <h1> in plain English: "28 September 2026" (Peter, 2026-09-30).
 import { partOf, sectionById } from '../data/sections';
 import { longDate } from '../lib/dates';
+import { breadcrumbList, jsonLdText } from '../lib/structured-data';
 
 const { data } = Astro.locals.starlightRoute.entry;
 const section = sectionById(data.section);
@@ -18,6 +19,8 @@ if (section) {
 }
 ---
 
+{/* The same trail for search engines (etalii.adp spec 118, FR-009, FR-013). */}
+{trail.length > 1 && <script is:inline type="application/ld+json" set:html={jsonLdText(breadcrumbList(trail))} />}
 {
 	trail.length > 0 && (
 		<nav aria-label="Breadcrumb" class="adp-breadcrumbs">

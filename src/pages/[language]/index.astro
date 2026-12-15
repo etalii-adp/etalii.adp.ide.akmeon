@@ -7,6 +7,8 @@ import Toc from '../../components/reference/Toc.astro';
 import { languages, versionsOf } from '../../lib/reference/load';
 import { examplesHref, pageHref, schemaFileHref, schemaPageHref, searchHref } from '../../lib/reference/site';
 import type { Language } from '../../lib/reference/types';
+import { catalogue, toolHref } from '../../components/catalogue/data';
+import { definedTerm, jsonLdText } from '../../lib/structured-data';
 
 export function getStaticPaths() {
 	return languages().map((language) => ({ params: { language: language.id }, props: { language } }));
@@ -20,12 +22,18 @@ const { language } = Astro.props;
 const versions = versionsOf(language.id);
 const latest = versions.at(-1);
 const sourceHref = `https://github.com/${language.repository}/tree/${language.branch}/${language.path}`;
+// What the language is comes first, acronym and expansion together, for the searches that name it (etalii.adp spec 118, FR-008).
+const expansion = language.name.split(' — ').at(-1) ?? language.name;
 const description = latest
-	? `The ${language.name} specification, version ${latest.record.version} (${latest.record.status}), section by section, with its schema and examples.`
-	: `The ${language.name} reference: no version is published on this site yet.`;
+	? `What ${language.short} is: the ${expansion} of ADP (A Different Perspective), an open specification. Version ${latest.record.version} (${latest.record.status}), section by section, with its schema and examples.`
+	: `What ${language.short} is: the ${expansion} of ADP (A Different Perspective). No version is published on this site yet.`;
+// The tools the catalogue says are specified in this language (FR-016); the catalogue knows this of DISL only.
+const { tools } = await catalogue();
+const specified = language.id === 'disl' ? tools.filter((tool) => tool.definition) : [];
 ---
 
 <ReferenceLayout version={latest} language={language.id} title={language.name} description={description}>
+	<script is:inline type="application/ld+json" set:html={jsonLdText(definedTerm({ short: language.short, name: language.name, description, href: `/${language.id}/` }))} />
 	<p>
 		The specification of {language.short}, published from <a href={sourceHref}><code>{language.path}</code> in {language.repository}</a>. Every page says which
 		version and source revision it shows, and errors are reported to the source repository.
@@ -56,6 +64,18 @@ const description = latest
 						<a href={searchHref(language.id)}>Search the specification</a>
 					</li>
 				</ul>
+				{specified.length > 0 && (
+					<>
+						<h2 id="ref-tools">Tools specified in {language.short}</h2>
+						<ul>
+							{specified.map((tool) => (
+								<li>
+									<a href={toolHref(tool.origin)}>{tool.name}</a>: {tool.purpose}
+								</li>
+							))}
+						</ul>
+					</>
+				)}
 				<h2 id="ref-versions">All versions</h2>
 				<ul>
 					{[...versions].reverse().map((version) => (

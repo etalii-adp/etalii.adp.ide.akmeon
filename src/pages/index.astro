@@ -3,6 +3,7 @@
 // documentation's frame, only the splash, whose About leads to the start page's text at /about/.
 import '@fontsource-variable/space-grotesk';
 import Splash from '../components/Splash.astro';
+import { jsonLdText, webSite } from '../lib/structured-data';
 
 const description =
 	'Akmeon is where the tools and languages of ADP are documented: specialized diagrams, designers and editors, each tuned for one task where a specialized visualization beats a generic diagram or plain text.';
@@ -16,6 +17,8 @@ const description =
 		<title>Akmeon</title>
 		<meta name="description" content={description} />
 		<link rel="canonical" href="https://akmeon.net/" />
+		<!-- What the site is, for search engines (etalii.adp spec 118, FR-012) -->
+		<script is:inline type="application/ld+json" set:html={jsonLdText(webSite(description))} />
 		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 		<meta property="og:title" content="Akmeon" />
 		<meta property="og:description" content={description} />

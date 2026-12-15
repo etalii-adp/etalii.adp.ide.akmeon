@@ -44,6 +44,16 @@ for (const page of listed) {
 	if (/<meta name="robots" content="[^"]*noindex/.test(html)) problems.push(`${page} asks not to be indexed`);
 	if (!/<title>[^<]+<\/title>/.test(html)) problems.push(`${page} has no title`);
 	if (!/<meta name="description" content="[^"]+"/.test(html)) problems.push(`${page} has no description`);
+	// Structured data (etalii.adp spec 118, FR-009 to FR-011): every block is JSON, and a tool page says it is an application.
+	const types = [];
+	for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)) {
+		try {
+			types.push(JSON.parse(json)['@type']);
+		} catch {
+			problems.push(`${page} has structured data that is not JSON`);
+		}
+	}
+	if (/^tools\/[^/]+\/[^/]+\/$/.test(page.slice(SITE.length)) && !types.includes('SoftwareApplication')) problems.push(`${page} has no SoftwareApplication`);
 }
 if (problems.length) {
 	console.error(`assemble-root: the sitemap lists pages a search engine should not be sent to:\n- ${problems.join('\n- ')}`);

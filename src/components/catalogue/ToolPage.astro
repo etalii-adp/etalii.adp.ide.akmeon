@@ -6,7 +6,12 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { agentGuides } from '../../data/agent-guides';
 import { exampleExports } from '../../data/example-exports';
 import AvailabilityTable from './AvailabilityTable.astro';
-import { bestState, filterHref, isUsable, showsScreenshots } from './data';
+import { furtherReading } from '../../data/further-reading';
+import { searchTexts } from '../../data/search';
+import { jsonLdText, softwareApplication } from '../../lib/structured-data';
+import { catalogueHosts } from '../../lib/catalogue/hosts';
+import { states } from '../../lib/catalogue/states';
+import { bestState, catalogue, filterHref, isUsable, showsScreenshots, toolHref } from './data';
 import ScreenshotFigure from './ScreenshotFigure.astro';
 import TableScroll from './TableScroll.astro';
 import type { Tool, FocusArea } from '../../lib/catalogue/types';
@@ -25,7 +30,32 @@ const agentGuide = agentGuides[tool.origin];
 const areas = tool.focusAreas.map((slug) => focusAreas.find((area) => area.slug === slug)).filter((area) => area !== undefined);
 const kinds = { diagram: 'Diagram', designer: 'Designer', editor: 'Editor' } as const;
 const notDescribed = 'Not described yet.';
+// How the page reads in a search result (etalii.adp spec 118): a title that names the task, a description of at most 160
+// characters; the heading stays the tool's name.
+const search = searchTexts[tool.origin];
+const description = search?.description ?? tool.purpose;
+// Up to five related tools: those sharing a focus area with this one, most shared first, then by name (FR-014).
+const { tools } = await catalogue();
+const related = tools
+	.filter((other) => other.origin !== tool.origin)
+	.map((other) => ({ other, shared: other.focusAreas.filter((slug) => tool.focusAreas.includes(slug)).length }))
+	.filter(({ shared }) => shared > 0)
+	.sort((a, b) => b.shared - a.shared || a.other.name.localeCompare(b.other.name))
+	.slice(0, 5)
+	.map(({ other }) => other);
+// Further reading, never repeating a Background link (FR-017 to FR-019).
+const theoryUrls = new Set(tool.theory.map((link) => link.url));
+const reading = (furtherReading[tool.origin] ?? []).filter((link) => !theoryUrls.has(link.url));
+const structured = softwareApplication({
+	name: tool.name,
+	description,
+	kind: tool.kind,
+	href: toolHref(tool.origin),
+	hosts: catalogueHosts.filter((host) => states[tool.hosts[host.id].state].usable).map((host) => host.name),
+});
 const head = [
+	...(search ? [{ tag: 'title' as const, content: `${search.title} | Akmeon` }] : []),
+	{ tag: 'script' as const, attrs: { type: 'application/ld+json' }, content: jsonLdText(structured) },
 	...tool.sources
 		.filter((record) => record.kind === 'git')
 		.map((record) => ({ tag: 'meta' as const, attrs: { name: 'adp:source', content: `${record.repository}@${record.revision}:${record.path}` } })),
@@ -41,11 +71,13 @@ const headings = [
 	...(withScreenshots ? [{ depth: 2, slug: 'screenshots', text: 'Screenshots' }] : []),
 	...(exports.length > 0 ? [{ depth: 2, slug: 'example-exports', text: 'Example exports' }] : []),
 	{ depth: 2, slug: 'background', text: 'Background' },
+	...(reading.length > 0 ? [{ depth: 2, slug: 'further-reading', text: 'Further reading' }] : []),
+	...(related.length > 0 ? [{ depth: 2, slug: 'related-tools', text: 'Related tools' }] : []),
 	{ depth: 2, slug: 'focus-areas', text: 'Focus areas' },
 ];
 ---
 
-<StarlightPage frontmatter={{ title: tool.name, description: tool.purpose, part: 'documentation', section: 'tools', head }} headings={headings}>
+<StarlightPage frontmatter={{ title: tool.name, description, part: 'documentation', section: 'tools', head }} headings={headings}>
 	<p class="adp-lede">{tool.purpose}</p>
 	<p>
 		{kinds[tool.kind]} · origin tag <code>{tool.origin}</code> · {tool.family}
@@ -187,6 +219,36 @@ const headings = [
 			)
 		}
 	</section>
+
+	{
+		reading.length > 0 && (
+			<section aria-labelledby="further-reading">
+				<h2 id="further-reading">Further reading</h2>
+				<ul>
+					{reading.map((link) => (
+						<li>
+							<a href={link.url}>{link.title}</a>
+						</li>
+					))}
+				</ul>
+			</section>
+		)
+	}
+
+	{
+		related.length > 0 && (
+			<section aria-labelledby="related-tools">
+				<h2 id="related-tools">Related tools</h2>
+				<ul>
+					{related.map((other) => (
+						<li>
+							<a href={toolHref(other.origin)}>{other.name}</a>: {other.purpose}
+						</li>
+					))}
+				</ul>
+			</section>
+		)
+	}
 
 	<section aria-labelledby="focus-areas">
 		<h2 id="focus-areas">Focus areas</h2>
