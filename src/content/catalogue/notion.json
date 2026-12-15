@@ -2456,7 +2456,7 @@
       "origin": "nato/nvg",
       "name": "NATO Vector Graphics data",
       "type": "Designer",
-      "purpose": "Draw and read a NATO Vector Graphics overlay on its map, with its military symbols, areas and lines, and see what is wrong in the file at its line.",
+      "purpose": "Draw and read a NATO Vector Graphics overlay on its map, with its military symbols, and see each mistake in the file at its line.",
       "description": "NATO Vector Graphics data opens an NVG overlay, the XML format NATO uses to exchange the symbols and shapes of a situation, on a map. Its units, posts and sites are drawn as the military symbols they stand for, beside the areas and lines of the overlay, each with its label. Switch to a table to see every element of the overlay with what its symbol stands for, and link an element to an item of another document. Draw points, lines and areas from the Toolbox, pick a symbol from its group, and change an element in its Properties. The file is checked against the NVG schema whenever it changes, and every mistake shows in Problems at its line and column. The overlay is a plain file in your project, shared live with others through Collaborate, and an agent can add, change and remove its elements.",
       "whySpecialized": "An NVG file is XML that names its symbols by codes; a dedicated designer draws those codes as the symbols they stand for, in their places on a map, and checks the file against its schema, which a text editor or a generic diagram cannot.",
       "fileExtension": ".nvg",
