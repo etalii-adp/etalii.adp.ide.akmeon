@@ -39,6 +39,7 @@
   "github/spec-kit",
   "helm/chart",
   "jgraph/drawio",
+  "nato/nvg",
   "openslo/slo",
   "plantuml/uml",
   "systems/causal-loop-diagram",
