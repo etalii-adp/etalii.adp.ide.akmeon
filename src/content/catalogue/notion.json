@@ -3390,6 +3390,35 @@
       "previousOrigin": null
     },
     {
+      "page": "438be2fd-05b6-8124-a089-ecca77b84af7",
+      "lastEditedTime": "2026-12-16T07:40:00.000Z",
+      "origin": "lilypond/ly",
+      "name": "Music Engraving Designer",
+      "type": "Designer",
+      "purpose": "Read and edit a LilyPond score as engraved sheet music, hear it, and export it as SVG or PDF.",
+      "description": "The Music Engraving Designer opens a LilyPond score as sheet music on pages, engraved in the browser and in the program with nothing to install. Scores of several files, instruments and staves are drawn as one book, paged one at a time, side by side or as one continuous roll, and played back with the play button. Select notes and change their pitch, value, marks and lyrics in the Properties, or add notes, rests, dynamics, slurs and other marks from the Toolbox; every change is written into the .ly text as LilyPond writes it, and Undo takes it back. A file of parts shows each of its variables as a staff and names the scores that include it. What the designer does not draw yet is kept in the file untouched and named in Problems. Export the pages as SVG or PDF. The score is a plain file in your project, shared live with others through Collaborate, and an agent can read and change its notes, marks and lyrics.",
+      "whySpecialized": "A LilyPond file is text that describes music by pitches, durations and commands; a dedicated designer shows it as the sheet music it describes and lets a person edit the notes they see, while keeping the text as LilyPond writes it, which a text editor or a generic diagram cannot.",
+      "fileExtension": ".ly",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "LilyPond 2.26 input format, read through a Lark grammar (@etalii/lark); engraving with SMuFL's Bravura font and VexFlow; LilyPond 2.26 itself serves as the reference the drawn result is compared with.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "🛠️ Work-in-progress"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "3e7be2fd-05b6-81ab-a342-ec180cfbdee0",
       "lastEditedTime": "2026-12-14T15:51:32.807Z",
       "origin": "neo4j/cypher",

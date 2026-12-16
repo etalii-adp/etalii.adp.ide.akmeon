@@ -23,6 +23,9 @@
   "plicea--knowledge-base": {
     "whyItMatters": "A decision log is a table of entries with their type, status, owner and date as labels, each linked to the diagram it is about, so decisions, insights and open questions are kept and found in one place."
   },
+  "plicea--music-engraving": {
+    "whyItMatters": "Mozart's Eine kleine Nachtmusik is drawn from its LilyPond text as the engraved score of its four string parts, so music written as text is read and edited as the sheet music it describes."
+  },
   "plicea--nato-vector-graphics": {
     "whyItMatters": "An NVG overlay of an outage response is drawn on its map with the military symbols its codes stand for, so a file that is otherwise XML with symbol codes is read as the situation it describes."
   },
