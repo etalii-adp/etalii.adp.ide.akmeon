@@ -297,6 +297,17 @@
     "status": "accepted"
   },
   {
+    "file": "music-engraving.png",
+    "origin": "lilypond/ly",
+    "expectation": "The first movement of the serenade engraved as sheet music, its pages one under the other: the four staves of the strings braced, with their instrument names, clefs, key and time, notes, rests, beams, slurs, marks and dynamics; the page and the way the pages show in the row of the breadcrumbs, with the play button; the Toolbox with its notes, rests, articulations and dynamics, and the score's header in the Properties. Nothing selected.",
+    "document": "Atlas Platform → Arts → Mozart - Eine kleine Nachtmusik, KV 525 → Score",
+    "bytes": 253808,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "nato-vector-graphics.png",
     "origin": "nato/nvg",
     "expectation": "The overlay of an outage response on the base map of Utrecht: the military symbols of the repair crews, the command post, the workshop and the first aid post, drawn with their labels, the dashed area of the response and the line between the sectors; the Toolbox with its drawing tools and symbols, and the NVG version in the Properties.",
