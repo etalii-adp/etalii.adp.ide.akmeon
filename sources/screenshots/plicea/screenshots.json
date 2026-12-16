@@ -77,6 +77,17 @@
     "status": "accepted"
   },
   {
+    "file": "claude-project-viewer.png",
+    "origin": "adp/ai-anthropic-project",
+    "expectation": "The threads of a Claude Code project, newest first, with the state filter and the search above them; the conversation of the chosen one, its first tool call unfolded and its link drawn; the prompt with the model and the line about the plan usage; the project in the Properties.",
+    "document": "Atlas Platform → AI → Prompts → Claude sessions, on the program, over a made-up Claude Code folder",
+    "bytes": 183278,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "csharp-console-application.png",
     "origin": "adp/csharp-console-application",
     "expectation": "The canvas of the application: its program and the groups of its commands and its client, with the cards of what they hold and the arrows between them.",
