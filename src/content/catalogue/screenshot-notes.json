@@ -328,5 +328,8 @@
   },
   "plicea--area": {
     "whyItMatters": "The data analysis area of a platform as a canvas in Plicea: its groups of views, queries, notebooks, maps and map data."
+  },
+  "plicea--website-bookmark": {
+    "whyItMatters": "The Wikipedia article on smart grids is shown inside the Atlas Platform's documentation, its address in the Properties, so a website a solution depends on is kept and seen beside the documents it belongs to."
   }
 }

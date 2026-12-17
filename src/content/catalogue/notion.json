@@ -4450,6 +4450,35 @@
         "plicea": null
       },
       "previousOrigin": null
+    },
+    {
+      "page": "439be2fd-05b6-8104-a3b7-f7032f3dabbe",
+      "lastEditedTime": "2026-12-17T12:00:00.000Z",
+      "origin": "adp/website-bookmark",
+      "name": "Website bookmark",
+      "type": "Designer",
+      "purpose": "Keep a website in your project and see it in place, with its address in the Properties and Open in Browser.",
+      "description": "A website bookmark keeps the address of one website in your project as a .url file, the Internet Shortcut that Windows and the browsers write, so the same file also opens the website from a file manager. Enter the address in the Properties and the bookmark shows the website inside the document area, with Reload and Open in Browser above it. A website that refuses to be shown inside another page is opened in your browser instead. An address that is not a web address, or one that is not https, is named in Problems. The bookmark is shared live with others through Collaborate, and an agent can set or clear its address.",
+      "whySpecialized": "A bookmark kept beside the documents it belongs to, and shown where they are, keeps the websites a solution depends on in its hierarchy rather than in one person's browser; a plain text file would show an address, not the website.",
+      "fileExtension": ".url",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The Internet Shortcut (.url) format of Windows: an INI section [InternetShortcut] with its URL; shown in a sandboxed frame.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
     }
   ]
 }
