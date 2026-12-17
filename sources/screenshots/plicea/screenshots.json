@@ -548,5 +548,16 @@
     "height": 1000,
     "budgetBytes": 307200,
     "status": "accepted"
+  },
+  {
+    "file": "website-bookmark.png",
+    "origin": "adp/website-bookmark",
+    "expectation": "The Wikipedia article on smart grids, shown inside the document area below the bar with its address, Reload and Open in Browser; the URL in the Properties. The machine that takes it must reach en.wikipedia.org.",
+    "document": "Atlas Platform → Documentation → Smart grid",
+    "bytes": 117742,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
   }
 ]
