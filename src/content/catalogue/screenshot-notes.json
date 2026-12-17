@@ -331,5 +331,8 @@
   },
   "plicea--website-bookmark": {
     "whyItMatters": "The Wikipedia article on smart grids is shown inside the Atlas Platform's documentation, its address in the Properties, so a website a solution depends on is kept and seen beside the documents it belongs to."
+  },
+  "plicea--owl-ontology": {
+    "whyItMatters": "The grid ontology of the Atlas Platform as Protégé would show it: its classes as a hierarchy, and beside Substation its definition, superclass, restrictions, disjoint classes and the substations themselves, each linked with its feature on the maps."
   }
 }

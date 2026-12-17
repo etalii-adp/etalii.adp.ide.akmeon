@@ -4479,6 +4479,35 @@
         "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
+    },
+    {
+      "page": "439be2fd-05b6-814c-bb7d-dd15c185f67b",
+      "lastEditedTime": "2026-12-17T19:50:00.000Z",
+      "origin": "adp/owl-ontology",
+      "name": "OWL ontology designer",
+      "type": "Designer",
+      "purpose": "Model an OWL 2 ontology as Protégé does, kept as Turtle, with its entities linked to the rest of the solution.",
+      "description": "OWL ontology designer edits an OWL 2 ontology kept as one Turtle (.ttl) file, on tabs as Protégé shows them: the ontology itself, classes, object properties, data properties, annotation properties, individuals and datatypes. Each tab lists its entities as a searchable hierarchy, and beside it the description of the one selected: its annotations, superclasses and restrictions such as hasFeeder some Feeder, equivalent and disjoint classes, the domains, ranges, characteristics and inverses of a property, and the types and property assertions of an individual. Entities are added from the Toolbox or a context menu and changed in the Properties. Any class, property or individual can be linked with an item of another document of the solution. Only the statements a change touches are rewritten, so the file keeps its comments and layout. What does not hold, such as a value outside the range of its property, is named in Problems. The ontology is shared live with others through Collaborate, and an agent can add, relate, restrict, rename and describe its entities.",
+      "whySpecialized": "An ontology read as Turtle text is a list of triples; seen as class hierarchies, property characteristics and restrictions said in Manchester syntax, its meaning shows, and linking its entities with the solution's items ties the shared meaning to where it is used.",
+      "fileExtension": ".ttl",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "OWL 2 Web Ontology Language (W3C) in its RDF mapping, written in Turtle 1.1; class expressions in the OWL 2 Manchester syntax; after the ontology editor Protégé.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
     }
   ]
 }
