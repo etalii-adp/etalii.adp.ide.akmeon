@@ -1176,6 +1176,36 @@
       "previousOrigin": null
     },
     {
+      "page": "43abe2fd-05b6-81a6-b5fa-f20a982b3b30",
+      "lastEditedTime": "2026-12-18T22:49:00.000Z",
+      "origin": "anthropic/rattle",
+      "name": "Rattle program canvas",
+      "type": "Diagram",
+      "purpose": "See formally verified, AI-written Rattle code on one infinite canvas: specification, execution and validation views, zooming in and out.",
+      "description": "The Rattle program canvas shows a program written in Rattle, Anthropic's Rust-like, dependently typed research language whose requires and ensures contracts are proved down to the x86 bytes, on one infinite canvas. Every component can be seen in a specification view (its contracts, invariants and obligations), an execution view (the usual conditions, flow, loops and parallel threads, each with the facts its proof uses) and a validation view (what is proved, what is open and which axioms or unproved code it rests on). Zooming in opens a component to its internals, down to a single proof goal; zooming out shows how it fits into the crate, its dependencies and the verified compiler and processor model beneath them.",
+      "whySpecialized": "When AI writes the code and the proofs, a person has to judge what was promised, what was proved and what was only assumed. A general flowchart draws Rattle's branches and loops but drops the contracts, invariants, lock levels and proof status that make it verified; this diagram draws them as first-class parts of the picture.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Humans and agents together",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Rattle, a research preview of a formally verified, Rust-like, dependently typed language: [anthropics/rattle](https://github.com/anthropics/rattle). The idea in full: [Seeing formally verified code](https://akmeon.net/docs/rattle-program-canvas/)",
+      "hosts": {
+        "standalone": null,
+        "desktop": null,
+        "intellij": null,
+        "vscode": null,
+        "eclipse": null,
+        "thinkrail": null,
+        "notion": null,
+        "claude": null,
+        "plicea": "💡 Identified"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "3e7be2fd-05b6-8173-b5e8-e7b1d957c564",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "archimate/application",

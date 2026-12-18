@@ -1,0 +1,78 @@
+---
+title: Seeing formally verified code
+description: An idea for a Rattle program canvas, a diagram of formally verified, AI-written Rattle code on one infinite canvas, with specification, execution and validation views, and zooming from a component's internals out to the whole system.
+part: documentation
+section: tools
+date: 2026-12-18
+---
+
+Rattle is a Rust-like, dependently typed research language, released by Anthropic as a research preview in December 2026, in which programs are formally verified end to end: every function carries `requires` and `ensures` contracts, written in the AnTT type theory, and the compiler proves code correct down to the x86 bytes of the executable through a verified backend. It was built for a world in which AI writes most code. When a model writes the code and the proofs, the person beside it no longer has to read every line to trust it, but still has to see what was promised, what was proved and what was only assumed. Text shows that one file at a time. This page sets out the idea of a **Rattle program canvas**: a diagram that shows a Rattle program on one infinite canvas, in three views, at any depth. It is an idea; no host is building it yet, and it is listed with the other [ideas for new tools](/tools/#ideas).
+
+<nav class="article-summary" aria-label="On this page"><p class="article-summary-label">On this page</p><ol><li><a href="#why-verified-code-needs-a-picture">Why verified code needs a picture</a></li><li><a href="#one-canvas-three-views">One canvas, three views</a></li><li><a href="#conditions-flow-and-parallelism-with-their-proofs">Conditions, flow and parallelism, with their proofs</a></li><li><a href="#zooming-in-and-zooming-out">Zooming in and zooming out</a></li><li><a href="#people-and-agents-on-one-canvas">People and agents on one canvas</a></li><li><a href="#what-the-idea-depends-on">What the idea depends on</a></li></ol></nav>
+
+<p class="article-eyebrow">The question</p>
+
+## Why verified code needs a picture
+
+In most languages a diagram of a program shows its structure and its flow: modules, calls, branches, loops and threads. In Rattle each of those carries more. A function states what it assumes and what it guarantees; a call obliges the caller to prove the callee's `requires`; a branch tells the proof which way it went; a loop has an invariant that holds on every iteration and a measure that shows it ends; a lock has a level that rules out deadlock. The build checks all of it and fails on any proof that does not hold, and it names every axiom the program rests on.
+
+That is a great deal of meaning, and today it lives in source files, proof files and the compiler's printed list of open goals. A reviewer who wants to know whether a change weakened a guarantee, which assumptions a component inherits or where an agent is still stuck has to assemble the answer from all three. The canvas puts that answer in one place, drawn from the same files, so the code stays the single source and the diagram is a way of looking at it.
+
+<aside class="article-adp" aria-label="ADP angle"><p class="article-adp-label">ADP angle</p><p>A general-purpose flowchart would draw Rattle's branches and loops and drop everything that makes them verified. A specialized diagram draws the contract, the invariant and the proof status as first-class parts of the picture, because they are what a reader of AI-written code has to judge.</p></aside>
+
+<p class="article-eyebrow">The idea</p>
+
+## One canvas, three views
+
+The canvas is infinite and has no pages: a whole crate, its dependencies and the processor model it is proved against all lie on one surface. Every element on it can be seen in three views. Switching views keeps the place and the zoom, so a reader moves from what a component should do, to how it does it, to how sure that is, without losing their place.
+
+<ul class="article-cases">
+<li class="article-case"><span class="article-domain">Specification view</span><div><p>Shows what each component promises. A function is drawn with its `requires` on the way in and its `ensures` on the way out, a type with its invariant and its model, and a call as an edge labelled with the obligation the caller takes on. Attributes such as `#[total]`, which says a function neither panics nor runs forever, are badges on the element. This is the view in which a person reads and agrees the contract before an agent fills in the body.</p><p class="article-sources"><a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md#contracts">Rattle guide, contracts</a></p></div></li>
+<li class="article-case"><span class="article-domain">Execution view</span><div><p>Shows how a component runs: the usual flow of sequence, branches, loops, calls, threads and locks, as a flowchart-like diagram inside the component's frame. What sets it apart is that every construct also carries the facts the proof uses there, such as which way a branch went and what is known after it.</p><p class="article-sources"><a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md#the-language">Rattle guide, the language</a></p></div></li>
+<li class="article-case"><span class="article-domain">Validation view</span><div><p>Shows how far each component is verified. Proved functions are green, functions with open goals are amber with the goals listed, and anything resting on an axiom, an unproved module or a foreign function is marked with the assumption it inherits, which travels outward to every component that depends on it. Rattle's own threat model is the outermost frame: what is trusted, rather than proved, is visible on the canvas instead of only in a document.</p><p class="article-sources"><a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md#axioms">Rattle guide, axioms</a> · <a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md">Rattle threat model</a></p></div></li>
+</ul>
+
+<p class="article-eyebrow">The idea</p>
+
+## Conditions, flow and parallelism, with their proofs
+
+The execution view starts from the constructs every flowchart and activity diagram has, and adds to each the part of the proof that belongs to it.
+
+<ul class="article-cases">
+<li class="article-case"><span class="article-domain">Conditions</span><div><p>A branch shows its condition and, on each outgoing path, the fact the proof gains from taking it. Where several goals need the same fact, the `prove!` statement that states it once is drawn as a checkpoint on the path, so a reader sees where a fact enters and which later steps lean on it.</p></div></li>
+<li class="article-case"><span class="article-domain">Flow and calls</span><div><p>A call is an edge that carries an obligation: the caller must establish the callee's `requires` and may then rely on its `ensures`. Following a call edge into the callee shows the same contract from the other side, so the hand-over between components is one thing to look at rather than two files to compare.</p></div></li>
+<li class="article-case"><span class="article-domain">Loops and recursion</span><div><p>A loop is a frame that shows its invariant on the frame itself and its measure, the number that always decreases, beside the back edge. A loop without a measure in a `#[total]` function is the first thing the validation view marks.</p><p class="article-sources"><a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md#proofs">Rattle guide, proofs</a></p></div></li>
+<li class="article-case"><span class="article-domain">Parallelism</span><div><p>Threads are drawn as parallel lanes, with their spawn and join points. Rattle can rule out deadlock when each lock has a numeric level and code takes locks from the highest level to the lowest; the canvas draws those levels as bands across the lanes, so the order in which locks are taken can be seen, and a lock taken against the order stands out before the proof fails.</p><p class="article-sources"><a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md#threads">Rattle guide, threads</a></p></div></li>
+<li class="article-case"><span class="article-domain">Unsafe code</span><div><p>Code that uses raw pointers needs a handwritten proof in separation logic. The canvas draws such a region with its own border and links it to that proof, because it is where review effort is best spent.</p><p class="article-sources"><a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/BY_HAND.md">Rattle, proving by hand</a></p></div></li>
+</ul>
+
+<aside class="article-adp" aria-label="ADP angle"><p class="article-adp-label">ADP angle</p><p>The vocabulary of the execution view is a closed set of element kinds, branch, call, loop, lane and lock level, each with its own proof part. A diagram type specified in DISL can hold exactly that set, and a host then draws every Rattle program the same way.</p></aside>
+
+<p class="article-eyebrow">The idea</p>
+
+## Zooming in and zooming out
+
+The canvas uses semantic zoom: what an element shows depends on how close the reader is, not only how large it is drawn.
+
+- **Zooming in** opens a component to show its internals. A crate opens into its modules, a module into its types and functions, and a function into its execution flow. One level further, a step of that flow opens into the goals the compiler generated for it and what is known at that point, and, where the proof is written, into the proof itself. A reader can go from a system's outline to a single open goal without leaving the canvas.
+- **Zooming out** shows how a component fits into the bigger picture. A function shrinks to its contract, a module to the guarantees it exports, and a crate to a box among its dependencies, with the assumptions each one adds. At the outermost level the verified compiler and the formal x86 model appear as the ground the whole program is proved against, so the chain from a single `ensures` to the executable's bytes is one continuous picture.
+- **The three views hold at every level.** Zoomed out in the validation view, the canvas is a map of where a large system is proved and where it still rests on assumptions; zoomed in, the same view lists the goals of one function.
+
+<p class="article-eyebrow">Why it matters</p>
+
+## People and agents on one canvas
+
+Rattle is designed so that models can take on more of the proof work as they improve. The canvas gives that division of work a shared surface. A person agrees the specification view; an agent writes the body and the proofs; the validation view shows both of them what is proved, what is open and what is assumed. When an agent changes a contract, the specification view shows the change against the previous version before anything else is read, which is where a person's judgement is needed most. When an agent is stuck, its open goals are on the canvas in the place they belong, rather than in a log.
+
+The canvas is read-mostly. The source and proof files stay the place where code is written; the diagram follows them on every change and takes the reader to the line behind any element.
+
+<p class="article-eyebrow">Open questions</p>
+
+## What the idea depends on
+
+- **A readable proof state.** Rattle's build prints its open goals as text. A canvas that colours components by proof status needs that state in a form a tool can read, or must read the printed text.
+- **The surface language and MIR.** Rattle's semantics are defined on MIR, the compiler's intermediate representation, and the step from source to MIR is trusted. The execution view draws from the source, which a reader expects, while the proofs are about MIR; the canvas has to make that boundary visible rather than hide it.
+- **Scale.** A verified program with tens of thousands of goals needs the zoom levels to summarise rather than enumerate, so that the outermost views stay readable.
+- **A research preview.** Rattle is a research preview that is not maintained and not accepting contributions. The idea follows the language as published and would follow it as it changes.
+
+<p class="article-method">This page describes an idea for a tool, not a tool that exists. What it says about Rattle is taken from the language's published repository, guide and threat model at the time of writing.</p>
