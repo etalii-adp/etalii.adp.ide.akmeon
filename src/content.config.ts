@@ -161,7 +161,7 @@ const tool = ({ image }: { image: ImageFunction }) =>
 			task: z.string().min(1).nullable(),
 			whySpecialized: z.string().min(1).nullable(),
 			fileFormats: z.array(
-				z.object({ extension: z.string().regex(/^\.[A-Za-z0-9.]+$/), name: z.string().min(1), reads: z.boolean(), writes: z.boolean() }).strict(),
+				z.object({ extension: z.string().regex(/^\.[A-Za-z0-9._-]+$/), name: z.string().min(1), reads: z.boolean(), writes: z.boolean() }).strict(),
 			),
 			family: z.string().min(1),
 			focusAreas: z.array(z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)),
