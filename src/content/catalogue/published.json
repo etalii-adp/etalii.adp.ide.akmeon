@@ -21,6 +21,7 @@
   "adp/mobile-app",
   "adp/notebook",
   "adp/ontology-model",
+  "adp/organization-structure",
   "adp/owl-ontology",
   "adp/python-file",
   "adp/python-project",
