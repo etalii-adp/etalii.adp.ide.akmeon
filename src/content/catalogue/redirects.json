@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "from": "adp/technology-radar",
+    "to": "gartner/technology-radar",
+    "reason": "Renamed to gartner/technology-radar.",
+    "since": "2026-12-18",
+    "source": {
+      "kind": "notion",
+      "page": "436be2fd-05b6-812c-be8e-daa9f48264bc",
+      "revision": "2026-12-14T15:51:32.807Z",
+      "retrievedAt": "2026-12-14T16:21:00.805Z",
+      "licence": "Apache-2.0"
+    }
+  }
+]

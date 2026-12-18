@@ -22,6 +22,8 @@ export function contentDir(overrides: Record<string, unknown> = {}): string {
 	cpSync('src/content/catalogue', dir, { recursive: true });
 	const { rows } = parseNotionPages(fixturePages());
 	writeFileSync(join(dir, 'notion.json'), JSON.stringify({ retrievedAt, rows }, null, 2));
+	// the site's own redirects name tools of the real catalogue, which the fixture snapshot does not have
+	writeFileSync(join(dir, 'redirects.json'), '[]');
 	for (const [file, value] of Object.entries(overrides)) writeFileSync(join(dir, file), JSON.stringify(value, null, 2));
 	return dir;
 }

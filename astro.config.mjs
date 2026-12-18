@@ -6,9 +6,18 @@ import starlight from '@astrojs/starlight';
 import sitemap from '@astrojs/sitemap';
 import { redirects } from './src/data/redirects.ts';
 import { docsSidebar } from './src/data/sidebar.ts';
+import { readFileSync } from 'node:fs';
 
 // The documentation sidebar, shared with the reference pages (src/data/sidebar.ts).
 const sidebar = docsSidebar();
+
+// The old addresses of renamed or withdrawn tools (src/content/catalogue/redirects.json): each is a page that leads on,
+// which a search engine is not sent to.
+const toolRedirects = new Set(
+	JSON.parse(readFileSync(new URL('./src/content/catalogue/redirects.json', import.meta.url), 'utf8')).map(
+		(/** @type {{ from: string }} */ redirect) => `https://akmeon.net/tools/${redirect.from}/`,
+	),
+);
 
 export default defineConfig({
 	site: 'https://akmeon.net',
@@ -19,8 +28,9 @@ export default defineConfig({
 	redirects,
 	integrations: [
 		// The sitemap lists every page a search engine should find. The `latest` copies of the reference say their
-		// versioned twin is the canonical page, so only the twin is listed; scripts/assemble-root.mjs checks the rest.
-		sitemap({ filter: page => !/^https:\/\/akmeon\.net\/[^/]+\/latest\//.test(page) }),
+		// versioned twin is the canonical page, so only the twin is listed, and a renamed tool's old address is left out;
+		// scripts/assemble-root.mjs checks the rest.
+		sitemap({ filter: page => !/^https:\/\/akmeon\.net\/[^/]+\/latest\//.test(page) && !toolRedirects.has(page) }),
 		starlight({
 			title: 'Akmeon',
 			defaultLocale: 'root',

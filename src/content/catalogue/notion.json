@@ -1,9 +1,9 @@
 {
-  "retrievedAt": "2026-12-14T16:21:00.805Z",
+  "retrievedAt": "2026-12-18T22:20:35.908Z",
   "rows": [
     {
       "page": "437be2fd-05b6-81ed-b0c0-d31af38a38dd",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/ai-agent",
       "name": "Agent",
       "type": "Designer",
@@ -31,8 +31,37 @@
       "previousOrigin": null
     },
     {
+      "page": "437be2fd-05b6-814c-9499-e946d7f0400a",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "origin": "adp/ai-anthropic-project",
+      "name": "Claude Project Viewer",
+      "type": "Designer",
+      "purpose": "Follow the threads of a Claude project beside your work and send a message into one, with the model and plan usage in sight.",
+      "description": "Claude Project Viewer shows the threads and conversations of one Claude project inside your project, next to the work they are about. Choose the project once in the Properties; from then on the viewer lists its threads, newest first, with their state, and shows the chosen conversation as it reads, with each tool call folded away until you open it. New answers appear as they arrive, links open in your browser, and a file of your project that a message names opens in Plicea. From the prompt under the conversation you send a message into the thread, with the model it answers with in sight and the usage and limits of your plan beside it. It reads your local Claude Code sessions by default, or the projects of a Claude Enterprise organization, or Managed Agents sessions, as you choose in its settings. What it reads is kept in the program's data folder and never in your project: the file names only the project.",
+      "whySpecialized": "A conversation with an agent is a list of threads, each a sequence of messages with folded tool calls and live updates: a designer lists the threads by state and time, follows the one in view as it grows and sends into it, which neither a text file nor a chat window beside the IDE does in the context of the project it is about.",
+      "fileExtension": ".claude-project.yaml",
+      "focusAreas": [
+        "Humans and agents together"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Specified in etalii.adp by specs/119-plicea-claude-project-viewer; first built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-815c-b1fa-d3ccd51b917c",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/ai-evaluation-set",
       "name": "Evaluation set",
       "type": "Designer",
@@ -62,7 +91,7 @@
     },
     {
       "page": "437be2fd-05b6-81bb-b576-f63379311b12",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/ai-model",
       "name": "AI model",
       "type": "Designer",
@@ -92,7 +121,7 @@
     },
     {
       "page": "437be2fd-05b6-8128-b895-c855c70eee1d",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/ai-prompt",
       "name": "Prompt",
       "type": "Editor",
@@ -122,7 +151,7 @@
     },
     {
       "page": "430be2fd-05b6-812a-b4d3-e115d72018d7",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/ai-prompt-queue",
       "name": "Prompt queue",
       "type": "Designer",
@@ -136,7 +165,7 @@
       ],
       "family": null,
       "subfamily": null,
-      "theory": "Defined in etalii.adp as a DESL specification with an FBL binding to Markdown (definitions/designers/prompt-queue.*), so every host can build the same designer; first built in Plicea.",
+      "theory": "Defined in etalii.adp as a DESL specification with an FBL binding to Markdown (definitions/designers/prompt-queue.\\*), so every host can build the same designer; first built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -152,7 +181,7 @@
     },
     {
       "page": "437be2fd-05b6-817d-b988-c1795d1b51d5",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/area",
       "name": "Area",
       "type": "Diagram",
@@ -181,7 +210,7 @@
     },
     {
       "page": "436be2fd-05b6-8139-a92a-d0913cc18b8a",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/cascading-dependency-graph",
       "name": "Cascading dependency graph",
       "type": "Diagram",
@@ -212,7 +241,7 @@
     },
     {
       "page": "437be2fd-05b6-8156-a156-c5610de9be73",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/csharp-console-application",
       "name": "C# console application",
       "type": "Diagram",
@@ -241,7 +270,7 @@
     },
     {
       "page": "437be2fd-05b6-81c2-9d5c-f55204686b68",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/csharp-file",
       "name": "C# file",
       "type": "Editor",
@@ -270,7 +299,7 @@
     },
     {
       "page": "437be2fd-05b6-8105-aa0e-ff44e2d63365",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/data-pipeline",
       "name": "Data pipeline",
       "type": "Diagram",
@@ -300,7 +329,7 @@
     },
     {
       "page": "437be2fd-05b6-812d-acd0-d97026c19429",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/data-source",
       "name": "Data source",
       "type": "Designer",
@@ -330,7 +359,7 @@
     },
     {
       "page": "437be2fd-05b6-817a-989e-ef14df246d3a",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/environment",
       "name": "Environment",
       "type": "Designer",
@@ -359,7 +388,7 @@
     },
     {
       "page": "437be2fd-05b6-81a2-a5e4-dba389153bb7",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/geojson-data",
       "name": "GeoJSON data",
       "type": "Designer",
@@ -389,7 +418,7 @@
     },
     {
       "page": "437be2fd-05b6-8187-a94a-efe2ef86e1b1",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/graph-query",
       "name": "Graph query",
       "type": "Editor",
@@ -418,7 +447,7 @@
     },
     {
       "page": "437be2fd-05b6-81d5-b37a-e7802e147c2e",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/graph-view",
       "name": "Graph view",
       "type": "Diagram",
@@ -447,7 +476,7 @@
     },
     {
       "page": "436be2fd-05b6-81b1-989e-df09615bd40e",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/knowledge-base",
       "name": "Knowledge base",
       "type": "Designer",
@@ -476,7 +505,7 @@
     },
     {
       "page": "437be2fd-05b6-818c-bb0e-fdab07b8e10e",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/knowledge-graph",
       "name": "Knowledge graph",
       "type": "Designer",
@@ -505,7 +534,7 @@
     },
     {
       "page": "437be2fd-05b6-81b8-8366-ea5fd4c42baa",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/map-view",
       "name": "Map view",
       "type": "Diagram",
@@ -535,7 +564,7 @@
     },
     {
       "page": "437be2fd-05b6-810c-b210-ed7749aef57e",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/mobile-app",
       "name": "Mobile app",
       "type": "Diagram",
@@ -564,7 +593,7 @@
     },
     {
       "page": "437be2fd-05b6-8183-b8ee-f04ce5dff785",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/notebook",
       "name": "Notebook",
       "type": "Editor",
@@ -593,7 +622,7 @@
     },
     {
       "page": "437be2fd-05b6-81a3-a62a-cda46e3cd772",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/ontology-model",
       "name": "Ontology model",
       "type": "Diagram",
@@ -621,8 +650,37 @@
       "previousOrigin": null
     },
     {
+      "page": "439be2fd-05b6-814c-bb7d-dd15c185f67b",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "origin": "adp/owl-ontology",
+      "name": "OWL ontology designer",
+      "type": "Designer",
+      "purpose": "Model an OWL 2 ontology as Protégé does, kept as Turtle, with its entities linked to the rest of the solution.",
+      "description": "OWL ontology designer edits an OWL 2 ontology kept as one Turtle (.ttl) file, on tabs as Protégé shows them: the ontology itself, classes, object properties, data properties, annotation properties, individuals and datatypes. Each tab lists its entities as a searchable hierarchy, and beside it the description of the one selected: its annotations, superclasses and restrictions such as hasFeeder some Feeder, equivalent and disjoint classes, the domains, ranges, characteristics and inverses of a property, and the types and property assertions of an individual. Entities are added from the Toolbox or a context menu and changed in the Properties. Any class, property or individual can be linked with an item of another document of the solution. Only the statements a change touches are rewritten, so the file keeps its comments and layout. What does not hold, such as a value outside the range of its property, is named in Problems. The ontology is shared live with others through Collaborate, and an agent can add, relate, restrict, rename and describe its entities.",
+      "whySpecialized": "An ontology read as Turtle text is a list of triples; seen as class hierarchies, property characteristics and restrictions said in Manchester syntax, its meaning shows, and linking its entities with the solution's items ties the shared meaning to where it is used.",
+      "fileExtension": ".ttl",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "OWL 2 Web Ontology Language (W3C) in its RDF mapping, written in Turtle 1.1; class expressions in the OWL 2 Manchester syntax; after the ontology editor Protégé.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-81ec-a8dc-d4a22fde27bd",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/python-file",
       "name": "Python file",
       "type": "Editor",
@@ -651,7 +709,7 @@
     },
     {
       "page": "437be2fd-05b6-81b9-b6d0-eb246e36ff39",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/python-project",
       "name": "Python project",
       "type": "Diagram",
@@ -680,7 +738,7 @@
     },
     {
       "page": "437be2fd-05b6-8183-a86f-f7eca27d0c35",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/query",
       "name": "Query",
       "type": "Editor",
@@ -709,7 +767,7 @@
     },
     {
       "page": "437be2fd-05b6-81b4-8473-c1e47928f692",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/release-pipeline",
       "name": "Release pipeline",
       "type": "Diagram",
@@ -738,7 +796,7 @@
     },
     {
       "page": "437be2fd-05b6-81c2-8d3b-df8fdf3724fa",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/schema",
       "name": "Schema",
       "type": "Designer",
@@ -768,7 +826,7 @@
     },
     {
       "page": "436be2fd-05b6-8152-8b27-ebd687c0f42a",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/scribbles",
       "name": "Scribbles",
       "type": "Diagram",
@@ -798,7 +856,7 @@
     },
     {
       "page": "437be2fd-05b6-8163-92f5-e56ccf7d16ba",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/solution",
       "name": "Solution",
       "type": "Diagram",
@@ -827,37 +885,8 @@
       "previousOrigin": null
     },
     {
-      "page": "436be2fd-05b6-812c-be8e-daa9f48264bc",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
-      "origin": "adp/technology-radar",
-      "name": "Technology radar",
-      "type": "Diagram",
-      "purpose": "Show how far along the curve of the hype each technology is.",
-      "description": "The technology radar places every technology a team follows on the curve of the hype: the trigger, the peak of inflated expectations, the trough of disillusionment, the slope of enlightenment and the plateau of productivity. Each one is a point at its place along the curve, so a team sees at a glance which technologies are still promises, which have disappointed and which are ready to rely on.",
-      "whySpecialized": "Where a technology is in its life cycle is a position on one curve; a dedicated diagram keeps every technology on that curve, which a list or a generic chart leaves to the reader.",
-      "fileExtension": ".radar.yaml",
-      "focusAreas": [
-        "Technology assessment"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "After the Gartner hype cycle; see also the [Gartner hype cycle graph](https://akmeon.net/tools/gartner/hypecycle-graph/), which follows trends through their phases over the years.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "🛠️ Work-in-progress"
-      },
-      "previousOrigin": null
-    },
-    {
       "page": "437be2fd-05b6-81be-9cfe-c44e26ade1bc",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/test-suite",
       "name": "Test suite",
       "type": "Designer",
@@ -886,7 +915,7 @@
     },
     {
       "page": "437be2fd-05b6-8178-8eee-db630d178761",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/theme",
       "name": "Theme",
       "type": "Designer",
@@ -915,7 +944,7 @@
     },
     {
       "page": "437be2fd-05b6-812c-a128-fc33d45a0e1d",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/typescript-component",
       "name": "TypeScript component",
       "type": "Diagram",
@@ -944,7 +973,7 @@
     },
     {
       "page": "437be2fd-05b6-8172-95e2-eb00c4ecfb37",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/typescript-file",
       "name": "TypeScript file",
       "type": "Editor",
@@ -973,7 +1002,7 @@
     },
     {
       "page": "437be2fd-05b6-812a-b908-e5a9c42f8b66",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/validation-procedure",
       "name": "Validation procedure",
       "type": "Designer",
@@ -1003,7 +1032,7 @@
     },
     {
       "page": "437be2fd-05b6-8192-b99b-eb4ee321f91c",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/vocabulary",
       "name": "Vocabulary",
       "type": "Editor",
@@ -1032,7 +1061,7 @@
     },
     {
       "page": "437be2fd-05b6-8178-bb1a-fa9b52decd19",
-      "lastEditedTime": "2026-12-15T14:45:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/web-page",
       "name": "Web page",
       "type": "Designer",
@@ -1060,8 +1089,37 @@
       "previousOrigin": null
     },
     {
+      "page": "439be2fd-05b6-8104-a3b7-f7032f3dabbe",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "origin": "adp/website-bookmark",
+      "name": "Website bookmark",
+      "type": "Designer",
+      "purpose": "Keep a website in your project and see it in place, with its address in the Properties and Open in Browser.",
+      "description": "A website bookmark keeps the address of one website in your project as a .url file, the Internet Shortcut that Windows and the browsers write, so the same file also opens the website from a file manager. Enter the address in the Properties and the bookmark shows the website inside the document area, with Reload and Open in Browser above it. A website that refuses to be shown inside another page is opened in your browser instead. An address that is not a web address, or one that is not https, is named in Problems. The bookmark is shared live with others through Collaborate, and an agent can set or clear its address.",
+      "whySpecialized": "A bookmark kept beside the documents it belongs to, and shown where they are, keeps the websites a solution depends on in its hierarchy rather than in one person's browser; a plain text file would show an address, not the website.",
+      "fileExtension": ".url",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The Internet Shortcut (.url) format of Windows: an INI section \\[InternetShortcut\\] with its URL; shown in a sandboxed frame.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "3e7be2fd-05b6-81fb-8070-e34831ad0de0",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "airflow/dag",
       "name": "Apache Airflow DAG",
       "type": "Diagram",
@@ -1072,7 +1130,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[airflow.apache.org](https://airflow.apache.org/) · [DAGs concept](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html)",
       "hosts": {
@@ -1090,7 +1148,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8114-a8bb-e602d0e6ed63",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "ansible/structure",
       "name": "Ansible project structure",
       "type": "Diagram",
@@ -1101,7 +1159,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[Ansible directory layout](https://charlesreid1.com/wiki/Ansible/Directory_Layout/Details) · [Role dependencies](https://oneuptime.com/blog/post/2026-01-24-ansible-roles-dependencies/view)",
       "hosts": {
@@ -1119,7 +1177,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8173-b5e8-e7b1d957c564",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "archimate/application",
       "name": "ArchiMate — Application layer",
       "type": "Diagram",
@@ -1130,7 +1188,7 @@
       "focusAreas": [
         "Systems and strategy"
       ],
-      "family": "Enterprise Architecture frameworks",
+      "family": null,
       "subfamily": null,
       "theory": "[ArchiMate spec](https://pubs.opengroup.org/architecture/archimate3-doc/)",
       "hosts": {
@@ -1148,7 +1206,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81d6-bf6f-e0d383280a1e",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "archimate/business",
       "name": "ArchiMate — Business layer",
       "type": "Diagram",
@@ -1159,7 +1217,7 @@
       "focusAreas": [
         "Systems and strategy"
       ],
-      "family": "Enterprise Architecture frameworks",
+      "family": null,
       "subfamily": null,
       "theory": "[ArchiMate spec](https://pubs.opengroup.org/architecture/archimate3-doc/)",
       "hosts": {
@@ -1177,7 +1235,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8153-b2e0-cee8c557e37f",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "archimate/implementation-migration",
       "name": "ArchiMate — Implementation & Migration layer",
       "type": "Diagram",
@@ -1189,7 +1247,7 @@
         "Systems and strategy",
         "Planning and roadmapping"
       ],
-      "family": "Enterprise Architecture frameworks",
+      "family": null,
       "subfamily": null,
       "theory": "[ArchiMate spec](https://pubs.opengroup.org/architecture/archimate3-doc/)",
       "hosts": {
@@ -1207,7 +1265,7 @@
     },
     {
       "page": "3e7be2fd-05b6-810a-bf56-c76c80d51a34",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "archimate/motivation",
       "name": "ArchiMate — Motivation layer",
       "type": "Diagram",
@@ -1219,7 +1277,7 @@
         "Systems and strategy",
         "Technology assessment"
       ],
-      "family": "Enterprise Architecture frameworks",
+      "family": null,
       "subfamily": null,
       "theory": "[ArchiMate spec](https://pubs.opengroup.org/architecture/archimate3-doc/)",
       "hosts": {
@@ -1237,7 +1295,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8184-9e39-e81c596e3b14",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "archimate/strategy",
       "name": "ArchiMate — Strategy layer",
       "type": "Diagram",
@@ -1249,7 +1307,7 @@
         "Systems and strategy",
         "Planning and roadmapping"
       ],
-      "family": "Enterprise Architecture frameworks",
+      "family": null,
       "subfamily": null,
       "theory": "[ArchiMate spec](https://pubs.opengroup.org/architecture/archimate3-doc/)",
       "hosts": {
@@ -1267,7 +1325,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8160-b7ff-ecf5132f6eba",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "archimate/technology",
       "name": "ArchiMate — Technology layer",
       "type": "Diagram",
@@ -1279,7 +1337,7 @@
         "Systems and strategy",
         "Software delivery"
       ],
-      "family": "Enterprise Architecture frameworks",
+      "family": null,
       "subfamily": null,
       "theory": "[ArchiMate spec](https://pubs.opengroup.org/architecture/archimate3-doc/)",
       "hosts": {
@@ -1297,7 +1355,7 @@
     },
     {
       "page": "3e7be2fd-05b6-811c-ac12-ffa79e2f7696",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "argoproj/workflow",
       "name": "Argo workflow",
       "type": "Diagram",
@@ -1308,7 +1366,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[argo-workflows docs](https://argo-workflows.readthedocs.io/)",
       "hosts": {
@@ -1326,7 +1384,7 @@
     },
     {
       "page": "3e7be2fd-05b6-815a-bd7d-cfc5cddfde3a",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "aws/architecture",
       "name": "AWS architecture diagram",
       "type": "Diagram",
@@ -1337,7 +1395,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[AWS Architecture Icons](https://aws.amazon.com/architecture/icons/)",
       "hosts": {
@@ -1355,7 +1413,7 @@
     },
     {
       "page": "3e7be2fd-05b6-817d-bd7d-d52bd3684e4f",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "azure-devops/pipeline",
       "name": "Azure DevOps pipeline",
       "type": "Diagram",
@@ -1366,7 +1424,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[Azure Pipelines YAML schema](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/) · [Key pipelines concepts](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/key-pipelines-concepts)",
       "hosts": {
@@ -1384,7 +1442,7 @@
     },
     {
       "page": "3e7be2fd-05b6-819a-a72e-f1f2a2dc9fc2",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "azure/architecture",
       "name": "Azure architecture diagram",
       "type": "Diagram",
@@ -1395,7 +1453,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[Azure Architecture Icons](https://learn.microsoft.com/en-us/azure/architecture/icons/)",
       "hosts": {
@@ -1413,7 +1471,7 @@
     },
     {
       "page": "3e7be2fd-05b6-818a-9f5c-c1fa3170d5df",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "bpmn/process",
       "name": "BPMN process diagram",
       "type": "Diagram",
@@ -1424,7 +1482,7 @@
       "focusAreas": [
         "Systems and strategy"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": "[bpmn.org](https://www.bpmn.org/) · [OMG BPMN spec](https://www.omg.org/bpmn/)",
       "hosts": {
@@ -1442,7 +1500,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8103-8461-d961f59c9b8f",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "c4/code",
       "name": "C4 code diagram",
       "type": "Diagram",
@@ -1453,7 +1511,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "The C4 Model",
+      "family": null,
       "subfamily": null,
       "theory": "[c4model.com](https://c4model.com/diagrams/code)",
       "hosts": {
@@ -1471,7 +1529,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81fe-9412-d479a24fac26",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "c4/component",
       "name": "C4 component diagram",
       "type": "Diagram",
@@ -1483,7 +1541,7 @@
         "Software delivery",
         "Systems and strategy"
       ],
-      "family": "The C4 Model",
+      "family": null,
       "subfamily": null,
       "theory": "[c4model.com](https://c4model.com/diagrams/component)",
       "hosts": {
@@ -1501,7 +1559,7 @@
     },
     {
       "page": "3e7be2fd-05b6-817f-be00-f58c46ca89b4",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "c4/container",
       "name": "C4 container diagram",
       "type": "Diagram",
@@ -1513,7 +1571,7 @@
         "Software delivery",
         "Systems and strategy"
       ],
-      "family": "The C4 Model",
+      "family": null,
       "subfamily": null,
       "theory": "[c4model.com](https://c4model.com/diagrams/container)",
       "hosts": {
@@ -1531,7 +1589,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8165-a43a-c1ea2cd22394",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "c4/context",
       "name": "C4 system context diagram",
       "type": "Diagram",
@@ -1543,7 +1601,7 @@
         "Systems and strategy",
         "Software delivery"
       ],
-      "family": "The C4 Model",
+      "family": null,
       "subfamily": null,
       "theory": "[c4model.com](https://c4model.com/diagrams/system-context)",
       "hosts": {
@@ -1561,7 +1619,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8193-b413-f5a2d65da68b",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "c4/deployment",
       "name": "C4 deployment diagram",
       "type": "Diagram",
@@ -1572,7 +1630,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "The C4 Model",
+      "family": null,
       "subfamily": null,
       "theory": "[c4model.com](https://c4model.com/diagrams/deployment)",
       "hosts": {
@@ -1590,7 +1648,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8145-8ccb-c06595eebadf",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "c4/dynamic",
       "name": "C4 dynamic diagram",
       "type": "Diagram",
@@ -1601,7 +1659,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "The C4 Model",
+      "family": null,
       "subfamily": null,
       "theory": "[c4model.com](https://c4model.com/diagrams/dynamic)",
       "hosts": {
@@ -1619,7 +1677,7 @@
     },
     {
       "page": "3e7be2fd-05b6-811e-a9e5-d3bfa7a8e510",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "c4/system-landscape",
       "name": "C4 system landscape diagram",
       "type": "Diagram",
@@ -1631,7 +1689,7 @@
         "Systems and strategy",
         "Software delivery"
       ],
-      "family": "The C4 Model",
+      "family": null,
       "subfamily": null,
       "theory": "[c4model.com](https://c4model.com/diagrams/system-landscape)",
       "hosts": {
@@ -1649,7 +1707,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81b2-8bb1-fec17b01d0db",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "cmap/concept-map",
       "name": "Concept map",
       "type": "Diagram",
@@ -1661,7 +1719,7 @@
         "Knowledge and semantics",
         "Clarity in textual data"
       ],
-      "family": "Knowledge & informal modeling",
+      "family": null,
       "subfamily": null,
       "theory": "[Novak & Cañas, \"The Theory Underlying Concept Maps\"](https://cmap.ihmc.us/docs/theory-of-concept-maps)",
       "hosts": {
@@ -1679,7 +1737,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81d7-b9b2-d4a84a238de7",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "commonwl/workflow",
       "name": "Common Workflow Language workflow",
       "type": "Diagram",
@@ -1690,7 +1748,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[commonwl.org](https://www.commonwl.org/) · [CWL user guide](https://www.commonwl.org/user_guide/)",
       "hosts": {
@@ -1708,7 +1766,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81f3-88dd-eb8ed99c9c17",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "contextmapper/context-map",
       "name": "Context Mapper context map",
       "type": "Diagram",
@@ -1720,7 +1778,7 @@
         "Systems and strategy",
         "Software delivery"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Context Mapper",
       "theory": "[contextmapper.org](https://contextmapper.org/)",
       "hosts": {
@@ -1738,7 +1796,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8101-b5fe-d636582ae628",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "d2/diagram",
       "name": "D2 diagram",
       "type": "Diagram",
@@ -1750,7 +1808,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "D2",
       "theory": "[d2lang.com](https://d2lang.com/)",
       "hosts": {
@@ -1768,7 +1826,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8152-b9a5-df96ea394ce3",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "dagster/assets",
       "name": "Dagster asset graph",
       "type": "Diagram",
@@ -1779,7 +1837,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[dagster.io](https://dagster.io/) · [Asset definitions](https://docs.dagster.io/guides/build/assets/)",
       "hosts": {
@@ -1797,7 +1855,7 @@
     },
     {
       "page": "3e7be2fd-05b6-816f-bfab-ea92152cf311",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "databricks/bundle",
       "name": "Databricks bundle",
       "type": "Diagram",
@@ -1808,7 +1866,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[Bundle configuration](https://docs.databricks.com/aws/en/dev-tools/bundles/settings) · [reference](https://docs.databricks.com/aws/en/dev-tools/bundles/reference)",
       "hosts": {
@@ -1826,7 +1884,7 @@
     },
     {
       "page": "3e7be2fd-05b6-811b-a91c-d41f999f4ff9",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "databricks/job",
       "name": "Databricks job",
       "type": "Diagram",
@@ -1837,7 +1895,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[Job task types](https://docs.databricks.com/aws/en/dev-tools/bundles/job-task-types)",
       "hosts": {
@@ -1855,7 +1913,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81ec-bce3-e238bf434d90",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "databricks/pipeline",
       "name": "Databricks pipeline",
       "type": "Diagram",
@@ -1866,7 +1924,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[Pipeline properties](https://docs.databricks.com/aws/en/ldp/properties)",
       "hosts": {
@@ -1884,7 +1942,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8112-b2ca-e357ed93dd78",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "dbt/lineage",
       "name": "dbt project lineage",
       "type": "Diagram",
@@ -1895,7 +1953,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[docs.getdbt.com](https://docs.getdbt.com/) · [About dbt projects](https://docs.getdbt.com/docs/build/projects)",
       "hosts": {
@@ -1913,7 +1971,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8102-b0bd-d7cc00c57e49",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "ddd/context-map",
       "name": "Context map",
       "type": "Diagram",
@@ -1925,7 +1983,7 @@
         "Systems and strategy",
         "Software delivery"
       ],
-      "family": "Domain-Driven Design collaborative modeling",
+      "family": null,
       "subfamily": null,
       "theory": "[Context Mapping reference](https://www.domainlanguage.com/ddd/context-mapping/)",
       "hosts": {
@@ -1943,7 +2001,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81cc-a14e-f217aac6698d",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "ddd/event-storming",
       "name": "Event Storming",
       "type": "Diagram",
@@ -1955,7 +2013,7 @@
         "Systems and strategy",
         "Humans and agents together"
       ],
-      "family": "Domain-Driven Design collaborative modeling",
+      "family": null,
       "subfamily": null,
       "theory": "[eventstorming.com](https://www.eventstorming.com/)",
       "hosts": {
@@ -1973,7 +2031,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8191-94f3-f0dd6bfc7523",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "dfd/data-flow",
       "name": "Data flow diagram",
       "type": "Diagram",
@@ -1984,7 +2042,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data-oriented diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[DeMarco's foundational text](https://en.wikipedia.org/wiki/Data_flow_diagram)",
       "hosts": {
@@ -2002,7 +2060,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8167-94cd-e1733940aa1d",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "diagrams-python/cloud-infrastructure",
       "name": "Cloud infrastructure diagram",
       "type": "Diagram",
@@ -2014,7 +2072,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Diagrams (Python)",
       "theory": "[diagrams.mingrammer.com](https://diagrams.mingrammer.com/)",
       "hosts": {
@@ -2032,7 +2090,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8197-9916-fbf29bf49415",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "dotnet/dependency-graph",
       "name": ".NET dependency graph",
       "type": "Diagram",
@@ -2043,7 +2101,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[PackageReference in project files](https://learn.microsoft.com/en-us/nuget/consume-packages/package-references-in-project-files) · [Central Package Management](https://learn.microsoft.com/en-us/nuget/consume-packages/central-package-management)",
       "hosts": {
@@ -2061,7 +2119,7 @@
     },
     {
       "page": "436be2fd-05b6-8187-ba0e-d3396cf354bc",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "editor/html",
       "name": "HTML editor",
       "type": "Editor",
@@ -2090,7 +2148,7 @@
     },
     {
       "page": "3f8be2fd-05b6-8145-9b9b-de7ca80eb232",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "editor/json",
       "name": "JSON editor",
       "type": "Editor",
@@ -2117,7 +2175,7 @@
     },
     {
       "page": "3e9be2fd-05b6-81cb-8588-dc23273ac107",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "editor/markdown",
       "name": "Markdown editor",
       "type": "Editor",
@@ -2146,7 +2204,7 @@
     },
     {
       "page": "3e9be2fd-05b6-8175-8064-d773f4713d9c",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "editor/plain",
       "name": "Plain text editor",
       "type": "Editor",
@@ -2175,7 +2233,7 @@
     },
     {
       "page": "3f9be2fd-05b6-8131-85a9-dafe98ced9a2",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "editor/xml",
       "name": "XML editor",
       "type": "Editor",
@@ -2202,7 +2260,7 @@
     },
     {
       "page": "3f9be2fd-05b6-815a-9783-c72541086c86",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "editor/yaml",
       "name": "YAML editor",
       "type": "Editor",
@@ -2229,7 +2287,7 @@
     },
     {
       "page": "3e7be2fd-05b6-817b-bc63-cfc9f87f745e",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "erd/entity-relationship",
       "name": "Entity-relationship diagram",
       "type": "Diagram",
@@ -2241,7 +2299,7 @@
         "Software delivery",
         "Knowledge and semantics"
       ],
-      "family": "Data-oriented diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[Chen's original paper](https://dl.acm.org/doi/10.1145/320434.320440)",
       "hosts": {
@@ -2259,7 +2317,7 @@
     },
     {
       "page": "3f4be2fd-05b6-815e-a485-ea1ab96e24df",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "etalii/agent-activity-diagram",
       "name": "Agent activity diagram",
       "type": "Diagram",
@@ -2271,7 +2329,7 @@
         "Humans and agents together",
         "Software delivery"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": "A notation defined by the user of this repository, so ADP owns the schema and the `etalii/` origin rather than a standards body's",
       "hosts": {
@@ -2289,7 +2347,7 @@
     },
     {
       "page": "3efbe2fd-05b6-813b-85fb-cda285dde9f0",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "etalii/agent-behavior-modelling",
       "name": "Agent Behavior Modelling",
       "type": "Diagram",
@@ -2301,7 +2359,7 @@
         "Humans and agents together",
         "Clarity in textual data"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": "Behavior trees from game development and robotics, tuned to agent engineering; ADP owns the schema and the etalii/ origin",
       "hosts": {
@@ -2319,7 +2377,7 @@
     },
     {
       "page": "3e7be2fd-05b6-816d-870a-ca3397e351cf",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "etalii/functional-decomposition-graph",
       "name": "Functional decomposition graph",
       "type": "Diagram",
@@ -2331,7 +2389,7 @@
         "Software delivery",
         "Humans and agents together"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": "A notation defined by the user of this repository, so ADP owns the schema and the `etalii/` origin rather than a standards body's",
       "hosts": {
@@ -2349,7 +2407,7 @@
     },
     {
       "page": "403be2fd-05b6-819f-9743-e2c9e62f2b3d",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "etalii/hierarchical-requirement",
       "name": "Hierarchical Requirement Designer",
       "type": "Designer",
@@ -2379,7 +2437,7 @@
     },
     {
       "page": "3f3be2fd-05b6-8108-82f0-d9d19c187013",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "etalii/knowledge",
       "name": "Knowledge designer",
       "type": "Designer",
@@ -2409,7 +2467,7 @@
     },
     {
       "page": "421be2fd-05b6-8192-80e0-fc57450b2f4b",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "etalii/post-incident-review",
       "name": "Post-incident review",
       "type": "Designer",
@@ -2421,7 +2479,7 @@
         "Service management",
         "Humans and agents together"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": null,
       "hosts": {
@@ -2439,7 +2497,7 @@
     },
     {
       "page": "3efbe2fd-05b6-81cb-b563-c9378e52e02b",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "etalii/sankey",
       "name": "Sankey diagram",
       "type": "Diagram",
@@ -2451,7 +2509,7 @@
         "Systems and strategy",
         "Clarity in textual data"
       ],
-      "family": "Data-oriented diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "After the Sankey diagram (Matthew Sankey, 1898) as popularised by published income-statement visualisations; ADP owns the schema and the etalii/ origin",
       "hosts": {
@@ -2469,7 +2527,7 @@
     },
     {
       "page": "3efbe2fd-05b6-8160-a26f-f1f9f3a76108",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "etalii/supply-chain",
       "name": "Supply chain diagram",
       "type": "Diagram",
@@ -2481,7 +2539,7 @@
         "Systems and strategy",
         "Technology assessment"
       ],
-      "family": "Data-oriented diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "After the yFiles supply chain showcase ([https://www.yfiles.com/demos/showcase/supply-chain/](https://www.yfiles.com/demos/showcase/supply-chain/)); a notation defined by the user of this repository, so ADP owns the schema and the etalii/ origin",
       "hosts": {
@@ -2499,7 +2557,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81ec-8566-d59cecae456f",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "freeplane/mindmap",
       "name": "Mind map",
       "type": "Diagram",
@@ -2511,7 +2569,7 @@
         "Clarity in textual data",
         "Knowledge and semantics"
       ],
-      "family": "Knowledge & informal modeling",
+      "family": null,
       "subfamily": null,
       "theory": "[Freeplane](https://www.freeplane.org/) · `.mm` file format ([tech.md](http://tech.md)'s diagram-type test fixture)",
       "hosts": {
@@ -2529,7 +2587,7 @@
     },
     {
       "page": "3e7be2fd-05b6-80af-8bb1-faac5ac32654",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "gartner/hypecycle-graph",
       "name": "Gartner hype cycle graph",
       "type": "Diagram",
@@ -2559,8 +2617,37 @@
       "previousOrigin": null
     },
     {
+      "page": "436be2fd-05b6-812c-be8e-daa9f48264bc",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "origin": "gartner/technology-radar",
+      "name": "Gartner Technology radar",
+      "type": "Diagram",
+      "purpose": "Show how far along the curve of the hype each technology is.",
+      "description": "The technology radar places every technology a team follows on the curve of the hype: the trigger, the peak of inflated expectations, the trough of disillusionment, the slope of enlightenment and the plateau of productivity. Each one is a point at its place along the curve, so a team sees at a glance which technologies are still promises, which have disappointed and which are ready to rely on.",
+      "whySpecialized": "Where a technology is in its life cycle is a position on one curve; a dedicated diagram keeps every technology on that curve, which a list or a generic chart leaves to the reader.",
+      "fileExtension": ".radar.yaml",
+      "focusAreas": [
+        "Technology assessment"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "After the Gartner hype cycle; see also the [Gartner hype cycle graph](https://akmeon.net/tools/gartner/hypecycle-graph/), which follows trends through their phases over the years.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "🛠️ Work-in-progress"
+      },
+      "previousOrigin": "adp/technology-radar"
+    },
+    {
       "page": "3e7be2fd-05b6-8199-abc7-c49311761f2f",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "gcp/architecture",
       "name": "GCP architecture diagram",
       "type": "Diagram",
@@ -2571,7 +2658,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[Google Cloud Architecture Icons](https://cloud.google.com/icons)",
       "hosts": {
@@ -2589,7 +2676,7 @@
     },
     {
       "page": "3e8be2fd-05b6-80e1-9cd5-c20dc7b3a759",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/agent-teaming",
       "name": "Agent teaming agreement",
       "type": "Diagram",
@@ -2618,7 +2705,7 @@
     },
     {
       "page": "3e8be2fd-05b6-802e-a533-d706eecc7eed",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/agentic-development",
       "name": "Agentic development clarification",
       "type": "Diagram",
@@ -2648,7 +2735,7 @@
     },
     {
       "page": "3e7be2fd-05b6-806e-ad2f-e9769a31050f",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/commit-heatmap",
       "name": "Commit file and folder heatmap",
       "type": "Diagram",
@@ -2678,7 +2765,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81d3-9495-d56ebf7d46ab",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/dependencies",
       "name": "Dependency graph",
       "type": "Diagram",
@@ -2690,7 +2777,7 @@
         "Planning and roadmapping",
         "Systems and strategy"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": "Follows the `generic/timeline` precedent: no standards body owns \"a box depends on a box\", so ADP defines the schema and owns the extension outright, keeping the document diffable text. Specified as a duplicate of the timeline module with every time-related aspect removed",
       "hosts": {
@@ -2708,7 +2795,7 @@
     },
     {
       "page": "3e9be2fd-05b6-808e-acfb-efa7fd38536c",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/pipeline-state",
       "name": "Pipeline state visualization",
       "type": "Diagram",
@@ -2738,7 +2825,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8124-b80f-cafc45312244",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/swimlane",
       "name": "Swimlane diagram",
       "type": "Diagram",
@@ -2750,7 +2837,7 @@
         "Humans and agents together",
         "Systems and strategy"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": "[Lucidchart guide](https://www.lucidchart.com/pages/tutorial/swim-lane-diagram)",
       "hosts": {
@@ -2768,7 +2855,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81e2-af47-c423ad1569e6",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/timeline",
       "name": "Timeline diagram",
       "type": "Diagram",
@@ -2780,7 +2867,7 @@
         "Planning and roadmapping",
         "Technology assessment"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": "Distinct from `mermaid/gantt`: placement is authored on both axes, not computed, and connections are arbitrary rather than scheduling dependencies",
       "hosts": {
@@ -2798,7 +2885,7 @@
     },
     {
       "page": "421be2fd-05b6-81ad-b73a-dc3d3b9f61e2",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/value-stream-map",
       "name": "Value stream map",
       "type": "Diagram",
@@ -2810,7 +2897,7 @@
         "Service management",
         "Technology assessment"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": null,
       "hosts": {
@@ -2828,7 +2915,7 @@
     },
     {
       "page": "3e7be2fd-05b6-807c-8ca7-d5ffc5fb6f42",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "generic/wysiwyg-visualization",
       "name": "WYSIWYG execution visualization",
       "type": "Diagram",
@@ -2857,7 +2944,7 @@
     },
     {
       "page": "436be2fd-05b6-8109-a152-c77a1c46bd5f",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "github/spec-kit",
       "name": "Spec Kit designer",
       "type": "Designer",
@@ -2887,7 +2974,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8146-be64-efab8e335537",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "helm/chart",
       "name": "Helm chart",
       "type": "Diagram",
@@ -2898,7 +2985,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[Helm charts guide](https://helm.sh/docs/topics/charts/) · [chart template guide](https://helm.sh/docs/chart_template_guide/) · `helm-charts` (specification removed from the tree; in history before `53f68611`)",
       "hosts": {
@@ -2916,7 +3003,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8197-a610-c6f1c61ad2cb",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "iso/flowchart",
       "name": "Flowchart",
       "type": "Diagram",
@@ -2927,7 +3014,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Business process & workflow notation",
+      "family": null,
       "subfamily": null,
       "theory": "[ISO 5807 overview](https://en.wikipedia.org/wiki/Flowchart)",
       "hosts": {
@@ -2945,7 +3032,7 @@
     },
     {
       "page": "3e9be2fd-05b6-81f5-a32a-e22dad703385",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "jgraph/drawio",
       "name": "draw.io diagram",
       "type": "Diagram",
@@ -2974,7 +3061,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8152-9b1c-ffd834e9f654",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "kubeflow/pipeline",
       "name": "Kubeflow pipeline",
       "type": "Diagram",
@@ -2985,7 +3072,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[kubeflow.org](https://www.kubeflow.org/docs/components/pipelines/)",
       "hosts": {
@@ -3002,8 +3089,37 @@
       "previousOrigin": null
     },
     {
+      "page": "438be2fd-05b6-8124-a089-ecca77b84af7",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "origin": "lilypond/ly",
+      "name": "Music Engraving Designer",
+      "type": "Designer",
+      "purpose": "Read and edit a LilyPond score as engraved sheet music, hear it, and export it as SVG or PDF.",
+      "description": "The Music Engraving Designer opens a LilyPond score as sheet music on pages, engraved in the browser and in the program with nothing to install. Scores of several files, instruments and staves are drawn as one book, paged one at a time, side by side or as one continuous roll, and played back with the play button. Select notes and change their pitch, value, marks and lyrics in the Properties, or add notes, rests, dynamics, slurs and other marks from the Toolbox; every change is written into the .ly text as LilyPond writes it, and Undo takes it back. A file of parts shows each of its variables as a staff and names the scores that include it. What the designer does not draw yet is kept in the file untouched and named in Problems. Export the pages as SVG or PDF. The score is a plain file in your project, shared live with others through Collaborate, and an agent can read and change its notes, marks and lyrics.",
+      "whySpecialized": "A LilyPond file is text that describes music by pitches, durations and commands; a dedicated designer shows it as the sheet music it describes and lets a person edit the notes they see, while keeping the text as LilyPond writes it, which a text editor or a generic diagram cannot.",
+      "fileExtension": ".ly",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "LilyPond 2.26 input format, read through a Lark grammar (@etalii/lark); engraving with SMuFL's Bravura font and VexFlow; LilyPond 2.26 itself serves as the reference the drawn result is compared with.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "🛠️ Work-in-progress"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "3e7be2fd-05b6-819d-b2a6-e27d483275f9",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "linkml/schema",
       "name": "LinkML schema",
       "type": "Diagram",
@@ -3014,7 +3130,7 @@
       "focusAreas": [
         "Knowledge and semantics"
       ],
-      "family": "Ontologies & semantic web",
+      "family": null,
       "subfamily": null,
       "theory": "[linkml.io](https://linkml.io/) · [schema guide](https://linkml.io/linkml/schemas/)",
       "hosts": {
@@ -3032,7 +3148,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81fb-806d-dc556a9609cc",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "meltano/project",
       "name": "Meltano ELT project",
       "type": "Diagram",
@@ -3043,7 +3159,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[meltano.com](https://meltano.com/) · [meltano.yml reference](https://docs.meltano.com/reference/project)",
       "hosts": {
@@ -3061,7 +3177,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8139-bb6f-ececd89aebac",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mermaid/architecture",
       "name": "Architecture diagram",
       "type": "Diagram",
@@ -3073,7 +3189,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Mermaid",
       "theory": "[mermaid.js.org](https://mermaid.js.org/)",
       "hosts": {
@@ -3091,7 +3207,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8164-ad02-c1c5c66c813a",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mermaid/c4",
       "name": "C4 diagram",
       "type": "Diagram",
@@ -3103,7 +3219,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Mermaid",
       "theory": "[mermaid.js.org](https://mermaid.js.org/)",
       "hosts": {
@@ -3121,7 +3237,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81b2-a057-d8b9d06d61cf",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mermaid/class",
       "name": "Class diagram",
       "type": "Diagram",
@@ -3133,7 +3249,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Mermaid",
       "theory": "[mermaid.js.org](https://mermaid.js.org/)",
       "hosts": {
@@ -3151,7 +3267,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81b8-9dd9-d0a17a86a46d",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mermaid/er",
       "name": "Entity-relationship diagram",
       "type": "Diagram",
@@ -3163,7 +3279,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Mermaid",
       "theory": "[mermaid.js.org](https://mermaid.js.org/)",
       "hosts": {
@@ -3181,7 +3297,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8179-8f39-d02f6cc6bc99",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mermaid/flowchart",
       "name": "Flowchart",
       "type": "Diagram",
@@ -3193,7 +3309,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Mermaid",
       "theory": "[mermaid.js.org](https://mermaid.js.org/)",
       "hosts": {
@@ -3211,7 +3327,7 @@
     },
     {
       "page": "3e7be2fd-05b6-816c-a0f9-d746625ff823",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mermaid/gantt",
       "name": "Gantt chart",
       "type": "Diagram",
@@ -3223,7 +3339,7 @@
         "Planning and roadmapping",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Mermaid",
       "theory": "[mermaid.js.org](https://mermaid.js.org/)",
       "hosts": {
@@ -3241,7 +3357,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8181-9a3b-c547761da084",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mermaid/sequence",
       "name": "Sequence diagram",
       "type": "Diagram",
@@ -3253,7 +3369,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Mermaid",
       "theory": "[mermaid.js.org](https://mermaid.js.org/)",
       "hosts": {
@@ -3271,7 +3387,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8122-81b1-dcbf7ea57b31",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mermaid/state",
       "name": "State diagram",
       "type": "Diagram",
@@ -3283,7 +3399,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Mermaid",
       "theory": "[mermaid.js.org](https://mermaid.js.org/)",
       "hosts": {
@@ -3301,7 +3417,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81c6-9ca8-cc01149bda30",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mongodb/aggregation-pipeline",
       "name": "MongoDB aggregation pipeline",
       "type": "Diagram",
@@ -3313,7 +3429,7 @@
         "Clarity in textual data",
         "Software delivery"
       ],
-      "family": "Database queries & results",
+      "family": null,
       "subfamily": null,
       "theory": "[Aggregation pipeline manual](https://www.mongodb.com/docs/manual/core/aggregation-pipeline/)",
       "hosts": {
@@ -3331,7 +3447,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8189-8490-de02dd8138f0",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "mongodb/query",
       "name": "MongoDB find query",
       "type": "Diagram",
@@ -3343,7 +3459,7 @@
         "Clarity in textual data",
         "Software delivery"
       ],
-      "family": "Database queries & results",
+      "family": null,
       "subfamily": null,
       "theory": "[MongoDB CRUD queries](https://www.mongodb.com/docs/manual/tutorial/query-documents/)",
       "hosts": {
@@ -3361,7 +3477,7 @@
     },
     {
       "page": "437be2fd-05b6-8113-8ee8-e6159bc91ddb",
-      "lastEditedTime": "2026-12-15T00:10:00.000Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "nato/nvg",
       "name": "NATO Vector Graphics data",
       "type": "Designer",
@@ -3390,37 +3506,8 @@
       "previousOrigin": null
     },
     {
-      "page": "438be2fd-05b6-8124-a089-ecca77b84af7",
-      "lastEditedTime": "2026-12-16T07:40:00.000Z",
-      "origin": "lilypond/ly",
-      "name": "Music Engraving Designer",
-      "type": "Designer",
-      "purpose": "Read and edit a LilyPond score as engraved sheet music, hear it, and export it as SVG or PDF.",
-      "description": "The Music Engraving Designer opens a LilyPond score as sheet music on pages, engraved in the browser and in the program with nothing to install. Scores of several files, instruments and staves are drawn as one book, paged one at a time, side by side or as one continuous roll, and played back with the play button. Select notes and change their pitch, value, marks and lyrics in the Properties, or add notes, rests, dynamics, slurs and other marks from the Toolbox; every change is written into the .ly text as LilyPond writes it, and Undo takes it back. A file of parts shows each of its variables as a staff and names the scores that include it. What the designer does not draw yet is kept in the file untouched and named in Problems. Export the pages as SVG or PDF. The score is a plain file in your project, shared live with others through Collaborate, and an agent can read and change its notes, marks and lyrics.",
-      "whySpecialized": "A LilyPond file is text that describes music by pitches, durations and commands; a dedicated designer shows it as the sheet music it describes and lets a person edit the notes they see, while keeping the text as LilyPond writes it, which a text editor or a generic diagram cannot.",
-      "fileExtension": ".ly",
-      "focusAreas": [
-        "Clarity in textual data"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "LilyPond 2.26 input format, read through a Lark grammar (@etalii/lark); engraving with SMuFL's Bravura font and VexFlow; LilyPond 2.26 itself serves as the reference the drawn result is compared with.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "🛠️ Work-in-progress"
-      },
-      "previousOrigin": null
-    },
-    {
       "page": "3e7be2fd-05b6-81ab-a342-ec180cfbdee0",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "neo4j/cypher",
       "name": "Cypher query and result graph",
       "type": "Diagram",
@@ -3432,7 +3519,7 @@
         "Knowledge and semantics",
         "Clarity in textual data"
       ],
-      "family": "Database queries & results",
+      "family": null,
       "subfamily": null,
       "theory": "[Cypher manual](https://neo4j.com/docs/cypher-manual/current/)",
       "hosts": {
@@ -3450,7 +3537,7 @@
     },
     {
       "page": "3e7be2fd-05b6-818a-9464-ce0f8415df8c",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "network/topology",
       "name": "Network topology diagram",
       "type": "Diagram",
@@ -3461,7 +3548,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": "[Cisco iconography](https://www.cisco.com/c/en/us/products/downloads.html)",
       "hosts": {
@@ -3479,7 +3566,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81bf-893f-c4b46bae5c17",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "nextflow/workflow",
       "name": "Nextflow pipeline",
       "type": "Diagram",
@@ -3490,7 +3577,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[nextflow.io](https://www.nextflow.io/)",
       "hosts": {
@@ -3508,7 +3595,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81a0-8cad-c9909b1621d1",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "nifi/flow",
       "name": "Apache NiFi flow",
       "type": "Diagram",
@@ -3519,7 +3606,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[nifi.apache.org](https://nifi.apache.org/)",
       "hosts": {
@@ -3537,7 +3624,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81c0-9894-f4752befd048",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "openlineage/lineage",
       "name": "OpenLineage lineage graph",
       "type": "Diagram",
@@ -3549,7 +3636,7 @@
         "Software delivery",
         "Knowledge and semantics"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[openlineage.io](https://openlineage.io/) · [spec on GitHub](https://github.com/OpenLineage/openlineage)",
       "hosts": {
@@ -3567,7 +3654,7 @@
     },
     {
       "page": "421be2fd-05b6-8140-88bf-d5d1f82f4f39",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "openslo/slo",
       "name": "SLO map",
       "type": "Diagram",
@@ -3579,7 +3666,7 @@
         "Service management",
         "Software delivery"
       ],
-      "family": "Infrastructure / network / cloud diagrams",
+      "family": null,
       "subfamily": null,
       "theory": null,
       "hosts": {
@@ -3597,7 +3684,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81b2-b74e-faf8d02c6d8e",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "openwdl/workflow",
       "name": "Workflow Description Language workflow",
       "type": "Diagram",
@@ -3608,7 +3695,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[openwdl.org](https://openwdl.org/)",
       "hosts": {
@@ -3626,7 +3713,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81e1-9da9-fc29bea548d4",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "plantuml/c4",
       "name": "C4-PlantUML diagram",
       "type": "Diagram",
@@ -3638,7 +3725,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "PlantUML",
       "theory": "[C4-PlantUML](https://github.com/plantuml-stdlib/C4-PlantUML)",
       "hosts": {
@@ -3656,7 +3743,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81d2-9228-eb0b4ea925ba",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "plantuml/uml",
       "name": "UML diagram",
       "type": "Diagram",
@@ -3668,7 +3755,7 @@
         "Software delivery",
         "Clarity in textual data"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "PlantUML",
       "theory": "[plantuml.com](https://plantuml.com/) · `plantuml-uml` (specification archived and removed from the tree; in history before `ece03c36`) specifies class and sequence first",
       "hosts": {
@@ -3686,7 +3773,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8114-ab8d-eba159abf2b6",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "snakemake/workflow",
       "name": "Snakemake workflow",
       "type": "Diagram",
@@ -3697,7 +3784,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[snakemake.readthedocs.io](https://snakemake.readthedocs.io/)",
       "hosts": {
@@ -3715,7 +3802,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81af-be74-dda27722af89",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "spark/declarative-pipeline",
       "name": "Spark declarative pipeline",
       "type": "Diagram",
@@ -3726,7 +3813,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "Data platforms & pipeline orchestration",
+      "family": null,
       "subfamily": null,
       "theory": "[SDP programming guide](https://spark.apache.org/docs/latest/declarative-pipelines-programming-guide.html)",
       "hosts": {
@@ -3744,7 +3831,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81b4-9f78-f65a493b4bf8",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "structurizr/c4",
       "name": "C4 model",
       "type": "Diagram",
@@ -3756,7 +3843,7 @@
         "Software delivery",
         "Systems and strategy"
       ],
-      "family": "\"Diagrams as code\" tooling",
+      "family": null,
       "subfamily": "Structurizr",
       "theory": "[structurizr.com](https://structurizr.com/)",
       "hosts": {
@@ -3774,7 +3861,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81ba-bea7-c2f98eae403e",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "systems/causal-loop-diagram",
       "name": "Causal loop diagram",
       "type": "Diagram",
@@ -3787,7 +3874,7 @@
         "Psychological and societal insights",
         "Technology assessment"
       ],
-      "family": "Knowledge & informal modeling",
+      "family": null,
       "subfamily": null,
       "theory": "The notation is the established one from system dynamics — polarity on the link, `R`/`B` on the loop, strokes across a delayed arrow. What ADP adds is the check: a loop is reinforcing on an even count of negative links and balancing on an odd one, so a stated label is verifiable, and a disagreement is reported rather than corrected. Cycles are enumerated with Johnson’s elementary cycles algorithm, bounded. The self-organizing layout adopts Meyer’s method with every source of randomness replaced by a function of the document and the iteration index",
       "hosts": {
@@ -3805,7 +3892,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81ef-bad3-c4aa216caae1",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "togaf/adm",
       "name": "TOGAF ADM cycle diagram",
       "type": "Diagram",
@@ -3817,7 +3904,7 @@
         "Systems and strategy",
         "Planning and roadmapping"
       ],
-      "family": "Enterprise Architecture frameworks",
+      "family": null,
       "subfamily": null,
       "theory": "[TOGAF Standard](https://www.opengroup.org/togaf)",
       "hosts": {
@@ -3835,7 +3922,7 @@
     },
     {
       "page": "3e7be2fd-05b6-811b-afe3-ce1f67322939",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/activity",
       "name": "Activity diagram",
       "type": "Diagram",
@@ -3846,7 +3933,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Behavioral diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/activity-diagrams.html)",
       "hosts": {
@@ -3864,7 +3951,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81eb-b551-f9e6c23b2660",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/class",
       "name": "Class diagram",
       "type": "Diagram",
@@ -3875,7 +3962,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Structural diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/class-diagrams-overview.html)",
       "hosts": {
@@ -3893,7 +3980,7 @@
     },
     {
       "page": "3e7be2fd-05b6-817a-8112-fd0f289e73e6",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/communication",
       "name": "Communication diagram",
       "type": "Diagram",
@@ -3904,7 +3991,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Interaction diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/communication-diagrams.html)",
       "hosts": {
@@ -3922,7 +4009,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81ce-8996-e56613e30bdc",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/component",
       "name": "Component diagram",
       "type": "Diagram",
@@ -3933,7 +4020,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Structural diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/component-diagrams.html)",
       "hosts": {
@@ -3951,7 +4038,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8145-8135-d88c269d0a2b",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/composite-structure",
       "name": "Composite structure diagram",
       "type": "Diagram",
@@ -3962,7 +4049,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Structural diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/composite-structure-diagrams.html)",
       "hosts": {
@@ -3980,7 +4067,7 @@
     },
     {
       "page": "3e7be2fd-05b6-816d-8ed6-c811424099c8",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/deployment",
       "name": "Deployment diagram",
       "type": "Diagram",
@@ -3991,7 +4078,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Structural diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/deployment-diagrams.html)",
       "hosts": {
@@ -4009,7 +4096,7 @@
     },
     {
       "page": "3e7be2fd-05b6-819b-84d6-ff6b27030e30",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/interaction-overview",
       "name": "Interaction overview diagram",
       "type": "Diagram",
@@ -4020,7 +4107,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Interaction diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/interaction-overview-diagrams.html)",
       "hosts": {
@@ -4038,7 +4125,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81cc-8e61-da382dbaa303",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/object",
       "name": "Object diagram",
       "type": "Diagram",
@@ -4049,7 +4136,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Structural diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/object-diagrams.html)",
       "hosts": {
@@ -4067,7 +4154,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81e8-81d0-c18651810e1d",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/package",
       "name": "Package diagram",
       "type": "Diagram",
@@ -4078,7 +4165,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Structural diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/package-diagrams.html)",
       "hosts": {
@@ -4096,7 +4183,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8109-9f74-c037f50c9ff4",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/profile",
       "name": "Profile diagram",
       "type": "Diagram",
@@ -4108,7 +4195,7 @@
         "Software delivery",
         "Knowledge and semantics"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Structural diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/profile-diagrams.html)",
       "hosts": {
@@ -4126,7 +4213,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8142-935d-c251e948ea91",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/sequence",
       "name": "Sequence diagram",
       "type": "Diagram",
@@ -4137,7 +4224,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Interaction diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/sequence-diagrams.html)",
       "hosts": {
@@ -4155,7 +4242,7 @@
     },
     {
       "page": "3e7be2fd-05b6-817f-a238-eccf592e1958",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/state-machine",
       "name": "State machine diagram",
       "type": "Diagram",
@@ -4166,7 +4253,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Behavioral diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/state-machine-diagrams.html)",
       "hosts": {
@@ -4184,7 +4271,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81b0-a4d1-d0cd06fbcf3d",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/timing",
       "name": "Timing diagram",
       "type": "Diagram",
@@ -4195,7 +4282,7 @@
       "focusAreas": [
         "Software delivery"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Interaction diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/timing-diagrams.html)",
       "hosts": {
@@ -4213,7 +4300,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8114-81ca-f5feeeb3b6d7",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "uml/use-case",
       "name": "Use case diagram",
       "type": "Diagram",
@@ -4225,7 +4312,7 @@
         "Software delivery",
         "Humans and agents together"
       ],
-      "family": "UML — Unified Modeling Language",
+      "family": null,
       "subfamily": "Behavioral diagrams",
       "theory": "[uml-diagrams.org](https://www.uml-diagrams.org/use-case-diagrams.html)",
       "hosts": {
@@ -4243,7 +4330,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8101-80d8-c3f51ba13612",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "w3c/owl",
       "name": "OWL ontology",
       "type": "Diagram",
@@ -4254,7 +4341,7 @@
       "focusAreas": [
         "Knowledge and semantics"
       ],
-      "family": "Ontologies & semantic web",
+      "family": null,
       "subfamily": null,
       "theory": "[W3C OWL 2 overview](https://www.w3.org/TR/owl2-overview/)",
       "hosts": {
@@ -4272,7 +4359,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8103-8802-d78c946b5006",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "w3c/rdf",
       "name": "RDF graph",
       "type": "Diagram",
@@ -4285,7 +4372,7 @@
         "Clarity in textual data",
         "Software delivery"
       ],
-      "family": "Ontologies & semantic web",
+      "family": null,
       "subfamily": null,
       "theory": "[RDF 1.1 concepts](https://www.w3.org/TR/rdf11-concepts/) · [Turtle](https://www.w3.org/TR/turtle/)",
       "hosts": {
@@ -4303,7 +4390,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8171-b7d0-d8e05119b552",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "w3c/shacl",
       "name": "SHACL shapes",
       "type": "Diagram",
@@ -4314,7 +4401,7 @@
       "focusAreas": [
         "Knowledge and semantics"
       ],
-      "family": "Ontologies & semantic web",
+      "family": null,
       "subfamily": null,
       "theory": "[W3C SHACL](https://www.w3.org/TR/shacl/) · `shacl-diagram` (specification removed from the tree; in history before `53f68611`)",
       "hosts": {
@@ -4332,7 +4419,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8158-b035-ccd06f93f871",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "w3c/skos",
       "name": "SKOS concept scheme",
       "type": "Diagram",
@@ -4344,7 +4431,7 @@
         "Knowledge and semantics",
         "Clarity in textual data"
       ],
-      "family": "Ontologies & semantic web",
+      "family": null,
       "subfamily": null,
       "theory": "[W3C SKOS reference](https://www.w3.org/TR/skos-reference/) · `skos-diagram` (specification removed from the tree; in history before `53f68611`)",
       "hosts": {
@@ -4362,7 +4449,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8117-b918-e1d27aa08742",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "w3c/sparql",
       "name": "SPARQL query",
       "type": "Diagram",
@@ -4375,7 +4462,7 @@
         "Clarity in textual data",
         "Software delivery"
       ],
-      "family": "Database queries & results",
+      "family": null,
       "subfamily": null,
       "theory": "[SPARQL 1.1](https://www.w3.org/TR/sparql11-query/)",
       "hosts": {
@@ -4393,7 +4480,7 @@
     },
     {
       "page": "3e7be2fd-05b6-8182-9d65-ebf185c4b251",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "wardley/map",
       "name": "Wardley map",
       "type": "Diagram",
@@ -4406,7 +4493,7 @@
         "Technology assessment",
         "Planning and roadmapping"
       ],
-      "family": "Strategy & landscape mapping",
+      "family": null,
       "subfamily": null,
       "theory": "[learnwardleymapping.com](https://learnwardleymapping.com/) · reads and writes the [OnlineWardleyMaps .owm DSL](https://onlinewardleymaps.com/), keeping a map another tool wrote byte-for-byte · `wardley-map` (specification removed from the tree; in history before `ece03c36`)",
       "hosts": {
@@ -4424,7 +4511,7 @@
     },
     {
       "page": "3e7be2fd-05b6-81b1-b879-e77fc9397dbf",
-      "lastEditedTime": "2026-12-14T15:51:32.807Z",
+      "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "zachman/matrix",
       "name": "Zachman Framework matrix",
       "type": "Diagram",
@@ -4435,7 +4522,7 @@
       "focusAreas": [
         "Systems and strategy"
       ],
-      "family": "Enterprise Architecture frameworks",
+      "family": null,
       "subfamily": null,
       "theory": "[Zachman International](https://www.zachman.com/about-the-zachman-framework)",
       "hosts": {
@@ -4448,64 +4535,6 @@
         "notion": null,
         "claude": null,
         "plicea": null
-      },
-      "previousOrigin": null
-    },
-    {
-      "page": "439be2fd-05b6-8104-a3b7-f7032f3dabbe",
-      "lastEditedTime": "2026-12-17T12:00:00.000Z",
-      "origin": "adp/website-bookmark",
-      "name": "Website bookmark",
-      "type": "Designer",
-      "purpose": "Keep a website in your project and see it in place, with its address in the Properties and Open in Browser.",
-      "description": "A website bookmark keeps the address of one website in your project as a .url file, the Internet Shortcut that Windows and the browsers write, so the same file also opens the website from a file manager. Enter the address in the Properties and the bookmark shows the website inside the document area, with Reload and Open in Browser above it. A website that refuses to be shown inside another page is opened in your browser instead. An address that is not a web address, or one that is not https, is named in Problems. The bookmark is shared live with others through Collaborate, and an agent can set or clear its address.",
-      "whySpecialized": "A bookmark kept beside the documents it belongs to, and shown where they are, keeps the websites a solution depends on in its hierarchy rather than in one person's browser; a plain text file would show an address, not the website.",
-      "fileExtension": ".url",
-      "focusAreas": [
-        "Knowledge and semantics"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "The Internet Shortcut (.url) format of Windows: an INI section [InternetShortcut] with its URL; shown in a sandboxed frame.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "⚗️ Prototype"
-      },
-      "previousOrigin": null
-    },
-    {
-      "page": "439be2fd-05b6-814c-bb7d-dd15c185f67b",
-      "lastEditedTime": "2026-12-17T19:50:00.000Z",
-      "origin": "adp/owl-ontology",
-      "name": "OWL ontology designer",
-      "type": "Designer",
-      "purpose": "Model an OWL 2 ontology as Protégé does, kept as Turtle, with its entities linked to the rest of the solution.",
-      "description": "OWL ontology designer edits an OWL 2 ontology kept as one Turtle (.ttl) file, on tabs as Protégé shows them: the ontology itself, classes, object properties, data properties, annotation properties, individuals and datatypes. Each tab lists its entities as a searchable hierarchy, and beside it the description of the one selected: its annotations, superclasses and restrictions such as hasFeeder some Feeder, equivalent and disjoint classes, the domains, ranges, characteristics and inverses of a property, and the types and property assertions of an individual. Entities are added from the Toolbox or a context menu and changed in the Properties. Any class, property or individual can be linked with an item of another document of the solution. Only the statements a change touches are rewritten, so the file keeps its comments and layout. What does not hold, such as a value outside the range of its property, is named in Problems. The ontology is shared live with others through Collaborate, and an agent can add, relate, restrict, rename and describe its entities.",
-      "whySpecialized": "An ontology read as Turtle text is a list of triples; seen as class hierarchies, property characteristics and restrictions said in Manchester syntax, its meaning shows, and linking its entities with the solution's items ties the shared meaning to where it is used.",
-      "fileExtension": ".ttl",
-      "focusAreas": [
-        "Knowledge and semantics"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "OWL 2 Web Ontology Language (W3C) in its RDF mapping, written in Turtle 1.1; class expressions in the OWL 2 Manchester syntax; after the ontology editor Protégé.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     }

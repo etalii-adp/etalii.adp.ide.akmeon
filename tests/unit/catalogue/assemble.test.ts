@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import { assembleCatalogue } from '../../../src/lib/catalogue/assemble.ts';
 import { parseNotionPages } from '../../../src/lib/catalogue/notion-api.ts';
 import { readSources, toSourceRecord } from '../../../src/lib/catalogue/sources.ts';
-import { assembleFixtures, fixtureOptions, fixturePages, fixtures } from './helpers.ts';
+import { assembleFixtures, contentDir, fixtureOptions, fixturePages, fixtures } from './helpers.ts';
 
 const catalogue = assembleFixtures();
 const tool = (origin: string) => {
@@ -158,7 +158,7 @@ test('without sources, a states configuration or a Notion snapshot, the catalogu
 	const result = assembleCatalogue({
 		sourcesRoot: join(empty, 'sources'),
 		configPath: join(empty, 'states.json'),
-		contentDir: 'src/content/catalogue',
+		contentDir: contentDir(),
 		notionPath: join(empty, 'notion.json'),
 	});
 	assert.deepEqual(result.tools, []);
