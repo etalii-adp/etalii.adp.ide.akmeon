@@ -341,6 +341,17 @@
     "status": "accepted"
   },
   {
+    "file": "owl-ontology.png",
+    "origin": "adp/owl-ontology",
+    "expectation": "The grid ontology as Protégé shows one: the tabs of the ontology, its classes, properties, individuals and datatypes in the row of the breadcrumbs; the class hierarchy under owl:Thing with Substation marked, and beside it what the ontology says of it: its label and definition, its superclass and restrictions (has feeder some Feeder), the classes it is disjoint with and its instances; the Toolbox with the sorts of entity, and Substation in the Properties.",
+    "document": "Atlas Platform → Ontology → Grid ontology",
+    "bytes": 186487,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "prompt-queue.png",
     "origin": "adp/ai-prompt-queue",
     "expectation": "The prompt queue as a list: five prompts with their state icons (one processed, one being processed, three prepared), their type and their text, the Markdown of a prompt drawn as it reads, and the tabs that count the prompts by state. Nothing selected.",
@@ -552,9 +563,9 @@
   {
     "file": "website-bookmark.png",
     "origin": "adp/website-bookmark",
-    "expectation": "The Wikipedia article on smart grids, shown inside the document area below the bar with its address, Reload and Open in Browser; the URL in the Properties. The machine that takes it must reach en.wikipedia.org.",
+    "expectation": "The Wikipedia article on smart grids, filling the document area, with the Reload and Open in Browser symbol buttons beside the breadcrumbs; the URL in the Properties. The machine that takes it must reach en.wikipedia.org.",
     "document": "Atlas Platform → Documentation → Smart grid",
-    "bytes": 117742,
+    "bytes": 157094,
     "width": 1600,
     "height": 1000,
     "budgetBytes": 307200,

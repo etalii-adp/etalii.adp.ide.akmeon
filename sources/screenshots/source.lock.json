@@ -1,11 +1,11 @@
 {
   "procedure": "refresh-screenshots",
-  "refreshedAt": "2026-12-17T18:28:39.462Z",
+  "refreshedAt": "2026-12-17T22:52:58.507Z",
   "sourceHeads": {
     "etalii-adp/etalii.adp.ide.eclipse": "44e890050aa435acc31a5797047b152fdcb9b66b",
     "etalii-adp/etalii.adp.ide.intellij": "c724660cb929f5d274d222d70d844565256c7c6e",
     "etalii-adp/etalii.adp.ide.notion": "73968669053f0b9c8d0993dca2940c97d502cbf2",
-    "etalii-adp/etalii.adp.ide.plicea": "abe26c41465247c846ac605ddab43a2052cb0344",
+    "etalii-adp/etalii.adp.ide.plicea": "2b102ce0055455889be11a9c3bee2d23f3aa87f7",
     "etalii-adp/etalii.adp.ide.standalone": "967a6866644bfedf93b6a81bae27697e67f05579",
     "etalii-adp/etalii.adp.ide.vscode": "574ead57c2cc6b829a2d143290c2fa0f69c7db37"
   },
@@ -30,7 +30,7 @@
     }
   },
   "config": {
-    "procedures/config/screenshots.json": "4c01b5a32b904105376b1d54d8edfccac4c27c356bd4253997f4de72894197e4",
+    "procedures/config/screenshots.json": "ddd3e4b209e1f8c09055a45c9bda06264fabdfba348413b872b7029d215f4f50",
     "procedures/config/states.json": "cfe8f38759ff6a3a69cd736da6ed6f2c991725e5aa021f00abd0a6a124db125a"
   },
   "files": [
@@ -359,6 +359,15 @@
       "licence": "Apache-2.0"
     },
     {
+      "path": "plicea/owl-ontology.png",
+      "repository": "etalii-adp/etalii.adp.ide.plicea",
+      "sourcePath": "docs/screenshots/owl-ontology.png",
+      "commit": "0d605b5ca7715ddd9a01c3fa83380b1e83815c87",
+      "gitBlob": "21ea2b5163ab4e6099bffbe03d96b92406aeefea",
+      "sha256": "9d884f52f01f1391e202513c17c40170c9803ee070923d2abe825844a529c521",
+      "licence": "Apache-2.0"
+    },
+    {
       "path": "plicea/prompt-queue.png",
       "repository": "etalii-adp/etalii.adp.ide.plicea",
       "sourcePath": "docs/screenshots/prompt-queue.png",
@@ -533,9 +542,9 @@
       "path": "plicea/website-bookmark.png",
       "repository": "etalii-adp/etalii.adp.ide.plicea",
       "sourcePath": "docs/screenshots/website-bookmark.png",
-      "commit": "90ec5fda2d9dc7bae585a14c29cdae3e0ae4aedc",
-      "gitBlob": "01004a3ed42a0d74bb7d37c527124bf7b81ac3e6",
-      "sha256": "4ba30b0546009f02fb8219bb53ef2e313e05b8b1cb4651508426e55d31820b06",
+      "commit": "531a37fd019d020ac057afbbf56a6f9bdd4881a9",
+      "gitBlob": "ad5043925e8ab84a7801b34bc88bad3cfc5d3088",
+      "sha256": "29304de766c190db41f80611b7db8ba33999e422f6f019d99d0e9378e7af4d4b",
       "licence": "Apache-2.0"
     },
     {
@@ -1074,8 +1083,8 @@
     {
       "repository": "etalii-adp/etalii.adp.ide.plicea",
       "sourcePath": "docs/screenshots/readme.md",
-      "commit": "4c5473d7d207c3a37867bc1b9846fb85ded5b256",
-      "gitBlob": "24dac4981af31089bce3c9d493fb89664ff573ad"
+      "commit": "531a37fd019d020ac057afbbf56a6f9bdd4881a9",
+      "gitBlob": "0bf6b3f09aa8c375ef8a5fe977dae3ebe28f7ad5"
     },
     {
       "repository": "etalii-adp/etalii.adp.ide.standalone",
@@ -1113,7 +1122,7 @@
     },
     {
       "path": "plicea/screenshots.json",
-      "sha256": "40ff1b9826cc57588f3e11bceb39980cde06cc6f0b34e4fd5a46e5ca348fce3b"
+      "sha256": "ec71444ad3e0eae2362cab381b5cc656dfc7d8823ad649070b15ebdf170f99cc"
     },
     {
       "path": "standalone/screenshots.json",
