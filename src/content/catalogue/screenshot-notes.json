@@ -32,6 +32,9 @@
   "plicea--prompt-queue": {
     "whyItMatters": "Prompts wait in the order they will be sent, each with its state, so it shows at a glance which one the agent already took, which one it is working on and which are still to come, while the next prompts are written in the meantime."
   },
+  "plicea--sankey-diagram": {
+    "whyItMatters": "A year of energy runs from its sources through the grids to who uses it, every band as thick as what it carries and in the colour of the node it leaves, so what the grid loses and what each use takes read as proportions and not as a table of figures."
+  },
   "plicea--scribbles": {
     "whyItMatters": "A rough sketch of a platform drawn with pens, markers, shapes and lines, the way it would be drawn on a whiteboard, but kept as a file in the project beside the documents it explains."
   },

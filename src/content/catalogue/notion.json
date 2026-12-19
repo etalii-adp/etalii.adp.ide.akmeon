@@ -2527,7 +2527,7 @@
     },
     {
       "page": "3efbe2fd-05b6-81cb-b563-c9378e52e02b",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "lastEditedTime": "2026-12-19T00:24:00.000Z",
       "origin": "etalii/sankey",
       "name": "Sankey diagram",
       "type": "Diagram",
@@ -2551,7 +2551,7 @@
         "thinkrail": null,
         "notion": null,
         "claude": null,
-        "plicea": null
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
