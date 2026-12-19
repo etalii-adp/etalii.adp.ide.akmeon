@@ -337,5 +337,8 @@
   },
   "plicea--chemistry-structural-formulas": {
     "whyItMatters": "The electrolyte of the Atlas Platform's grid batteries as a chemist would draw it: its carbonates, the lithium ion and hexafluorophosphate as structural formulas, with the formula, masses and SMILES of the selected molecule in the Properties."
+  },
+  "plicea--organization-structure": {
+    "whyItMatters": "The teams of the platform stand under their divisions with their leads, and the logical units beside them are dashed, so a line of command and a group that cuts across the teams read apart at a glance, with the memberships drawn between them."
   }
 }

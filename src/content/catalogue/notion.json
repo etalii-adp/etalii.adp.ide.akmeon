@@ -650,6 +650,36 @@
       "previousOrigin": null
     },
     {
+      "page": "43abe2fd-05b6-8107-b876-e6d40e4646af",
+      "lastEditedTime": "2026-12-18T23:45:00.000Z",
+      "origin": "adp/organization-structure",
+      "name": "Organization structure",
+      "type": "Diagram",
+      "purpose": "Draw who and what an organization is made of: its units, positions and people, and the logical groups that cut across them.",
+      "description": "Organization structure is an org chart of how an organization is composed: the organization at the top, its divisions, departments and teams under it, down to positions and the people who hold them. Beside that tree sit the logical units that cut across it, such as functions, committees and projects, drawn dashed so you see at once what is a line of command and what is a group of its own. Add units from the toolbox, under a unit or beside it, drag one onto another to move it there, and fold a part of the chart away when it grows. Draw a dotted reporting line, a membership of a logical unit, or two teams that work together, and give each unit its lead, its role and what it is about in Properties. Link a unit to the same unit in another document. The chart is a plain file in your project, shared live with others through Collaborate, and an agent can read it, import a whole structure, and add, move and change units.",
+      "whySpecialized": "An org chart is a tree with lines across it; a dedicated diagram keeps the tree laid out as units are added, moved and folded, and tells reporting lines from memberships, which a generic diagram leaves to hand placement.",
+      "fileExtension": ".org.json",
+      "focusAreas": [
+        "Systems and strategy",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Organizational charts as the classic hierarchical depiction of an organization's units and reporting lines, extended with the matrix and network views of cross-cutting groups (functions, committees, projects).",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "439be2fd-05b6-814c-bb7d-dd15c185f67b",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/owl-ontology",
