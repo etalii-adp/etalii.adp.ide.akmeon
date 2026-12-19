@@ -4597,6 +4597,35 @@
         "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
+    },
+    {
+      "page": "43bbe2fd-05b6-8196-ad80-d11840696819",
+      "lastEditedTime": "2026-12-19T23:55:00.000Z",
+      "origin": "mathml/math-notation",
+      "name": "MathML Math Notation Designer",
+      "type": "Designer",
+      "purpose": "Write, derive and lay out mathematics on an infinite canvas, typed as it is said and kept as a MathML file.",
+      "description": "The MathML Math Notation Designer opens a MathML (.mml) file as a sheet of mathematics on an infinite canvas: formula cards anywhere on it, derivations whose steps line up on their equals signs with the reason for each step beside it, cases that branch off a step, frames around cards that belong together, and parts of a formula folded away. A formula is typed as it is said and built up at once: / makes a fraction of what came before, ^ and _ make scripts, a backslash starts a command with completions, words such as sqrt, sum and pi turn into their signs, and Tab cycles a sign through its look-alikes. The arrows move by the layout, into and out of fractions and scripts, and the selection grows to the enclosing term. The Toolbox holds structures, Greek letters, operators, relations and arrows; the Properties show and change a card, a step's formula, linear text and reason, or a single term's colour and variant. Names that are defined are marked where they are used, and a name defined twice, an empty place or an unknown command is named in Problems. Every change is written into the file where it belongs and Undo takes it back, while any other MathML reader still sees a readable table of formulas, and plain MathML from other programs opens as a card. The sheet is shared live through Collaborate, cards and steps can be linked with other items of the solution, and an agent can read the sheet and add cards, steps, branches and reasons.",
+      "whySpecialized": "MathML is verbose XML that nobody writes by hand, and a formula editor shows one formula at a time; a sheet that types formulas as they are spoken, aligns derivations on their relations, branches cases and checks names keeps the reasoning visible as mathematicians write it on paper.",
+      "fileExtension": ".mml",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "MathML 4 Core presentation markup drawn natively by the browser; linear input after UnicodeMath and LaTeX conventions; structural caret movement and keyboard entry after formula editors such as MathType, Word's equation editor, MathQuill and Typora; derivation layout after aligned equation environments of LaTeX.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
     }
   ]
 }
