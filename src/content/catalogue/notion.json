@@ -4626,6 +4626,36 @@
         "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
+    },
+    {
+      "page": "43bbe2fd-05b6-8107-bf46-eb9d339bb788",
+      "lastEditedTime": "2026-12-20T00:30:00.000Z",
+      "origin": "openmath/math-notation",
+      "name": "OpenMath Designer",
+      "type": "Designer",
+      "purpose": "Write and derive mathematics by its meaning on an infinite canvas, each sign a content dictionary symbol, kept as an OpenMath file.",
+      "description": "The OpenMath Designer opens an OpenMath (.omt) file as a sheet of mathematics on an infinite canvas: formula cards anywhere on it, derivations whose steps line up on their relations with the reason for each step beside it, cases that branch off a step, definitions that other formulas refer to, and frames around cards that belong together. Every operator, function and constant is a symbol of an OpenMath content dictionary, so a formula says what it means and not only how it looks. A formula is typed with the same keyboard as the MathML Math Notation Designer, or written in Popcorn, OpenMath's own linear syntax; the Toolbox holds the symbols of the content dictionaries by subject, and the Properties show and change a card, a step's formula, relation and reason, or a single term, where a variable can be renamed and a term turned into a definition of its own. Unknown symbols, a wrong number of arguments, unresolved or circular references and empty places are named in Problems. Every change is written into the file where it belongs and Undo takes it back, plain OpenMath objects from other programs open as cards, and a formula can be copied as OpenMath JSON or Content MathML. The sheet is shared live through Collaborate, cards and steps can be linked with other items of the solution, and an agent can read the sheet, look up symbols and add cards, steps, branches and definitions.",
+      "whySpecialized": "OpenMath is precise but verbose XML, and formula editors capture how a formula looks rather than what it means; a sheet that types formulas as they are spoken, binds every sign to a content dictionary symbol, checks arity and references, and lays derivations out as they are written on paper keeps both the meaning and the reasoning visible.",
+      "fileExtension": ".omt",
+      "focusAreas": [
+        "Clarity in textual data",
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "OpenMath Standard 2.0 (XML encoding, content dictionaries, OMR structure sharing); Popcorn linear syntax of the OpenMath Society; strict Content MathML as the equivalent export; derivation layout after aligned equation environments of LaTeX; keyboard entry shared with the MathML Math Notation Designer.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
     }
   ]
 }

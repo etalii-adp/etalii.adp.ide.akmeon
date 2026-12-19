@@ -77,6 +77,7 @@
   "lilypond/ly",
   "mathml/math-notation",
   "nato/nvg",
+  "openmath/math-notation",
   "openslo/slo",
   "plantuml/uml",
   "systems/causal-loop-diagram",

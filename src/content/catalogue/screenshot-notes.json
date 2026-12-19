@@ -341,6 +341,9 @@
   "plicea--chemistry-structural-formulas": {
     "whyItMatters": "The electrolyte of the Atlas Platform's grid batteries as a chemist would draw it: its carbonates, the lithium ion and hexafluorophosphate as structural formulas, with the formula, masses and SMILES of the selected molecule in the Properties."
   },
+  "plicea--science-math-openmath": {
+    "whyItMatters": "The losses on a feeder of the Atlas Platform worked out by meaning: the power and the current in their own card, the loss in the line derived step by step with the reason for each step and a bound branching off for a power factor of one, and the energy over a day as an integral, with the selected step's Popcorn, relation and reason in the Properties and the symbols of the content dictionaries in the Toolbox."
+  },
   "plicea--science-math-mathml": {
     "whyItMatters": "The derivation of the quadratic formula as it is written on paper: each step aligned on its equals sign with its reason beside it, the definition of the discriminant in its own card, and the three cases of the discriminant branching off the last step, with the selected step's formula and reason in the Properties."
   },
