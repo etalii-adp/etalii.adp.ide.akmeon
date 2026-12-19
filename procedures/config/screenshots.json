@@ -78,6 +78,7 @@
     "area.png": "adp/area",
     "cascading-dependency-graph.png": "adp/cascading-dependency-graph",
     "causal-loop-diagram.png": "systems/causal-loop-diagram",
+    "chemistry-structural-formulas.png": "cml/structural-formula",
     "claude-project-viewer.png": "adp/ai-anthropic-project",
     "csharp-console-application.png": "adp/csharp-console-application",
     "csharp-file.png": "adp/csharp-file",

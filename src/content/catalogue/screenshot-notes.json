@@ -334,5 +334,8 @@
   },
   "plicea--owl-ontology": {
     "whyItMatters": "The grid ontology of the Atlas Platform as Protégé would show it: its classes as a hierarchy, and beside Substation its definition, superclass, restrictions, disjoint classes and the substations themselves, each linked with its feature on the maps."
+  },
+  "plicea--chemistry-structural-formulas": {
+    "whyItMatters": "The electrolyte of the Atlas Platform's grid batteries as a chemist would draw it: its carbonates, the lithium ion and hexafluorophosphate as structural formulas, with the formula, masses and SMILES of the selected molecule in the Properties."
   }
 }
