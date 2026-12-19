@@ -334,5 +334,8 @@
   },
   "plicea--owl-ontology": {
     "whyItMatters": "The grid ontology of the Atlas Platform as Protégé would show it: its classes as a hierarchy, and beside Substation its definition, superclass, restrictions, disjoint classes and the substations themselves, each linked with its feature on the maps."
+  },
+  "plicea--organization-structure": {
+    "whyItMatters": "The teams of the platform stand under their divisions with their leads, and the logical units beside them are dashed, so a line of command and a group that cuts across the teams read apart at a glance, with the memberships drawn between them."
   }
 }
