@@ -218,6 +218,9 @@
   "plicea--dependency-graph": {
     "whyItMatters": "The steps of a rollout laid out from left to right in Plicea, each with what it waits for and the state it is in, so the order of the work and what holds it up are plain."
   },
+  "plicea--hierarchical-requirement-designer": {
+    "whyItMatters": "The requirements of a web shop in Plicea as boxes in nested columns, items with the requirements they hold, each with its number, tags, category and state, kept in the same Markdown file the standalone IDE reads and writes."
+  },
   "plicea--hierarchical-requirements": {
     "whyItMatters": "Goals and the requirements under them as one indented list in Plicea, each with its id, priority and state, kept in a Markdown file the whole team can read."
   },
