@@ -20,9 +20,6 @@
   "plicea--html-editor": {
     "whyItMatters": "An HTML page is edited as it will look, with a formatting bar and the widths of a desktop, tablet and phone, so release notes or a web page are written without reading markup."
   },
-  "plicea--knowledge-base": {
-    "whyItMatters": "A decision log is a table of entries with their type, status, owner and date as labels, each linked to the diagram it is about, so decisions, insights and open questions are kept and found in one place."
-  },
   "plicea--music-engraving": {
     "whyItMatters": "Mozart's Eine kleine Nachtmusik is drawn from its LilyPond text as the engraved score of its four string parts, so music written as text is read and edited as the sheet music it describes."
   },
