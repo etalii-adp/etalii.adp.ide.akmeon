@@ -1,5 +1,18 @@
 [
   {
+    "from": "adp/knowledge-base",
+    "to": "etalii/knowledge",
+    "reason": "Renamed to etalii/knowledge.",
+    "since": "2026-12-19",
+    "source": {
+      "kind": "notion",
+      "page": "436be2fd-05b6-81b1-989e-df09615bd40e",
+      "revision": "2026-12-18T22:19:09.000Z",
+      "retrievedAt": "2026-12-18T22:20:35.908Z",
+      "licence": "Apache-2.0"
+    }
+  },
+  {
     "from": "adp/technology-radar",
     "to": "gartner/technology-radar",
     "reason": "Renamed to gartner/technology-radar.",

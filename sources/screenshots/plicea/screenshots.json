@@ -77,6 +77,17 @@
     "status": "accepted"
   },
   {
+    "file": "chemistry-structural-formulas.png",
+    "origin": "cml/structural-formula",
+    "expectation": "The molecules of a lithium-ion battery's electrolyte drawn as skeletal formulas, each with its title, formula and molar mass under it: rings with their double bonds inside, heteroatoms labelled with their hydrogens and charges; the Toolbox with its elements, bonds, rings, groups and molecules, and Ethylene carbonate selected, with its formula, masses, rings and SMILES in the Properties.",
+    "document": "Atlas Platform → Chemistry → Electrolyte of the grid batteries",
+    "bytes": 189997,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "claude-project-viewer.png",
     "origin": "adp/ai-anthropic-project",
     "expectation": "The threads of a Claude Code project, newest first, with the state filter and the search above them; the conversation of the chosen one, its first tool call unfolded and its link drawn; the prompt with the model and the line about the plan usage; the project in the Properties.",
@@ -220,17 +231,6 @@
     "status": "accepted"
   },
   {
-    "file": "knowledge-base.png",
-    "origin": "adp/knowledge-base",
-    "expectation": "The decision log as a table of entries: each with its title, its type and status as labels, its owner and its date, and the icon of the item it links to. Nothing selected.",
-    "document": "Smart Charging Strategy → Decide → Decision log",
-    "bytes": 182895,
-    "width": 1600,
-    "height": 1000,
-    "budgetBytes": 307200,
-    "status": "accepted"
-  },
-  {
     "file": "knowledge-graph.png",
     "origin": "adp/knowledge-graph",
     "expectation": "The nodes of the graph as a table, each with its type and the numbers of relations it has, and the types as tabs above them.",
@@ -341,6 +341,17 @@
     "status": "accepted"
   },
   {
+    "file": "organization-structure.png",
+    "origin": "adp/organization-structure",
+    "expectation": "The teams of the platform under their divisions, each with its lead, the logical units beside them in dashed purple, and the lines of membership and of working together across the tree.",
+    "document": "Atlas Platform → Delivery → Teams",
+    "bytes": 231849,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "owl-ontology.png",
     "origin": "adp/owl-ontology",
     "expectation": "The grid ontology as Protégé shows one: the tabs of the ontology, its classes, properties, individuals and datatypes in the row of the breadcrumbs; the class hierarchy under owl:Thing with Substation marked, and beside it what the ontology says of it: its label and definition, its superclass and restrictions (has feeder some Feeder), the classes it is disjoint with and its instances; the Toolbox with the sorts of entity, and Substation in the Properties.",
@@ -407,6 +418,17 @@
     "status": "accepted"
   },
   {
+    "file": "sankey-diagram.png",
+    "origin": "etalii/sankey",
+    "expectation": "A year of energy from its sources on the left, through thermal generation and the two grids, to who uses it on the right: each node a bar with its name and value, each flow a band as thick as what it carries, in the colour of the node it leaves.",
+    "document": "Atlas Platform → Data analysis → Energy flows",
+    "bytes": 75434,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "schema.png",
     "origin": "adp/schema",
     "expectation": "The schema as a form: its format, version and compatibility, what uses it, and its fields with their types, constraints and where they map to in the ontology.",
@@ -452,7 +474,7 @@
   },
   {
     "file": "technology-radar.png",
-    "origin": "adp/technology-radar",
+    "origin": "gartner/technology-radar",
     "expectation": "The technologies on the curve of the hype, from the innovation trigger to the plateau of productivity, each dot coloured by how long until its plateau, as the legend above the curve says. Nothing selected.",
     "document": "Smart Charging Strategy → Explore → Global technology radar",
     "bytes": 173292,

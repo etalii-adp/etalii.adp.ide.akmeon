@@ -475,35 +475,6 @@
       "previousOrigin": null
     },
     {
-      "page": "436be2fd-05b6-81b1-989e-df09615bd40e",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
-      "origin": "adp/knowledge-base",
-      "name": "Knowledge base",
-      "type": "Designer",
-      "purpose": "Keep the decisions, insights and questions of a project as one list, beside the work they are about.",
-      "description": "A knowledge base keeps what a team learns along the way, its decisions, insights and open questions, as a list of entries in the project itself. Each entry has its kind and its text, so a decision can be found again with the reason it was taken, and an open question is not forgotten once the meeting is over.",
-      "whySpecialized": "Decisions and questions scattered over chats and documents are lost; a designer that keeps them as typed entries in one file of the project makes them findable and versioned with the work.",
-      "fileExtension": ".kb.yaml",
-      "focusAreas": [
-        "Knowledge and semantics"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "First built in Plicea.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "🛠️ Work-in-progress"
-      },
-      "previousOrigin": null
-    },
-    {
       "page": "437be2fd-05b6-818c-bb0e-fdab07b8e10e",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/knowledge-graph",
@@ -2523,7 +2494,7 @@
         "claude": null,
         "plicea": "⚗️ Prototype"
       },
-      "previousOrigin": null
+      "previousOrigin": "adp/knowledge-base"
     },
     {
       "page": "421be2fd-05b6-8192-80e0-fc57450b2f4b",
