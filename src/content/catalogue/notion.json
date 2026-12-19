@@ -4597,6 +4597,35 @@
         "plicea": null
       },
       "previousOrigin": null
+    },
+    {
+      "page": "43bbe2fd-05b6-819a-a054-e9fea9c245be",
+      "lastEditedTime": "2026-12-19T00:10:00.000Z",
+      "origin": "cml/structural-formula",
+      "name": "Chemistry Structural Formula Designer",
+      "type": "Designer",
+      "purpose": "Draw and edit the molecules of a Chemical Markup Language file as skeletal structural formulas.",
+      "description": "The Chemistry Structural Formula Designer opens a Chemical Markup Language (.cml) file as the molecules it describes, drawn as a chemist draws them: skeletal formulas with rings, double and triple bonds, wedges, hashes, charges and labelled heteroatoms, each molecule with its title, formula and molar mass under it. Atoms, bonds, rings, functional groups and whole molecules are added from the Toolbox: a click places one, a click on an atom grows a chain, a drag from an atom draws a bond, and keys over an atom or a bond set its element, order and charge. The Properties show and change an atom's element, charge, isotope and hydrogens, a bond's order and stereo, and a molecule's title, with its formula, masses, rings and SMILES. Molecules are cleaned up, flipped and turned, their hydrogens drawn or folded in, and copied as SMILES. Every change is written into the file where it belongs, so the rest of the file stays as it was, and Undo takes it back. An atom with more bonds than its element takes, and anything the file says wrong, is named in Problems. The file is shared live with others through Collaborate, molecules and atoms can be linked with other items of the solution, and an agent can read the molecules and draw or change them, a whole compound from its SMILES.",
+      "whySpecialized": "A CML file is XML that lists atoms with coordinates and bonds by their ids; drawn as a structural formula it is the picture every chemist reads at a glance, and editing that picture with element keys, ring and group templates and valence checks is what text or a generic diagram cannot offer.",
+      "fileExtension": ".cml",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Chemical Markup Language (CML) schema 3 for molecules; skeletal formula conventions with implicit hydrogens from standard valences; SMILES for reading and writing whole molecules; drawing assistance after structure editors such as ChemDraw, MarvinSketch, JChemPaint and Molsketch.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
     }
   ]
 }
