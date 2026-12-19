@@ -198,11 +198,11 @@
     "status": "accepted"
   },
   {
-    "file": "hierarchical-requirements.png",
+    "file": "hierarchical-requirement-designer.png",
     "origin": "etalii/hierarchical-requirement",
-    "expectation": "The goals and their requirements as an indented list, each with its id, priority and state.",
-    "document": "Smart Charging Strategy → Plan → Smart charging requirements",
-    "bytes": 187923,
+    "expectation": "The parts of a web shop as items in columns from left to right, with the requirements in them: each with its number, its tags, its category and its state, and an assessment's icon where one is open.",
+    "document": "Atlas Platform → Requirements → Web shop → Web shop requirements",
+    "bytes": 265726,
     "width": 1600,
     "height": 1000,
     "budgetBytes": 307200,
