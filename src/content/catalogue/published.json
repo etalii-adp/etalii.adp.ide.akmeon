@@ -75,6 +75,7 @@
   "helm/chart",
   "jgraph/drawio",
   "lilypond/ly",
+  "mathml/math-notation",
   "nato/nvg",
   "openslo/slo",
   "plantuml/uml",
