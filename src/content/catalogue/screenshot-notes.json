@@ -29,6 +29,9 @@
   "plicea--prompt-queue": {
     "whyItMatters": "Prompts wait in the order they will be sent, each with its state, so it shows at a glance which one the agent already took, which one it is working on and which are still to come, while the next prompts are written in the meantime."
   },
+  "plicea--agent-behavior-modelling": {
+    "whyItMatters": "A bug fixer's instructions read as a tree from the top down: what it does in order, what it tries first, the loop it repeats until the tests pass and the approval it waits for before it opens a pull request, while the agent still reads the same plain Markdown file."
+  },
   "plicea--sankey-diagram": {
     "whyItMatters": "A year of energy runs from its sources through the grids to who uses it, every band as thick as what it carries and in the colour of the node it leaves, so what the grid loses and what each use takes read as proportions and not as a table of figures."
   },
