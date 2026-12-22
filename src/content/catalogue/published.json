@@ -11,6 +11,7 @@
   "adp/csharp-file",
   "adp/data-pipeline",
   "adp/data-source",
+  "adp/document-pdf",
   "adp/environment",
   "adp/geojson-data",
   "adp/graph-query",
