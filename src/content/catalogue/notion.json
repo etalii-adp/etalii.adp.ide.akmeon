@@ -4656,6 +4656,36 @@
         "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
+    },
+    {
+      "page": "43ebe2fd-05b6-81eb-8444-f4932a9565ce",
+      "lastEditedTime": "2026-12-22T10:05:00.000Z",
+      "origin": "adp/document-pdf",
+      "name": "PDF document",
+      "type": "Designer",
+      "purpose": "Read a PDF file in your project and link its sentences and paragraphs with the items they are about.",
+      "description": "PDF document shows a PDF file of your project as it is printed. Mark a sentence, a paragraph or text you select, and link it with any item of the solution, such as a variable of a causal loop diagram or a team; a link icon beside the passage leads there, and the icon on that item leads back to the exact passage. Page through the document, zoom it, search it and copy its text. The PDF file itself is never changed: the passages are kept beside it, each by its own words, and a passage that is no longer in the file, or a file that is missing or cannot be read, is named in Problems. Marks are shared live through Collaborate, and an agent can read the PDF, search it, and mark and link what matters. The pages of a scanned document show, but have no text to mark, and a file that asks for a password does not open.",
+      "whySpecialized": "Policies, standards and reports arrive as PDF files, and what they ask for is spread over their sentences; a PDF reader shows the page but knows nothing of the solution. Linking the sentence itself with the item it is about keeps the source and what follows from it one click apart, in both directions.",
+      "fileExtension": ".pdf.json",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Portable Document Format (ISO 32000), drawn with PDF.js; passages found again by their quoted words, as in the text quote selector of the W3C Web Annotation Data Model. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
     }
   ]
 }
