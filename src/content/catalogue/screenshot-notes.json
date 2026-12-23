@@ -263,9 +263,6 @@
   "plicea--query": {
     "whyItMatters": "A SQL query kept as its own item in Plicea, highlighted, so the question asked of the data lives beside the views and notebooks built on it."
   },
-  "plicea--csharp-console-application": {
-    "whyItMatters": "A C# console application shown as a canvas in Plicea: its program and the groups of its code, with how they depend on each other, while the files stay ordinary C#."
-  },
   "plicea--csharp-file": {
     "whyItMatters": "A C# program opened in the place it has in its application in Plicea, highlighted, next to the designs it implements."
   },

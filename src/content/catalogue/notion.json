@@ -240,35 +240,6 @@
       "previousOrigin": null
     },
     {
-      "page": "437be2fd-05b6-8156-a156-c5610de9be73",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
-      "origin": "adp/csharp-console-application",
-      "name": "C# console application",
-      "type": "Diagram",
-      "purpose": "See a C# console application as a canvas of its program and the groups of its code, with the links between them.",
-      "description": "C# console application shows an application of your solution as a canvas: its program, and the groups its code is organised in, each as a card listing what it holds, with arrows for how they depend on each other. Open any file from it in the C# editor. The application is a folder of the project with its own project file, so it builds as any .NET console application does.",
-      "whySpecialized": "The structure of an application is easier to grasp as parts and their links than as a folder listing; the canvas shows both while the files stay ordinary C#.",
-      "fileExtension": null,
-      "focusAreas": [
-        "Software delivery"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "First built in Plicea; a .NET console project.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "⚗️ Prototype"
-      },
-      "previousOrigin": null
-    },
-    {
       "page": "437be2fd-05b6-81c2-9d5c-f55204686b68",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/csharp-file",
