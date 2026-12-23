@@ -7,7 +7,6 @@
   "adp/ai-prompt-queue",
   "adp/area",
   "adp/cascading-dependency-graph",
-  "adp/csharp-console-application",
   "adp/csharp-file",
   "adp/data-pipeline",
   "adp/data-source",

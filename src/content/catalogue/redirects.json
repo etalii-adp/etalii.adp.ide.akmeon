@@ -1,5 +1,18 @@
 [
   {
+    "from": "adp/csharp-console-application",
+    "to": null,
+    "reason": "Plicea opens a C# console application as an ordinary .NET project, so it no longer needs a tool of its own.",
+    "since": "2026-12-23",
+    "source": {
+      "kind": "notion",
+      "page": "437be2fd-05b6-8156-a156-c5610de9be73",
+      "revision": "2026-12-18T22:19:09.000Z",
+      "retrievedAt": "2026-12-18T22:20:35.908Z",
+      "licence": "Apache-2.0"
+    }
+  },
+  {
     "from": "adp/knowledge-base",
     "to": "etalii/knowledge",
     "reason": "Renamed to etalii/knowledge.",
