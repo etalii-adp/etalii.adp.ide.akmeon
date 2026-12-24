@@ -605,6 +605,61 @@
     "status": "accepted"
   },
   {
+    "file": "network-client-grpc.png",
+    "origin": "adp/network-client-grpc",
+    "expectation": "The saved calls, the one chosen with its service, method and message, and the answer in JSON, held to the checks and valid.",
+    "document": "Atlas Platform → Quality → Service checks → gRPC service calls, on the program",
+    "bytes": 199245,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
+    "file": "network-client-rest.png",
+    "origin": "adp/network-client-rest",
+    "expectation": "The saved requests to public services of energy data, each with the mark of its last answer; the request chosen with its checks; and its answer, a status, a time, a size and JSON, held to the checks and valid.",
+    "document": "Atlas Platform → Quality → Service checks → Energy data services, on the program",
+    "bytes": 202761,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
+    "file": "network-client-tcp.png",
+    "origin": "adp/network-client-tcp",
+    "expectation": "The saved lines of old, open protocols, the one chosen, and what the server answered, held to the checks and valid.",
+    "document": "Atlas Platform → Quality → Service checks → Line protocol checks, on the program",
+    "bytes": 197597,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
+    "file": "network-client-udp.png",
+    "origin": "adp/network-client-udp",
+    "expectation": "The saved datagrams, a time request and name lookups written in bytes, and the answer in bytes, held to the checks and valid.",
+    "document": "Atlas Platform → Quality → Service checks → Clock and name lookups, on the program",
+    "bytes": 190854,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
+    "file": "network-client-websockets.png",
+    "origin": "adp/network-client-websockets",
+    "expectation": "The saved exchanges, the messages one of them sends, and what was heard in return, held to the checks and valid.",
+    "document": "Atlas Platform → Quality → Service checks → Meter event feed, on the program",
+    "bytes": 181093,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "ontology-model.png",
     "origin": "adp/ontology-model",
     "expectation": "The entity types of the asset model as boxes with their attributes, and the relations between them.",
