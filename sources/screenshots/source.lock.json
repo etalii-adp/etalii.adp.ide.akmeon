@@ -1,11 +1,11 @@
 {
   "procedure": "refresh-screenshots",
-  "refreshedAt": "2026-12-24T05:57:18.168Z",
+  "refreshedAt": "2026-12-24T17:31:03.534Z",
   "sourceHeads": {
     "etalii-adp/etalii.adp.ide.eclipse": "44e890050aa435acc31a5797047b152fdcb9b66b",
     "etalii-adp/etalii.adp.ide.intellij": "c724660cb929f5d274d222d70d844565256c7c6e",
     "etalii-adp/etalii.adp.ide.notion": "73968669053f0b9c8d0993dca2940c97d502cbf2",
-    "etalii-adp/etalii.adp.ide.plicea": "551e61fe120cb56df7e410878b00bb7848bd3d61",
+    "etalii-adp/etalii.adp.ide.plicea": "c684e0b219c5534298e8fc5639cf57d0edfc6117",
     "etalii-adp/etalii.adp.ide.standalone": "967a6866644bfedf93b6a81bae27697e67f05579",
     "etalii-adp/etalii.adp.ide.vscode": "574ead57c2cc6b829a2d143290c2fa0f69c7db37"
   },
@@ -30,7 +30,7 @@
     }
   },
   "config": {
-    "procedures/config/screenshots.json": "dbed41a48e450bfb62e2502be35053fc3f0d1cc0b1750771ab1495e874394498",
+    "procedures/config/screenshots.json": "d89dd15cb2a28bac25913a4ea00fda30b3af798c76b201d695cdff037544384c",
     "procedures/config/states.json": "cfe8f38759ff6a3a69cd736da6ed6f2c991725e5aa021f00abd0a6a124db125a"
   },
   "files": [
@@ -572,6 +572,51 @@
       "commit": "ae5caf35fdfe92d505965b00e3406b89d4ba6df1",
       "gitBlob": "5d0ae30f31314d09288ab1c5f991dd655169fc72",
       "sha256": "d40dd2b2b2d2a67e10521a347d5d9db25414efa4ebdf8b18281c738c0ca9dc91",
+      "licence": "Apache-2.0"
+    },
+    {
+      "path": "plicea/network-client-grpc.png",
+      "repository": "etalii-adp/etalii.adp.ide.plicea",
+      "sourcePath": "docs/screenshots/network-client-grpc.png",
+      "commit": "ccf9870f4acd304b3e73aa293aa4073fc400002f",
+      "gitBlob": "3b8ddcef4b878a8a39f71adc4355078895927144",
+      "sha256": "d1cb95a0bae5ca976b275be22f5902809dcfe4914d3d7cc1ba3491eb0077bf81",
+      "licence": "Apache-2.0"
+    },
+    {
+      "path": "plicea/network-client-rest.png",
+      "repository": "etalii-adp/etalii.adp.ide.plicea",
+      "sourcePath": "docs/screenshots/network-client-rest.png",
+      "commit": "ccf9870f4acd304b3e73aa293aa4073fc400002f",
+      "gitBlob": "fdbb89a8d8ae7d07ef0c82ac023e3c867c6d7321",
+      "sha256": "d68df3e80ba5c75f95896123716b27824e357ff0af6739dfaf6ec56758cd5451",
+      "licence": "Apache-2.0"
+    },
+    {
+      "path": "plicea/network-client-tcp.png",
+      "repository": "etalii-adp/etalii.adp.ide.plicea",
+      "sourcePath": "docs/screenshots/network-client-tcp.png",
+      "commit": "ccf9870f4acd304b3e73aa293aa4073fc400002f",
+      "gitBlob": "018a56a8851f9663bf9b49431694bf6ddd2a7a5f",
+      "sha256": "33cda1fe9f250256d95177d04d98c61b25dd3cfe103d43fc3ad8a46d749ffdac",
+      "licence": "Apache-2.0"
+    },
+    {
+      "path": "plicea/network-client-udp.png",
+      "repository": "etalii-adp/etalii.adp.ide.plicea",
+      "sourcePath": "docs/screenshots/network-client-udp.png",
+      "commit": "ccf9870f4acd304b3e73aa293aa4073fc400002f",
+      "gitBlob": "5aeb5fa798e1e9aa84bcb2e793d2cdadae2f6ee0",
+      "sha256": "a409d870fde1142f54f6abfbf079db7308d9d02b52271e54eb4da458b8b0274e",
+      "licence": "Apache-2.0"
+    },
+    {
+      "path": "plicea/network-client-websockets.png",
+      "repository": "etalii-adp/etalii.adp.ide.plicea",
+      "sourcePath": "docs/screenshots/network-client-websockets.png",
+      "commit": "ccf9870f4acd304b3e73aa293aa4073fc400002f",
+      "gitBlob": "b098d0dc36a06a86fdabf94dc3fbc1841488f7da",
+      "sha256": "fe0759a40d94218cb2b69df82937ae8f2fff2fd2ca7fd179ce08340f131be190",
       "licence": "Apache-2.0"
     },
     {
@@ -1416,8 +1461,8 @@
     {
       "repository": "etalii-adp/etalii.adp.ide.plicea",
       "sourcePath": "docs/screenshots/readme.md",
-      "commit": "ae5caf35fdfe92d505965b00e3406b89d4ba6df1",
-      "gitBlob": "2bb12082d7d90f10131e2a99d4a698f2b6a8314e"
+      "commit": "2229f1097b473d5f2170a8a6824a3a626816da97",
+      "gitBlob": "53c527b82cbb6eed20577d2e7e5451b6fd780301"
     },
     {
       "repository": "etalii-adp/etalii.adp.ide.standalone",
@@ -1455,7 +1500,7 @@
     },
     {
       "path": "plicea/screenshots.json",
-      "sha256": "041c34dce10b6a833df96f86cffb071c2262cd411779b93b1185df004064e5c2"
+      "sha256": "1bf095e74267a002cc7685a5ed711e51412244ddbcf5427ca340826fbf9a2409"
     },
     {
       "path": "standalone/screenshots.json",
