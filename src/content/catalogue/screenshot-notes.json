@@ -221,9 +221,6 @@
   "plicea--hierarchical-requirement-designer": {
     "whyItMatters": "The requirements of a web shop in Plicea as boxes in nested columns, items with the requirements they hold, each with its number, tags, category and state, kept in the same Markdown file the standalone IDE reads and writes."
   },
-  "plicea--hierarchical-requirements": {
-    "whyItMatters": "Goals and the requirements under them as one indented list in Plicea, each with its id, priority and state, kept in a Markdown file the whole team can read."
-  },
   "plicea--hype-cycle-graph": {
     "whyItMatters": "Technologies drawn as bars through the phases of the hype over the years in Plicea, with the events on them and a filter by tag, so a portfolio's expectations can be followed over time."
   },
@@ -257,17 +254,11 @@
   "plicea--map-view": {
     "whyItMatters": "Open outages drawn on the base map of Utrecht in Plicea, with the districts, feeders and substations as layers switched on beside the map and a filter above it, so a situation is read where it happens."
   },
-  "plicea--notebook": {
-    "whyItMatters": "A forecast error analysis opened as a notebook in Plicea, beside the queries and data it reads."
-  },
   "plicea--query": {
     "whyItMatters": "A SQL query kept as its own item in Plicea, highlighted, so the question asked of the data lives beside the views and notebooks built on it."
   },
   "plicea--csharp-file": {
     "whyItMatters": "A C# program opened in the place it has in its application in Plicea, highlighted, next to the designs it implements."
-  },
-  "plicea--python-project": {
-    "whyItMatters": "A Python project shown as a canvas in Plicea: its package and its tests, each card listing the modules it holds."
   },
   "plicea--python-file": {
     "whyItMatters": "A Python module opened in the place it has in its project in Plicea, highlighted, next to the designs it implements."
@@ -352,5 +343,110 @@
   },
   "plicea--organization-structure": {
     "whyItMatters": "The teams of the platform stand under their divisions with their leads, and the logical units beside them are dashed, so a line of command and a group that cuts across the teams read apart at a glance, with the memberships drawn between them."
+  },
+  "plicea--code-net-solution": {
+    "whyItMatters": "The Grid Loss Explorer of the Atlas Platform: its class library, its Windows Forms and WPF applications and its tests in their solution folders, with the startup project below them, so the whole solution is changed without touching its XML."
+  },
+  "plicea--code-net-run-configurations": {
+    "whyItMatters": "Everything that can be started, in one list as Rider shows it: what ran last, then the builds, the tests and the applications of the solution under their headings, each with Run and Debug."
+  },
+  "plicea--code-net-project": {
+    "whyItMatters": "The project of a WPF application: what it is built as, the framework it targets and its use of WPF are fields to choose, with the files of the project beside them in the Explorer."
+  },
+  "plicea--code-net-packages": {
+    "whyItMatters": "The packages of the Grid Loss Explorer: those with a newer version stand first, and beside the chosen one its description, its dependencies and the projects that use it show what an update reaches."
+  },
+  "plicea--code-net-project-structure": {
+    "whyItMatters": "The types of a class library that works out grid losses, drawn as UML boxes that follow the C# source, and linked to the Observer, Strategy, Decorator and Template Method patterns they play a part in."
+  },
+  "plicea--code-net-tests-xunit": {
+    "whyItMatters": "The xUnit tests of the Grid Loss Explorer listed by class before anything is built: each fact and theory by its name, with the buttons that run all, those that failed or those that are chosen."
+  },
+  "plicea--code-net-analysis-sonar": {
+    "whyItMatters": "One report over a .NET solution: the quality gate, the files as a heat map coloured by their findings, what to do first, and how it went over the last analyses, so it is clear where to start."
+  },
+  "plicea--code-nodejs-solution": {
+    "whyItMatters": "The Outage Dashboard of the Atlas Platform: one folder pattern takes in its library, service, tests and web interface, each with its version, beside the scripts they share."
+  },
+  "plicea--code-nodejs-project": {
+    "whyItMatters": "The service of the Outage Dashboard: its name, version and description as fields, its scripts and dependencies a tab away, and its files beside it in the Explorer."
+  },
+  "plicea--code-nodejs-project-structure": {
+    "whyItMatters": "The library behind the Outage Dashboard: its classes, interfaces and functions as boxes that follow the TypeScript source, linked to the patterns they use, with a flowchart of what happens to a reported outage."
+  },
+  "plicea--code-nodejs-tests": {
+    "whyItMatters": "The tests of the Outage Dashboard by file and suite, each named after what it checks, ready to run all at once or one at a time."
+  },
+  "plicea--code-rust-solution": {
+    "whyItMatters": "The Smart Meter Hub of the Atlas Platform: one folder pattern takes in its library, its service and its command, and Build, Check and Run stand above them."
+  },
+  "plicea--code-rust-project": {
+    "whyItMatters": "The service of the Smart Meter Hub on its dependencies: the library it takes from the workspace, what it is needed for, and the row that adds another crate."
+  },
+  "plicea--code-rust-project-structure": {
+    "whyItMatters": "The crate that reads the smart meters: its structs, enums and traits as boxes that follow the Rust source, its modules as packages, and the patterns that explain how alarms and tariffs work."
+  },
+  "plicea--code-rust-tests": {
+    "whyItMatters": "The tests of the Smart Meter Hub over all its crates, by file and by the module each is written in, with the details of the chosen one below them."
+  },
+  "plicea--code-python-solution": {
+    "whyItMatters": "The Load Forecast Studio of the Atlas Platform: its library, its web application and its command line program as members of one solution, with the program to run and its parameters above them."
+  },
+  "plicea--code-python-project": {
+    "whyItMatters": "The web application of the Load Forecast Studio on its dependencies: the library of the workspace and the packages of the package index, each with the versions it accepts and what it is needed for."
+  },
+  "plicea--code-python-tests": {
+    "whyItMatters": "The tests of the Load Forecast Studio by project and file, each named after what it checks, with the buttons that run them with pytest."
+  },
+  "plicea--code-git-history": {
+    "whyItMatters": "A history paused halfway: the files packed around their folders in the colour of their type, the contributors beside what they are changing at that moment, and below it the timeline with the busy periods."
+  },
+  "plicea--github-actions": {
+    "whyItMatters": "The workflow that releases a program: what starts it at the left, then its jobs in the order they wait for each other, so it is plain which two run side by side at the end."
+  },
+  "plicea--image": {
+    "whyItMatters": "A picture of a substation inspection: the rusty transformer framed and the oil under it pointed out, so whoever reads the picture sees at once what has to be done."
+  },
+  "plicea--svg-drawing": {
+    "whyItMatters": "The journey of a meter reading, drawn in an SVG file: the gateway is selected as a group with its handles, and its place and colours are in the Properties."
+  },
+  "plicea--rust-file": {
+    "whyItMatters": "The Rust that reads a meter's values, highlighted, opened from the crate it belongs to in the Explorer."
+  },
+  "plicea--jupyter-notebook": {
+    "whyItMatters": "A forecast error analysis read from top to bottom: the text that explains the measure, the code that works it out, and the table of the hours that are furthest off, beside the queries and data of the same project."
+  },
+  "plicea--analysis-view": {
+    "whyItMatters": "The outage heatmap of the Atlas Platform as one item among the other views, with its dashboard and the queries it draws on kept together."
+  },
+  "plicea--component": {
+    "whyItMatters": "The card grid of a design system: its definition, its code and its styles as one item, linked from the repository the design system lives in."
+  },
+  "plicea--web-application": {
+    "whyItMatters": "A dispatch board with its page, its job card and its theme side by side on one canvas, each a double-click away from its own designer."
+  },
+  "plicea--service": {
+    "whyItMatters": "A dispatch service with the source project that implements it beside the two schemas of the messages it takes, on one canvas."
+  },
+  "plicea--source-project": {
+    "whyItMatters": "A small project of dispatch tools as a canvas: its main file and a group of helpers, with the Toolbox that adds more."
+  },
+  "plicea--source-file": {
+    "whyItMatters": "The build configuration of a web component, highlighted and with numbered lines, opened in the place it has in its project."
+  },
+  "plicea--message-channel": {
+    "whyItMatters": "The job events of a field service app as an item of their own, beside the service that sends them and the board that shows them."
+  },
+  "plicea--data-store": {
+    "whyItMatters": "The job archive of a field service app as an item of its own, beside the parts of the solution that write to it and read from it."
+  },
+  "plicea--platform-service": {
+    "whyItMatters": "The Kubernetes cluster a field service app runs on, kept in the solution beside what runs on it."
+  },
+  "plicea--visualize": {
+    "whyItMatters": "The congestion of the power grid in motion: the variables where influence piles up glow, the dots show how fast it moves along each link, and the dynamics beside it can be changed to try a scenario."
+  },
+  "plicea--claude-project-viewer": {
+    "whyItMatters": "The threads of a Claude Code project, newest first, with the conversation of the chosen one beside them, so earlier work can be found, read and continued from within the project it was about."
   }
 }
