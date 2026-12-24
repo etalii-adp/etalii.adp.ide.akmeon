@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-18T22:20:35.908Z",
+  "retrievedAt": "2026-12-24T05:14:21.170Z",
   "rows": [
     {
       "page": "437be2fd-05b6-81ed-b0c0-d31af38a38dd",
@@ -180,6 +180,35 @@
       "previousOrigin": null
     },
     {
+      "page": "440be2fd-05b6-8134-a1a0-cac635c55b00",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/analysis-view",
+      "name": "Analysis view",
+      "type": "Designer",
+      "purpose": "Keep a dashboard of a solution together with the SQL queries its figures and charts come from.",
+      "description": "Analysis view is one item of a solution that holds a dashboard and the queries it shows, as a folder with the dashboard's definition and its SQL. For now it opens as the list of the files it is made of, each of which opens in its own editor.",
+      "whySpecialized": "A figure is only as good as the query behind it; keeping both in one item of the project means neither changes without the other.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-817d-b988-c1795d1b51d5",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/area",
@@ -236,6 +265,65 @@
         "notion": "⛔ Not planned",
         "claude": "⛔ Not planned",
         "plicea": "🛠️ Work-in-progress"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-8114-992c-e0db56e8f850",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/causal-loop-visualization",
+      "name": "Causal loop visualization",
+      "type": "Diagram",
+      "purpose": "Animate a causal loop diagram as flows of influence, to see its loops and bottlenecks at work.",
+      "description": "Causal loop visualization adds Visualize to a causal loop diagram, beside Text and Diagram. Dots carry influence along the links, slower where a link is delayed, and the variables glow where influence piles up. Choose what the heatmap shows, change the speed, the strength of the links and the length of the delays, and try a scenario to see how the system answers. Save the visualization as a page of its own to show it to others.",
+      "whySpecialized": "A causal loop diagram says what influences what, but not what happens when all of it runs at once; the animation shows where delays make influence queue and which loop takes over.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Systems and strategy",
+        "Psychological and societal insights"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The notation of system dynamics, animated. First built in Plicea; see also the [Causal loop diagram](https://akmeon.net/tools/systems/causal-loop-diagram/).",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81e2-95cd-c4e3fdc4a84e",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/component",
+      "name": "Component",
+      "type": "Designer",
+      "purpose": "Keep one part of a user interface together: its definition, its code and its styles.",
+      "description": "Component is one part of a web application or a design system, such as a header or a card grid, as one item of the solution: its definition, its TSX code and its CSS. Place it on the pages of a web application from the Toolbox. A component can also come from a linked repository, and then opens read-only. For now it opens as the list of the files it is made of, each of which opens in its own editor.",
+      "whySpecialized": "What a component takes, what it does and how it looks change together; one item of the project keeps the three files as the one thing they describe.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
@@ -329,6 +417,124 @@
       "previousOrigin": null
     },
     {
+      "page": "440be2fd-05b6-8105-a275-f0f31bdc0e79",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/data-store",
+      "name": "Data store",
+      "type": "Designer",
+      "purpose": "Give a database or storage account that keeps a solution's data a place of its own in the solution.",
+      "description": "Data store stands for one place the data of a solution is kept in, such as a database or a storage account, as an item of the solution with a form and a plain YAML file. The New Project wizard adds the stores of the hosting you choose. The form holds the store's name for now.",
+      "whySpecialized": "Where data is kept matters to every part that reads or writes it; an item of its own makes a store something to relate, note and find.",
+      "fileExtension": ".store.yaml",
+      "focusAreas": [
+        "Systems and strategy",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81f3-9b77-eb11272e50be",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/document-image",
+      "name": "Image",
+      "type": "Designer",
+      "purpose": "Look at a picture file of your project, crop, turn and adjust it, and draw on it to point something out.",
+      "description": "Image opens a PNG, JPEG, BMP or GIF file of your project. Crop it, turn it, mirror it, and change its brightness, contrast and saturation. Point something out with a frame, an arrow, a pen line or a text, or cover something with a filled rectangle; while the page is open, what you drew can still be moved and changed. What you do is written into the picture file itself, so every other program sees it too, and Undo puts it back exactly as it was. Save a copy in another format, draw on it together with others, or ask an agent to adjust it or draw on it. An animated picture is only shown.",
+      "whySpecialized": "Photos and screenshots carry a lot of what a team knows, and usually need no more than a crop and an arrow; doing that where the picture is used keeps it with the documents it belongs to.",
+      "fileExtension": ".png, .jpg, .bmp, .gif",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The PNG, JPEG, BMP and GIF formats, drawn on with Fabric.js. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "43ebe2fd-05b6-81eb-8444-f4932a9565ce",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/document-pdf",
+      "name": "PDF document",
+      "type": "Designer",
+      "purpose": "Read a PDF file in your project and link its sentences and paragraphs with the items they are about.",
+      "description": "PDF document shows a PDF file of your project as it is printed. Mark a sentence, a paragraph or text you select, and link it with any item of the solution, such as a variable of a causal loop diagram or a team; a link icon beside the passage leads there, and the icon on that item leads back to the exact passage. Page through the document, zoom it, search it and copy its text. The PDF file itself is never changed: the passages are kept beside it, each by its own words, and a passage that is no longer in the file, or a file that is missing or cannot be read, is named in Problems. Marks are shared live through Collaborate, and an agent can read the PDF, search it, and mark and link what matters. The pages of a scanned document show, but have no text to mark, and a file that asks for a password does not open.",
+      "whySpecialized": "Policies, standards and reports arrive as PDF files, and what they ask for is spread over their sentences; a PDF reader shows the page but knows nothing of the solution. Linking the sentence itself with the item it is about keeps the source and what follows from it one click apart, in both directions.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Portable Document Format (ISO 32000), drawn with PDF.js; passages found again by their quoted words, as in the text quote selector of the W3C Web Annotation Data Model. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81e2-abc4-ce404ca0aaea",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/document-svg",
+      "name": "SVG drawing",
+      "type": "Designer",
+      "purpose": "Open an SVG file as the drawing it is, and change its shapes, paths, texts and groups with the pointer.",
+      "description": "SVG drawing opens the SVG files of your project: icons, illustrations, diagrams and logos. Draw shapes, lines, paths, freehand lines and texts, and add pictures. Select, move, resize and turn elements, line them up, group them, and curve the points of a path. Set fill, line and letters in the Properties. A change writes only what it changes, so the comments, styles and groups another program put in the file stay as they are. Link an element with an item of another document, draw together with others, or ask an agent to draw something.",
+      "whySpecialized": "An SVG file is text that describes a picture; a drawing surface that keeps that text intact lets designers, developers and agents work on the same file.",
+      "fileExtension": ".svg",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Scalable Vector Graphics](https://www.w3.org/TR/SVG2/) of the W3C. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-817a-989e-ef14df246d3a",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/environment",
@@ -374,6 +580,36 @@
       "family": null,
       "subfamily": null,
       "theory": "[RFC 7946, The GeoJSON Format](https://www.rfc-editor.org/rfc/rfc7946)",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-817c-a896-d1cc761726e3",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/git-history",
+      "name": "Git History",
+      "type": "Diagram",
+      "purpose": "Watch who changed which files of a Git repository, as a living graph of its folders, from its beginning until now.",
+      "description": "Git History shows the history of a Git repository as a living picture: its folders and files as a graph, and the people who worked on it flying to the files they add, change and delete. Each file is as large as it is and has the colour of its type, or of the contributor who changed it last. Play the history from its start, drag the timeline to a busy period, and set how fast time goes. Follow everyone at work, one contributor or the latest changes, or pan and zoom yourself. Click a contributor, file or folder to read more about it. Add it to a project or to any linked repository; the repository itself is never changed. An agent can sum up the history for a period, a folder or a contributor.",
+      "whySpecialized": "A log lists changes one after another; a picture that moves shows where a team worked, who knows which part and which corners have been left alone.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery",
+        "Psychological and societal insights"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Inspired by [Gource](https://gource.io), as a view to work with rather than a film. First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -505,6 +741,36 @@
       "previousOrigin": null
     },
     {
+      "page": "440be2fd-05b6-8156-862c-d22fda8ebd4c",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/message-channel",
+      "name": "Message channel",
+      "type": "Designer",
+      "purpose": "Give a queue or topic that services send messages over a place of its own in the solution.",
+      "description": "Message channel stands for one queue or topic of a message bus, as an item of the solution with a form and a plain YAML file. The New Project wizard adds the channels of the messaging you choose, such as Apache Kafka, RabbitMQ or a cloud message bus. The form holds the channel's name for now.",
+      "whySpecialized": "Channels are what services agree on, yet they live in neither service; an item of their own makes them something to relate, note and find.",
+      "fileExtension": ".channel.yaml",
+      "focusAreas": [
+        "Systems and strategy",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-810c-b210-ed7749aef57e",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/mobile-app",
@@ -534,21 +800,315 @@
       "previousOrigin": null
     },
     {
-      "page": "437be2fd-05b6-8183-b8ee-f04ce5dff785",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
-      "origin": "adp/notebook",
-      "name": "Notebook",
-      "type": "Editor",
-      "purpose": "Read and edit a Jupyter notebook's code in the project, beside the queries and data it analyses.",
-      "description": "Notebook opens a Jupyter notebook of your project and shows its code, highlighted, so an analysis is read and changed beside the queries, views and data it works on.",
-      "whySpecialized": "A notebook is an analysis that belongs to the data it reads; keeping it as an item of the project places it with that data, rather than in a separate notebook server.",
-      "fileExtension": ".ipynb",
+      "page": "440be2fd-05b6-8136-9279-edab02050924",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/net-analysis-sonar",
+      "name": ".NET Sonar Analysis",
+      "type": "Designer",
+      "purpose": "Have SonarQube read a .NET solution or project, and work through its findings, tests and coverage as one report.",
+      "description": ".NET Sonar Analysis adds an Analysis view to a .NET solution or project. It has a SonarQube on your own computer read the code, runs the tests with their code coverage beside it where you want that, and shows it all as one report: the quality gate, the files as a heat map, what to do first, and the findings by severity, quality and rule. Filter and search the findings, read why one matters and how it is fixed, and open its line. The tests show as blocks coloured by result or duration, and the coverage as a heat map with the lines no test runs. An agent can run the analysis, read the findings and put them right. It needs Plicea on your own computer.",
+      "whySpecialized": "Findings, test results and coverage usually sit in three places, away from the code; one report beside the solution shows where the trouble gathers and leads from a block of the heat map to the line.",
+      "fileExtension": null,
       "focusAreas": [
-        "Knowledge and semantics"
+        "Software delivery",
+        "Humans and agents together"
       ],
       "family": null,
       "subfamily": null,
-      "theory": "[Jupyter notebook format](https://nbformat.readthedocs.io/)",
+      "theory": "[SonarQube](https://www.sonarsource.com/products/sonarqube/); the heat maps are squarified treemaps (Bruls, Huizing and van Wijk, 2000). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81e7-b6b5-c26b8fba8b79",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/net-packages",
+      "name": ".NET Package Management",
+      "type": "Designer",
+      "purpose": "See which NuGet packages your .NET projects use, which have a newer version, and update them for every project at once.",
+      "description": ".NET Package Management opens Directory.Packages.props, the file in which NuGet's central package management says the version of every package once. See what can be updated and what is installed, and which projects use it; tick the packages to update, or choose any version for every project at once. Find new packages on nuget.org, read their license, frameworks and dependencies, and add one to a project with a click. Known vulnerabilities, missing versions and what a restore finds wrong show in Problems. Projects that still say their versions themselves can move them into the one file.",
+      "whySpecialized": "The version of a package touches every project that uses it; one view of versions, updates and users shows what a change reaches, which neither the file nor a list per project does.",
+      "fileExtension": ".props",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[NuGet central package management](https://learn.microsoft.com/nuget/consume-packages/central-package-management), shown after the NuGet window of JetBrains Rider. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81be-9514-fcffdd1f396c",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/net-project",
+      "name": ".NET Project",
+      "type": "Designer",
+      "purpose": "Set what a .NET project is built as, its frameworks, packages and references in a designer, and build, run and debug it.",
+      "description": ".NET Project opens an SDK-style project file as pages: what the project is built as and the frameworks it targets, how it is compiled, the NuGet package it packs into, and its packages and references. The files of its folder stand under it in the Explorer. Build it, run it, run its tests, or set breakpoints beside the lines of its C# files and step through its program, which needs Plicea on your own computer with the .NET SDK. What the project file or a build says wrong shows in Problems, and a build error opens its file. An agent can change the project, build it and debug it as you do.",
+      "whySpecialized": "Project properties are spread over XML elements with names few remember; a designer groups them as Visual Studio and Rider do, says which values there are, and writes only the element you change.",
+      "fileExtension": ".csproj",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "SDK-style project files of MSBuild, after Visual Studio's project property pages and Rider's project properties; debugging with netcoredbg. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-8149-9029-caeeb7f067a1",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/net-project-structure",
+      "name": ".NET C# Project Structure",
+      "type": "Diagram",
+      "purpose": "Draw how the C# types of a .NET project fit together, beside UML and flowchart shapes, design patterns and your own notes.",
+      "description": ".NET C# Project Structure is a canvas for the code of a .NET project. Drag the classes, interfaces, enums and records of the project from the Toolbox; each is drawn as a UML box with the members its C# file declares, and opens that file. Beside them go the shapes of UML and flowcharts, notes, and design patterns such as Strategy, Observer or Repository, each with an anchor per role, so an arrow says which part a type plays. When the source changes, Problems says what on the canvas no longer matches. The C# files are only read, never changed. An agent can read the canvas and add to it.",
+      "whySpecialized": "A class diagram drawn by hand is out of date at the next change, and a generated one shows everything; here you choose the types that matter, their members follow the source, and the patterns say why the code is shaped as it is.",
+      "fileExtension": ".structure.adp",
+      "focusAreas": [
+        "Software delivery",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "UML class diagrams, flowcharts, and the patterns of Design Patterns (Gamma, Helm, Johnson and Vlissides, 1994). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-816f-8f67-f42914b1e154",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/net-solution",
+      "name": ".NET Solution",
+      "type": "Designer",
+      "purpose": "Open a .NET solution file in a designer of its projects, solution folders and configurations, and build, run and test it.",
+      "description": ".NET Solution opens the XML solution file that Visual Studio, Rider and the dotnet CLI read as a designer: its projects, its solution folders, and the build types and platforms it is built in, each on a page of its own. The folder of the solution stands in the hierarchy with everything it holds under it. Build the whole solution, run its tests, and run or debug its startup project from the bar at the top or from the run configurations in the title bar, which needs Plicea on your own computer with the .NET SDK. What the solution file or a build says wrong shows in Problems. An agent can read and change the solution, build it and run its tests.",
+      "whySpecialized": "A solution file is a list of paths and settings in XML; as pages of projects, folders and configurations it is changed without knowing the format, while the file stays exactly what Visual Studio and Rider read.",
+      "fileExtension": ".slnx",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The XML solution format of .NET (.slnx), after Visual Studio's Solution Explorer and Rider's solution and run configurations. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-817f-bae7-e3b7fedd2161",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/net-tests-xunit",
+      "name": ".NET XUnit Tests",
+      "type": "Designer",
+      "purpose": "See the xUnit tests of a .NET solution, project or folder as a tree, run them and read what each came to.",
+      "description": ".NET XUnit Tests adds a Tests view to a .NET solution, a project or a whole folder. Every fact and theory below it is listed by project and class as soon as it is written, before anything is built. Run all tests, those that failed, or the ones you chose; see what passed, failed or was skipped and how long it took, and read the message, stack trace and output of a test and of each case of a theory. Double-click a test to open its code. Running needs Plicea on your own computer with the .NET SDK; the online version of Plicea lists the tests.",
+      "whySpecialized": "Test results are a tree with states, durations and details; a view of its own keeps them beside the code they check, for exactly the part of the solution you are working on.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[xUnit.net](http://xUnit.net), shown after Rider's unit test explorer and Visual Studio's Test Explorer. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81b3-b073-cb2d2bfdc2dc",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/nodejs-project",
+      "name": "Node.JS Project",
+      "type": "Designer",
+      "purpose": "Edit the package.json of a Node.js package as a form of its fields, scripts and dependencies, and run or debug its scripts.",
+      "description": "Node.JS Project opens the package.json of one package: a library, a service, a web interface or its tests. Its name, version and module type, its scripts and its dependencies each have a page, and the files of its folder stand under it in the Explorer. Install, build and run its scripts, or set breakpoints in its TypeScript and JavaScript files and step through a script, which needs Plicea on your own computer with Node.js. An agent can change the package and run or debug its scripts as you do.",
+      "whySpecialized": "A package.json holds a package's identity, its commands and what it depends on in one text file; pages keep these apart, and a script is run from the line it is written on.",
+      "fileExtension": ".json",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "npm's package.json, after the package views of Visual Studio Code and WebStorm. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81b9-8286-d1f91161ca39",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/nodejs-project-structure",
+      "name": "Node.JS Project Structure",
+      "type": "Diagram",
+      "purpose": "Draw how the modules, types and functions of a Node.js project fit together, beside UML shapes, design patterns and notes.",
+      "description": "Node.JS Project Structure is a canvas for the code of a Node.js project. Drag its modules, classes, interfaces, types and exported functions from the Toolbox; each is drawn as a UML box with what its TypeScript or JavaScript file declares, and opens that file. Beside them go the shapes of UML and flowcharts, notes, and design patterns with an anchor per role, so an arrow says which part a type plays. When the source changes, Problems says what on the canvas no longer matches. The source is only read, never changed. An agent can read the canvas and add to it.",
+      "whySpecialized": "JavaScript and TypeScript are organised in modules as much as in classes; a canvas that knows both shows how a package is built, with boxes that follow the source.",
+      "fileExtension": ".structure.adp",
+      "focusAreas": [
+        "Software delivery",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "UML class diagrams, flowcharts, and the patterns of Design Patterns (Gamma, Helm, Johnson and Vlissides, 1994). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81e1-8ff2-e81dce7fa61e",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/nodejs-solution",
+      "name": "Node.JS Solution",
+      "type": "Designer",
+      "purpose": "Open an npm workspace in a designer of its packages, scripts and dependencies, and install, build and run it.",
+      "description": "Node.JS Solution opens the root package.json of an npm workspace, which holds the packages of a TypeScript or JavaScript solution. See every package with its version and folder, add one or a folder pattern, and set the scripts and dependencies they share. Install, build and run any script from the bar at the top or the run configurations in the title bar, or debug it with breakpoints, which needs Plicea on your own computer with Node.js. What the file or a build says wrong shows in Problems. An agent can change the solution, build it and run its tests.",
+      "whySpecialized": "A workspace is spread over a root file and the package.json of every package; the designer shows them as one solution and writes each change as npm itself does.",
+      "fileExtension": ".json",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[npm workspaces](https://docs.npmjs.com/cli/using-npm/workspaces), with run configurations after WebStorm. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-8150-b743-dac980fb8366",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/nodejs-tests",
+      "name": "Node.JS Tests",
+      "type": "Designer",
+      "purpose": "See the tests of a Node.js solution, project or area as a tree, run them and read what each came to.",
+      "description": "Node.JS Tests adds a Tests view to a Node.js solution, a project, a group or an area. It lists every test file of the packages below with its suites and tests before anything is run. Run every test, those of one package or file, or a single one, and see which passed, failed or were skipped, how long each took and what a failed one said. Open a test at its line from its row. Running needs Plicea on your own computer with Node.js.",
+      "whySpecialized": "The test runner of Node.js writes its results as text; a tree of suites and tests with their states shows at once what failed, and where it is written.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[The test runner of Node.js](https://nodejs.org/api/test.html), shown after the Test Explorer of Visual Studio Code and WebStorm's test runner. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "437be2fd-05b6-8183-b8ee-f04ce5dff785",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/notebook",
+      "name": "Jupyter Notebook Editor",
+      "type": "Editor",
+      "purpose": "Read and edit a Jupyter notebook as a column of code, text and results, checked against the notebook format.",
+      "description": "Jupyter Notebook Editor opens a notebook as its author left it: Markdown with headings, pictures and formulas, code coloured in the notebook's language, and every output it was saved with, from printed text and errors to tables and charts. Add, move, split, merge and fold cells with the keys Jupyter users know, jump between its headings, and change a cell's type, tags and metadata in the Properties. Whatever the notebook format refuses shows in Problems, and an older notebook can be upgraded. Nothing in a notebook runs when it is opened. Link a cell from anywhere in the project, work on a notebook together with others, and let an agent read it and change its cells.",
+      "whySpecialized": "A notebook is an analysis that belongs to the data it reads; as an item of the project it stands beside that data, and shows as cells and results what its file holds as JSON.",
+      "fileExtension": ".ipynb",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Jupyter notebook format](https://nbformat.readthedocs.io/), with the cells and keys of JupyterLab. First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -593,14 +1153,14 @@
     },
     {
       "page": "43abe2fd-05b6-8107-b876-e6d40e4646af",
-      "lastEditedTime": "2026-12-18T23:45:00.000Z",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
       "origin": "adp/organization-structure",
       "name": "Organization structure",
       "type": "Diagram",
       "purpose": "Draw who and what an organization is made of: its units, positions and people, and the logical groups that cut across them.",
       "description": "Organization structure is an org chart of how an organization is composed: the organization at the top, its divisions, departments and teams under it, down to positions and the people who hold them. Beside that tree sit the logical units that cut across it, such as functions, committees and projects, drawn dashed so you see at once what is a line of command and what is a group of its own. Add units from the toolbox, under a unit or beside it, drag one onto another to move it there, and fold a part of the chart away when it grows. Draw a dotted reporting line, a membership of a logical unit, or two teams that work together, and give each unit its lead, its role and what it is about in Properties. Link a unit to the same unit in another document. The chart is a plain file in your project, shared live with others through Collaborate, and an agent can read it, import a whole structure, and add, move and change units.",
       "whySpecialized": "An org chart is a tree with lines across it; a dedicated diagram keeps the tree laid out as units are added, moved and folded, and tells reporting lines from memberships, which a generic diagram leaves to hand placement.",
-      "fileExtension": ".org.json",
+      "fileExtension": ".adp",
       "focusAreas": [
         "Systems and strategy",
         "Service management"
@@ -651,6 +1211,36 @@
       "previousOrigin": null
     },
     {
+      "page": "440be2fd-05b6-8163-9c77-dc8dc5f0bcd1",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/platform-service",
+      "name": "Platform service",
+      "type": "Designer",
+      "purpose": "Give a service of the platform a solution runs on, such as its hosting or identity provider, a place in the solution.",
+      "description": "Platform service stands for one service of the platform a solution runs on: its hosting, a managed database or message bus, or an identity provider. It is an item of the solution with a form and a plain YAML file. The New Project wizard adds the services of the hosting you choose: platform as a service, Kubernetes, serverless functions or own servers. The form holds the service's name for now.",
+      "whySpecialized": "What a solution runs on is often known only to those who set it up; an item of its own shows it beside the parts that depend on it.",
+      "fileExtension": ".service.yaml",
+      "focusAreas": [
+        "Systems and strategy",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-81ec-a8dc-d4a22fde27bd",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/python-file",
@@ -681,20 +1271,78 @@
     },
     {
       "page": "437be2fd-05b6-81b9-b6d0-eb246e36ff39",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
       "origin": "adp/python-project",
-      "name": "Python project",
-      "type": "Diagram",
-      "purpose": "See a Python project as a canvas of its packages and tests, with the cards of what each holds.",
-      "description": "Python project shows a Python project of your solution as a canvas: its packages and its tests, each as a card listing the modules it holds, with arrows for how they relate. Open any module from it in the Python editor. The project keeps its own pyproject.toml, so it runs as any Python project does.",
-      "whySpecialized": "A project's structure is easier to grasp as parts and their links than as a folder listing; the canvas shows both while the files stay ordinary Python.",
+      "name": "Python Project",
+      "type": "Designer",
+      "purpose": "Edit the pyproject.toml of a Python project as a form of its fields, dependencies and programs, and run or debug it.",
+      "description": "Python Project opens the pyproject.toml of one project: a library, an application or both. Set its fields; add dependencies from the package index, the workspace, a folder or a git repository, each with its extras; and name the programs it installs. The files of its folder stand under it in the Explorer. Install and compile it, run its programs with their parameters, or stop one at a breakpoint and step through it, which needs Plicea on your own computer with Python. What the file says wrong shows in Problems. An agent can change the project, install, test and debug it.",
+      "whySpecialized": "A dependency can be needed to run, as an extra or only by whoever works on the project; a form keeps these apart and leaves the rest of the file, comments included, as it was.",
+      "fileExtension": ".toml",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[pyproject.toml](https://packaging.python.org/specifications/pyproject-toml/), with run configurations after JetBrains PyCharm. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-812d-9895-e3efcb728499",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/python-solution",
+      "name": "Python Solution",
+      "type": "Designer",
+      "purpose": "Open a uv workspace in a designer of its projects and shared packages, and install, compile, run and debug it.",
+      "description": "Python Solution opens the root pyproject.toml of a uv workspace, which holds the projects of a Python solution. See each project with its version and folder, add one or a folder pattern, and set the packages whoever works on it needs, such as pytest and mypy. Install every project into one virtual environment, compile them to find what cannot run, and run or debug any of their programs with its parameters, which needs Plicea on your own computer with Python. What the file or the compiling says wrong shows in Problems. An agent can change the solution, install, test and debug it.",
+      "whySpecialized": "Several Python projects that belong together share an environment and tools; the designer shows them as one solution, where separate files and a terminal leave that to memory.",
+      "fileExtension": ".toml",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[uv workspaces](https://docs.astral.sh/uv/concepts/projects/workspaces/), with run configurations after JetBrains PyCharm. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-8141-b047-ef2a9e29a41a",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/python-tests",
+      "name": "Python Tests",
+      "type": "Designer",
+      "purpose": "See the tests of a Python solution, project or area as a tree, run them with pytest and read what each came to.",
+      "description": "Python Tests adds a Tests view to a Python solution, a project, a group or an area. It lists every file of tests of the projects below, with the classes and tests in it, before anything is run. Run every test, those of one project or file, or a single one, with pytest, and see which passed, failed or were skipped, how long they took, and where a failed one went wrong. Running needs Plicea on your own computer with Python; pytest is installed for you where a project does not name it.",
+      "whySpecialized": "Tests are found by name and run by a tool of their own; a tree of files, classes and tests with their states shows what failed, for exactly the part of the solution you work on.",
       "fileExtension": null,
       "focusAreas": [
         "Software delivery"
       ],
       "family": null,
       "subfamily": null,
-      "theory": "First built in Plicea.",
+      "theory": "[pytest](https://docs.pytest.org/), shown after the test runner of JetBrains PyCharm. First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -753,6 +1401,152 @@
       "family": null,
       "subfamily": null,
       "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-816d-af5b-d5c7f00fd9d0",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/rust-file",
+      "name": "Rust file",
+      "type": "Editor",
+      "purpose": "Read and edit a Rust file of the solution, highlighted, in the place it has in its crate.",
+      "description": "Rust file is the editor for one Rust source file, highlighted, with numbered lines. It opens from the crate it belongs to, so the code is read in the place it has in the solution.",
+      "whySpecialized": "Code belongs in the hierarchy of the solution it serves; opening it there keeps it next to the designs it implements.",
+      "fileExtension": ".rs",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-814b-a185-d9c4b6079e76",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/rust-project",
+      "name": "Rust Project",
+      "type": "Designer",
+      "purpose": "Edit the Cargo.toml of a crate as a form of its package, dependencies and features, and build, check and run it.",
+      "description": "Rust Project opens the Cargo.toml of one crate: a library, a program or both. Set its package fields, or take them from the workspace; add dependencies from crates.io, a folder, a git repository or the workspace, each with its features and whether it is needed to run, test or build the crate; and say what each feature turns on. The files of its folder stand under it in the Explorer. Build and check it, and run its programs, which needs Plicea on your own computer with Rust. An agent can change the crate with you.",
+      "whySpecialized": "A dependency of a crate can be written in several ways, with features and uses of its own; a form offers the choices there are and leaves the rest of the file as it was.",
+      "fileExtension": ".toml",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Cargo's manifest](https://doc.rust-lang.org/cargo/reference/manifest.html), with run configurations after JetBrains RustRover. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81a1-aff4-e384519e647a",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/rust-project-structure",
+      "name": "Rust Project Structure",
+      "type": "Diagram",
+      "purpose": "Draw how the modules, structs, enums and traits of a crate fit together, beside UML shapes, design patterns and notes.",
+      "description": "Rust Project Structure is a canvas for the code of a crate. Drag its modules, structs, enums, traits and public functions from the Toolbox; each is drawn as a UML box with what its file declares, including what an impl block adds, and opens that file. Beside them go the shapes of UML and flowcharts, notes, and design patterns with an anchor per role, so an arrow says which part a type plays. When the source changes, Problems says what on the canvas no longer matches. The source is only read, never changed. An agent can read the canvas and add to it.",
+      "whySpecialized": "Rust has traits and modules where other languages have classes and packages; a canvas that knows them draws a crate as it is, with boxes that follow the source.",
+      "fileExtension": ".structure.adp",
+      "focusAreas": [
+        "Software delivery",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "UML class diagrams, flowcharts, and the patterns of Design Patterns (Gamma, Helm, Johnson and Vlissides, 1994). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-813d-839e-c5448a5a7c06",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/rust-solution",
+      "name": "Rust Solution",
+      "type": "Designer",
+      "purpose": "Open a Cargo workspace in a designer of its crates, what they share and their dependencies, and build, check and run it.",
+      "description": "Rust Solution opens the root Cargo.toml of a Cargo workspace. See its crates with their versions and folders, add one or a folder pattern, and set what they share, such as their version, edition and licence, and the dependencies they take from the workspace. Build and check every crate in the Debug or Release profile and run any of their programs, which needs Plicea on your own computer with Rust. What the file or the compiler says wrong shows in Problems, and an error of the compiler opens its file. An agent can change the solution with you.",
+      "whySpecialized": "What crates share is written in one file and taken over in others; the designer shows both sides, and changes only what you change, so comments and order stay as they were.",
+      "fileExtension": ".toml",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Cargo workspaces](https://doc.rust-lang.org/cargo/reference/workspaces.html), with run configurations after JetBrains RustRover. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81dd-821c-f3a49af8a0b2",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/rust-tests",
+      "name": "Rust Tests",
+      "type": "Designer",
+      "purpose": "See the unit, integration and documentation tests of your crates as a tree, run them and read what each came to.",
+      "description": "Rust Tests adds a Tests view to a Rust solution, a project, a group or an area. It lists every file with tests of the crates below, with the modules and functions in it, before anything is run. Run every test, those of one crate or file, or a single one, and see which passed, failed or were ignored, how long they took, and where a failed one panicked and what it wrote. Running needs Plicea on your own computer with Rust.",
+      "whySpecialized": "Cargo writes its results per crate and per kind of test; one tree over all of them shows what failed without reading through the output of a build.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "cargo test, shown after the test runner of JetBrains RustRover, with test names after cargo-nextest. First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -827,6 +1621,36 @@
       "previousOrigin": null
     },
     {
+      "page": "440be2fd-05b6-81e1-a6f4-d8f80324b7dc",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/service",
+      "name": "Service",
+      "type": "Diagram",
+      "purpose": "See one service of a solution as a canvas of the source projects and schemas it is built from.",
+      "description": "Service keeps the source projects and the schemas of one service together in the solution. They stand as cards on a canvas, on which you draw how they relate and add notes, and each opens in its own tool. Add a source project, a schema or a group from the Toolbox.",
+      "whySpecialized": "A service is its code and the messages it promises to understand; the canvas keeps both in sight as one part of the solution.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-8163-92f5-e56ccf7d16ba",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/solution",
@@ -843,6 +1667,64 @@
       "family": null,
       "subfamily": null,
       "theory": "First built in Plicea; kept as the .adp of the project's root folder.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81af-8d69-c1fcdf2dbbb3",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/source-file",
+      "name": "Source file",
+      "type": "Editor",
+      "purpose": "Read and edit a source file in any language, highlighted where its language is known.",
+      "description": "Source file is the editor for source files that have no editor of their own: configuration, scripts and code in any language, with numbered lines and highlighted where the language is known. The file is kept as it is.",
+      "whySpecialized": "A solution always holds files no specialized tool reads; opening them in the same place keeps the whole of it within reach.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81b9-8a88-f5d1545e7995",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/source-project",
+      "name": "Source project",
+      "type": "Diagram",
+      "purpose": "See a project of source code, in any language, as a canvas of its files and groups.",
+      "description": "Source project keeps the source files of a project in any language as one item of the solution, beside the project's own files. The files and groups stand as cards on a canvas and open in the editor for their language. For .NET, Node.js, Rust and Python there are project designers of their own.",
+      "whySpecialized": "A solution often holds code in a language no designer of its own serves; as an item of the solution it still has its place, its relations and its notes.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -1018,6 +1900,35 @@
       "family": null,
       "subfamily": null,
       "theory": "[W3C SKOS](https://www.w3.org/TR/skos-reference/), written in Turtle.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-8151-a44c-c43499cd007b",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "adp/web-application",
+      "name": "Web application",
+      "type": "Diagram",
+      "purpose": "See a web application as a canvas of its pages, components and theme, each opened in its own designer.",
+      "description": "Web application keeps the pages, components and theme of one web application together in the solution. They stand as cards on a canvas, on which you draw how they relate and add notes, and each opens in its own designer. Add a page, a component, a theme or a group from the Toolbox.",
+      "whySpecialized": "An application is more than its folder of files; the canvas shows which pages, components and theme belong together, beside the services and data they use.",
+      "fileExtension": null,
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -1734,6 +2645,35 @@
         "notion": null,
         "claude": null,
         "plicea": null
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "43bbe2fd-05b6-819a-a054-e9fea9c245be",
+      "lastEditedTime": "2026-12-19T00:10:00.000Z",
+      "origin": "cml/structural-formula",
+      "name": "Chemistry Structural Formula Designer",
+      "type": "Designer",
+      "purpose": "Draw and edit the molecules of a Chemical Markup Language file as skeletal structural formulas.",
+      "description": "The Chemistry Structural Formula Designer opens a Chemical Markup Language (.cml) file as the molecules it describes, drawn as a chemist draws them: skeletal formulas with rings, double and triple bonds, wedges, hashes, charges and labelled heteroatoms, each molecule with its title, formula and molar mass under it. Atoms, bonds, rings, functional groups and whole molecules are added from the Toolbox: a click places one, a click on an atom grows a chain, a drag from an atom draws a bond, and keys over an atom or a bond set its element, order and charge. The Properties show and change an atom's element, charge, isotope and hydrogens, a bond's order and stereo, and a molecule's title, with its formula, masses, rings and SMILES. Molecules are cleaned up, flipped and turned, their hydrogens drawn or folded in, and copied as SMILES. Every change is written into the file where it belongs, so the rest of the file stays as it was, and Undo takes it back. An atom with more bonds than its element takes, and anything the file says wrong, is named in Problems. The file is shared live with others through Collaborate, molecules and atoms can be linked with other items of the solution, and an agent can read the molecules and draw or change them, a whole compound from its SMILES.",
+      "whySpecialized": "A CML file is XML that lists atoms with coordinates and bonds by their ids; drawn as a structural formula it is the picture every chemist reads at a glance, and editing that picture with element keys, ring and group templates and valence checks is what text or a generic diagram cannot offer.",
+      "fileExtension": ".cml",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Chemical Markup Language (CML) schema 3 for molecules; skeletal formula conventions with implicit hydrogens from standard valences; SMILES for reading and writing whole molecules; drawing assistance after structure editors such as ChemDraw, MarvinSketch, JChemPaint and Molsketch.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
@@ -2620,14 +3560,14 @@
     },
     {
       "page": "436be2fd-05b6-812c-be8e-daa9f48264bc",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
       "origin": "gartner/technology-radar",
       "name": "Gartner Technology radar",
       "type": "Diagram",
       "purpose": "Show how far along the curve of the hype each technology is.",
       "description": "The technology radar places every technology a team follows on the curve of the hype: the trigger, the peak of inflated expectations, the trough of disillusionment, the slope of enlightenment and the plateau of productivity. Each one is a point at its place along the curve, so a team sees at a glance which technologies are still promises, which have disappointed and which are ready to rely on.",
       "whySpecialized": "Where a technology is in its life cycle is a position on one curve; a dedicated diagram keeps every technology on that curve, which a list or a generic chart leaves to the reader.",
-      "fileExtension": ".radar.yaml",
+      "fileExtension": ".radar",
       "focusAreas": [
         "Technology assessment"
       ],
@@ -2945,6 +3885,35 @@
       "previousOrigin": null
     },
     {
+      "page": "440be2fd-05b6-8159-a029-d9096c29daf4",
+      "lastEditedTime": "2026-12-24T05:14:20Z",
+      "origin": "github/actions",
+      "name": "GitHub Actions",
+      "type": "Diagram",
+      "purpose": "See and change a GitHub Actions workflow on a canvas: what starts it, its jobs in the order they wait, and their steps.",
+      "description": "GitHub Actions shows one workflow file on a canvas: a card for what starts it, and the jobs in the order they wait for each other, each with its runner and steps. Add events, jobs and steps from the Toolbox, draw a line to let one job wait for another, and drag a step to another place or job. Problems names what GitHub would refuse, at its line, such as a job that waits for one that does not exist. The file stays GitHub's own, and a change rewrites only the lines it is about, so comments stay. An agent can read and change the workflow. The canvas does not start a workflow or show its runs; GitHub does that once the file is pushed.",
+      "whySpecialized": "In the file, the order of the jobs is hidden in lists of names; the canvas draws it, so what runs beside what and what holds up a release is seen at once.",
+      "fileExtension": ".yml",
+      "focusAreas": [
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[The workflow syntax of GitHub Actions](https://docs.github.com/actions/reference/workflows-and-actions/workflow-syntax). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "436be2fd-05b6-8109-a152-c77a1c46bd5f",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "github/spec-kit",
@@ -3145,6 +4114,35 @@
         "notion": null,
         "claude": null,
         "plicea": null
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "43bbe2fd-05b6-8196-ad80-d11840696819",
+      "lastEditedTime": "2026-12-19T23:55:00.000Z",
+      "origin": "mathml/math-notation",
+      "name": "MathML Math Notation Designer",
+      "type": "Designer",
+      "purpose": "Write, derive and lay out mathematics on an infinite canvas, typed as it is said and kept as a MathML file.",
+      "description": "The MathML Math Notation Designer opens a MathML (.mml) file as a sheet of mathematics on an infinite canvas: formula cards anywhere on it, derivations whose steps line up on their equals signs with the reason for each step beside it, cases that branch off a step, frames around cards that belong together, and parts of a formula folded away. A formula is typed as it is said and built up at once: / makes a fraction of what came before, ^ and _ make scripts, a backslash starts a command with completions, words such as sqrt, sum and pi turn into their signs, and Tab cycles a sign through its look-alikes. The arrows move by the layout, into and out of fractions and scripts, and the selection grows to the enclosing term. The Toolbox holds structures, Greek letters, operators, relations and arrows; the Properties show and change a card, a step's formula, linear text and reason, or a single term's colour and variant. Names that are defined are marked where they are used, and a name defined twice, an empty place or an unknown command is named in Problems. Every change is written into the file where it belongs and Undo takes it back, while any other MathML reader still sees a readable table of formulas, and plain MathML from other programs opens as a card. The sheet is shared live through Collaborate, cards and steps can be linked with other items of the solution, and an agent can read the sheet and add cards, steps, branches and reasons.",
+      "whySpecialized": "MathML is verbose XML that nobody writes by hand, and a formula editor shows one formula at a time; a sheet that types formulas as they are spoken, aligns derivations on their relations, branches cases and checks names keeps the reasoning visible as mathematicians write it on paper.",
+      "fileExtension": ".mml",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "MathML 4 Core presentation markup drawn natively by the browser; linear input after UnicodeMath and LaTeX conventions; structural caret movement and keyboard entry after formula editors such as MathType, Word's equation editor, MathQuill and Typora; derivation layout after aligned equation environments of LaTeX.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
@@ -3651,6 +4649,36 @@
         "notion": null,
         "claude": null,
         "plicea": null
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "43bbe2fd-05b6-8107-bf46-eb9d339bb788",
+      "lastEditedTime": "2026-12-20T00:30:00.000Z",
+      "origin": "openmath/math-notation",
+      "name": "OpenMath Designer",
+      "type": "Designer",
+      "purpose": "Write and derive mathematics by its meaning on an infinite canvas, each sign a content dictionary symbol, kept as an OpenMath file.",
+      "description": "The OpenMath Designer opens an OpenMath (.omt) file as a sheet of mathematics on an infinite canvas: formula cards anywhere on it, derivations whose steps line up on their relations with the reason for each step beside it, cases that branch off a step, definitions that other formulas refer to, and frames around cards that belong together. Every operator, function and constant is a symbol of an OpenMath content dictionary, so a formula says what it means and not only how it looks. A formula is typed with the same keyboard as the MathML Math Notation Designer, or written in Popcorn, OpenMath's own linear syntax; the Toolbox holds the symbols of the content dictionaries by subject, and the Properties show and change a card, a step's formula, relation and reason, or a single term, where a variable can be renamed and a term turned into a definition of its own. Unknown symbols, a wrong number of arguments, unresolved or circular references and empty places are named in Problems. Every change is written into the file where it belongs and Undo takes it back, plain OpenMath objects from other programs open as cards, and a formula can be copied as OpenMath JSON or Content MathML. The sheet is shared live through Collaborate, cards and steps can be linked with other items of the solution, and an agent can read the sheet, look up symbols and add cards, steps, branches and definitions.",
+      "whySpecialized": "OpenMath is precise but verbose XML, and formula editors capture how a formula looks rather than what it means; a sheet that types formulas as they are spoken, binds every sign to a content dictionary symbol, checks arity and references, and lays derivations out as they are written on paper keeps both the meaning and the reasoning visible.",
+      "fileExtension": ".omt",
+      "focusAreas": [
+        "Clarity in textual data",
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "OpenMath Standard 2.0 (XML encoding, content dictionaries, OMR structure sharing); Popcorn linear syntax of the OpenMath Society; strict Content MathML as the equivalent export; derivation layout after aligned equation environments of LaTeX; keyboard entry shared with the MathML Math Notation Designer.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
@@ -4537,124 +5565,6 @@
         "notion": null,
         "claude": null,
         "plicea": null
-      },
-      "previousOrigin": null
-    },
-    {
-      "page": "43bbe2fd-05b6-819a-a054-e9fea9c245be",
-      "lastEditedTime": "2026-12-19T00:10:00.000Z",
-      "origin": "cml/structural-formula",
-      "name": "Chemistry Structural Formula Designer",
-      "type": "Designer",
-      "purpose": "Draw and edit the molecules of a Chemical Markup Language file as skeletal structural formulas.",
-      "description": "The Chemistry Structural Formula Designer opens a Chemical Markup Language (.cml) file as the molecules it describes, drawn as a chemist draws them: skeletal formulas with rings, double and triple bonds, wedges, hashes, charges and labelled heteroatoms, each molecule with its title, formula and molar mass under it. Atoms, bonds, rings, functional groups and whole molecules are added from the Toolbox: a click places one, a click on an atom grows a chain, a drag from an atom draws a bond, and keys over an atom or a bond set its element, order and charge. The Properties show and change an atom's element, charge, isotope and hydrogens, a bond's order and stereo, and a molecule's title, with its formula, masses, rings and SMILES. Molecules are cleaned up, flipped and turned, their hydrogens drawn or folded in, and copied as SMILES. Every change is written into the file where it belongs, so the rest of the file stays as it was, and Undo takes it back. An atom with more bonds than its element takes, and anything the file says wrong, is named in Problems. The file is shared live with others through Collaborate, molecules and atoms can be linked with other items of the solution, and an agent can read the molecules and draw or change them, a whole compound from its SMILES.",
-      "whySpecialized": "A CML file is XML that lists atoms with coordinates and bonds by their ids; drawn as a structural formula it is the picture every chemist reads at a glance, and editing that picture with element keys, ring and group templates and valence checks is what text or a generic diagram cannot offer.",
-      "fileExtension": ".cml",
-      "focusAreas": [
-        "Clarity in textual data"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "Chemical Markup Language (CML) schema 3 for molecules; skeletal formula conventions with implicit hydrogens from standard valences; SMILES for reading and writing whole molecules; drawing assistance after structure editors such as ChemDraw, MarvinSketch, JChemPaint and Molsketch.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "⚗️ Prototype"
-      },
-      "previousOrigin": null
-    },
-    {
-      "page": "43bbe2fd-05b6-8196-ad80-d11840696819",
-      "lastEditedTime": "2026-12-19T23:55:00.000Z",
-      "origin": "mathml/math-notation",
-      "name": "MathML Math Notation Designer",
-      "type": "Designer",
-      "purpose": "Write, derive and lay out mathematics on an infinite canvas, typed as it is said and kept as a MathML file.",
-      "description": "The MathML Math Notation Designer opens a MathML (.mml) file as a sheet of mathematics on an infinite canvas: formula cards anywhere on it, derivations whose steps line up on their equals signs with the reason for each step beside it, cases that branch off a step, frames around cards that belong together, and parts of a formula folded away. A formula is typed as it is said and built up at once: / makes a fraction of what came before, ^ and _ make scripts, a backslash starts a command with completions, words such as sqrt, sum and pi turn into their signs, and Tab cycles a sign through its look-alikes. The arrows move by the layout, into and out of fractions and scripts, and the selection grows to the enclosing term. The Toolbox holds structures, Greek letters, operators, relations and arrows; the Properties show and change a card, a step's formula, linear text and reason, or a single term's colour and variant. Names that are defined are marked where they are used, and a name defined twice, an empty place or an unknown command is named in Problems. Every change is written into the file where it belongs and Undo takes it back, while any other MathML reader still sees a readable table of formulas, and plain MathML from other programs opens as a card. The sheet is shared live through Collaborate, cards and steps can be linked with other items of the solution, and an agent can read the sheet and add cards, steps, branches and reasons.",
-      "whySpecialized": "MathML is verbose XML that nobody writes by hand, and a formula editor shows one formula at a time; a sheet that types formulas as they are spoken, aligns derivations on their relations, branches cases and checks names keeps the reasoning visible as mathematicians write it on paper.",
-      "fileExtension": ".mml",
-      "focusAreas": [
-        "Clarity in textual data"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "MathML 4 Core presentation markup drawn natively by the browser; linear input after UnicodeMath and LaTeX conventions; structural caret movement and keyboard entry after formula editors such as MathType, Word's equation editor, MathQuill and Typora; derivation layout after aligned equation environments of LaTeX.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "⚗️ Prototype"
-      },
-      "previousOrigin": null
-    },
-    {
-      "page": "43bbe2fd-05b6-8107-bf46-eb9d339bb788",
-      "lastEditedTime": "2026-12-20T00:30:00.000Z",
-      "origin": "openmath/math-notation",
-      "name": "OpenMath Designer",
-      "type": "Designer",
-      "purpose": "Write and derive mathematics by its meaning on an infinite canvas, each sign a content dictionary symbol, kept as an OpenMath file.",
-      "description": "The OpenMath Designer opens an OpenMath (.omt) file as a sheet of mathematics on an infinite canvas: formula cards anywhere on it, derivations whose steps line up on their relations with the reason for each step beside it, cases that branch off a step, definitions that other formulas refer to, and frames around cards that belong together. Every operator, function and constant is a symbol of an OpenMath content dictionary, so a formula says what it means and not only how it looks. A formula is typed with the same keyboard as the MathML Math Notation Designer, or written in Popcorn, OpenMath's own linear syntax; the Toolbox holds the symbols of the content dictionaries by subject, and the Properties show and change a card, a step's formula, relation and reason, or a single term, where a variable can be renamed and a term turned into a definition of its own. Unknown symbols, a wrong number of arguments, unresolved or circular references and empty places are named in Problems. Every change is written into the file where it belongs and Undo takes it back, plain OpenMath objects from other programs open as cards, and a formula can be copied as OpenMath JSON or Content MathML. The sheet is shared live through Collaborate, cards and steps can be linked with other items of the solution, and an agent can read the sheet, look up symbols and add cards, steps, branches and definitions.",
-      "whySpecialized": "OpenMath is precise but verbose XML, and formula editors capture how a formula looks rather than what it means; a sheet that types formulas as they are spoken, binds every sign to a content dictionary symbol, checks arity and references, and lays derivations out as they are written on paper keeps both the meaning and the reasoning visible.",
-      "fileExtension": ".omt",
-      "focusAreas": [
-        "Clarity in textual data",
-        "Knowledge and semantics"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "OpenMath Standard 2.0 (XML encoding, content dictionaries, OMR structure sharing); Popcorn linear syntax of the OpenMath Society; strict Content MathML as the equivalent export; derivation layout after aligned equation environments of LaTeX; keyboard entry shared with the MathML Math Notation Designer.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "⚗️ Prototype"
-      },
-      "previousOrigin": null
-    },
-    {
-      "page": "43ebe2fd-05b6-81eb-8444-f4932a9565ce",
-      "lastEditedTime": "2026-12-22T10:05:00.000Z",
-      "origin": "adp/document-pdf",
-      "name": "PDF document",
-      "type": "Designer",
-      "purpose": "Read a PDF file in your project and link its sentences and paragraphs with the items they are about.",
-      "description": "PDF document shows a PDF file of your project as it is printed. Mark a sentence, a paragraph or text you select, and link it with any item of the solution, such as a variable of a causal loop diagram or a team; a link icon beside the passage leads there, and the icon on that item leads back to the exact passage. Page through the document, zoom it, search it and copy its text. The PDF file itself is never changed: the passages are kept beside it, each by its own words, and a passage that is no longer in the file, or a file that is missing or cannot be read, is named in Problems. Marks are shared live through Collaborate, and an agent can read the PDF, search it, and mark and link what matters. The pages of a scanned document show, but have no text to mark, and a file that asks for a password does not open.",
-      "whySpecialized": "Policies, standards and reports arrive as PDF files, and what they ask for is spread over their sentences; a PDF reader shows the page but knows nothing of the solution. Linking the sentence itself with the item it is about keeps the source and what follows from it one click apart, in both directions.",
-      "fileExtension": ".pdf.json",
-      "focusAreas": [
-        "Knowledge and semantics",
-        "Clarity in textual data"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "Portable Document Format (ISO 32000), drawn with PDF.js; passages found again by their quoted words, as in the text quote selector of the W3C Web Annotation Data Model. First built in Plicea.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     }
