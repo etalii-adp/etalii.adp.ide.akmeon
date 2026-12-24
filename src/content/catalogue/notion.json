@@ -976,6 +976,156 @@
       "previousOrigin": null
     },
     {
+      "page": "440be2fd-05b6-81dd-a3f5-ca566192f4fb",
+      "lastEditedTime": "2026-12-24T13:37:00Z",
+      "origin": "adp/network-client-grpc",
+      "name": "gRPC Client",
+      "type": "Designer",
+      "purpose": "Call the methods of a gRPC service with messages written as JSON, and hold the answers to checks of your own.",
+      "description": "A gRPC Client holds calls to gRPC services: the service and method, the metadata and the message, which you write as JSON. It learns which methods there are and what their messages look like from the service itself, or from a .proto file you paste in, and starts a message for you. Single calls and streams of messages work alike. Read the answer as JSON with its status and trailers, and let checks on the status, a value or the time it took say whether it is valid. Variables and secrets work as in the REST API Client. An agent can write, send and explain the calls too.",
+      "whySpecialized": "gRPC messages are bytes that no browser or text editor shows; here they are read and written as JSON, with the methods of the service to choose from.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Software delivery",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[gRPC](https://grpc.io) and [Protocol Buffers](https://protobuf.dev). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81f0-9703-e66a0a613d94",
+      "lastEditedTime": "2026-12-24T13:37:00Z",
+      "origin": "adp/network-client-rest",
+      "name": "REST API Client",
+      "type": "Designer",
+      "purpose": "Keep the calls to a REST API beside your project, send them, and see at once whether each answer is what it should be.",
+      "description": "A REST API Client holds a set of requests to web services: their method and address, parameters, headers, cookies, sign-in and body. Send one, or all of them in one go, and read the answer in colour with its status, time, size, headers and cookies. You say what makes an answer valid with checks on the status, a header, a value in the JSON, a JSON schema, the text or the time it took, and every answer is marked valid or not by them. Variables keep an address or a key in one place, and a secret one never reaches the file. The requests are plain text in the project, so they are shared, compared and reviewed like the rest of it. An agent can write, send and explain them too.",
+      "whySpecialized": "A command in a terminal sends a request and forgets it; here the request, what it should answer and what it answered last stay together, for everyone on the project.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Software delivery",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Inspired by [Postman](https://www.postman.com) and [Bruno](https://www.usebruno.com). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81ff-a2e6-fa312414b64f",
+      "lastEditedTime": "2026-12-24T13:37:00Z",
+      "origin": "adp/network-client-tcp",
+      "name": "TCP Client",
+      "type": "Designer",
+      "purpose": "Send lines or bytes to any TCP service, keep them, and see whether what comes back is valid.",
+      "description": "A TCP Client holds what you send to services that speak a protocol of their own over TCP, from an old line protocol to a device on your network: the host and port, with or without TLS, and the messages, in text or in bytes. Send them and read the answer as text or bytes, or stay connected and talk. You say when an answer is complete, and checks on its text, its bytes, its size or the time it took say whether it is valid. Variables and secrets work as in the REST API Client. An agent can write, send and explain the messages too.",
+      "whySpecialized": "A terminal shows what a socket answers once; here the bytes sent, the bytes expected and the bytes heard stay side by side.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Software delivery",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The [Transmission Control Protocol, RFC 9293](https://www.rfc-editor.org/rfc/rfc9293). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-814c-b3fa-d2dd2ea2e895",
+      "lastEditedTime": "2026-12-24T13:37:00Z",
+      "origin": "adp/network-client-udp",
+      "name": "UDP Client",
+      "type": "Designer",
+      "purpose": "Send datagrams to a UDP service such as a time or name server, and hold the answers to checks of your own.",
+      "description": "A UDP Client holds the datagrams you send to services such as time servers, name servers and devices: the host and port, and what is sent, in text or in bytes. Send one and read what comes back as text or as bytes with their place in the message, or keep listening and talk. As UDP itself never says that a message was lost, you say how long to wait, and checks on the bytes, the size, the number of datagrams or the time it took say whether the answer is valid. Variables and secrets work as in the REST API Client. An agent can write, send and explain the datagrams too.",
+      "whySpecialized": "A datagram is a few bytes with a meaning at each place; seeing them in rows, and holding them to a pattern, is what makes them readable.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Software delivery",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The [User Datagram Protocol, RFC 768](https://www.rfc-editor.org/rfc/rfc768). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "440be2fd-05b6-81e1-8993-fc7e3bd7c898",
+      "lastEditedTime": "2026-12-24T13:37:00Z",
+      "origin": "adp/network-client-websockets",
+      "name": "WebSocket Client",
+      "type": "Designer",
+      "purpose": "Keep the conversations you have with a WebSocket service, replay them, and see whether what comes back is valid.",
+      "description": "A WebSocket Client holds the exchanges you have with services that keep a connection open: where to connect, with which headers and protocols, and the messages to send, in text or bytes. Send them in one go and hear what comes back, or stay connected and talk: each message appears in the conversation with the moment it was sent or heard. Checks on the number of messages, their text, a value in their JSON or the time it took say whether an exchange is valid. Variables and secrets work as in the REST API Client. An agent can write, send and explain the exchanges too.",
+      "whySpecialized": "A live connection is hard to look at again; saved exchanges with checks turn it into something you can repeat and compare.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Software delivery",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The [WebSocket Protocol, RFC 6455](https://www.rfc-editor.org/rfc/rfc6455). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "440be2fd-05b6-81b3-b073-cb2d2bfdc2dc",
       "lastEditedTime": "2026-12-24T05:14:20Z",
       "origin": "adp/nodejs-project",

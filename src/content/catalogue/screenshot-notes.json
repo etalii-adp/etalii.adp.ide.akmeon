@@ -448,5 +448,20 @@
   },
   "plicea--claude-project-viewer": {
     "whyItMatters": "The threads of a Claude Code project, newest first, with the conversation of the chosen one beside them, so earlier work can be found, read and continued from within the project it was about."
+  },
+  "plicea--network-client-rest": {
+    "whyItMatters": "Five requests to public energy services, each with a green check: the chosen one is held to a status, two values in its JSON and a time, and its answer below is valid."
+  },
+  "plicea--network-client-websockets": {
+    "whyItMatters": "Two meter events sent over one connection and the two messages that came back, counted and searched by the checks above them."
+  },
+  "plicea--network-client-grpc": {
+    "whyItMatters": "A method that answers with a stream: every message of it is shown as JSON, although bytes went over the line, and the checks hold for the whole."
+  },
+  "plicea--network-client-tcp": {
+    "whyItMatters": "A question in a line protocol from before the web, who runs the domain .energy, and the answer of the registry held to its checks."
+  },
+  "plicea--network-client-udp": {
+    "whyItMatters": "The answer of a name server in rows of bytes, valid because its first bytes match the pattern the check gives."
   }
 }
