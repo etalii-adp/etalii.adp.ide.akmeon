@@ -444,6 +444,15 @@ test.describe('phone width and dark mode', () => {
 	}
 });
 
+test('the Git History page credits Gource before anything else', async ({ page }) => {
+	await page.goto('/tools/adp/git-history/');
+	const first = page.locator('main section').first();
+	await expect(first.getByRole('heading', { level: 2 })).toHaveText('All credit for the idea goes to Gource');
+	await expect(first).toContainText('Andrew Caudwell');
+	await expect(first.locator('a[href="https://gource.io"]')).toHaveText('gource.io');
+	await expect(first.locator('a[href="https://github.com/acaudwell/Gource"]')).toBeVisible();
+});
+
 test.describe('example exports', () => {
 	test('the causal loop tool page links to every flow page, and each one opens and moves (spec 074, FR-039)', async ({ page }) => {
 		const { exampleExports } = await import('../src/data/example-exports.ts');

@@ -4,6 +4,7 @@
 // no list of commits or Notion rows (Peter, 2026-11-29).
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { agentGuides } from '../../data/agent-guides';
+import { credits } from '../../data/credits';
 import { exampleExports } from '../../data/example-exports';
 import AvailabilityTable from './AvailabilityTable.astro';
 import { furtherReading } from '../../data/further-reading';
@@ -27,6 +28,7 @@ const withScreenshots = showsScreenshots(bestState(tool.hosts));
 const screenshots = tool.screenshots.filter((screenshot) => screenshot.publishable);
 const exports = exampleExports[tool.origin] ?? [];
 const agentGuide = agentGuides[tool.origin];
+const credit = credits[tool.origin];
 const areas = tool.focusAreas.map((slug) => focusAreas.find((area) => area.slug === slug)).filter((area) => area !== undefined);
 const kinds = { diagram: 'Diagram', designer: 'Designer', editor: 'Editor' } as const;
 const notDescribed = 'Not described yet.';
@@ -63,6 +65,7 @@ const head = [
 ];
 // "On this page" lists every heading the page shows (amended 2026-09-28); StarlightPage cannot see them itself.
 const headings = [
+	...(credit ? [{ depth: 2, slug: 'credits', text: credit.title }] : []),
 	{ depth: 2, slug: 'availability-heading', text: 'Availability' },
 	{ depth: 2, slug: 'what-it-is-for', text: 'What it is for' },
 	{ depth: 2, slug: 'why-specialized', text: 'Why a specialized view helps' },
@@ -82,6 +85,29 @@ const headings = [
 	<p>
 		{kinds[tool.kind]} · origin tag <code>{tool.origin}</code> · {tool.family}
 	</p>
+
+	{
+		credit && (
+			<section aria-labelledby="credits">
+				<h2 id="credits">{credit.title}</h2>
+				{credit.paragraphs.map((paragraph) => (
+					<p>{paragraph}</p>
+				))}
+				{credit.people && (
+					<p>
+						{credit.people.intro} {new Intl.ListFormat('en-GB').format(credit.people.names)}.
+					</p>
+				)}
+				<ul>
+					{credit.links.map((link) => (
+						<li>
+							<a href={link.href}>{link.title}</a>: {link.about}
+						</li>
+					))}
+				</ul>
+			</section>
+		)
+	}
 
 	<section id="availability" aria-labelledby="availability-heading">
 		<h2 id="availability-heading">Availability</h2>
