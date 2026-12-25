@@ -86,6 +86,7 @@
   "databricks/job",
   "databricks/pipeline",
   "dotnet/dependency-graph",
+  "editor/css",
   "editor/html",
   "editor/json",
   "editor/markdown",

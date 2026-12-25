@@ -463,5 +463,17 @@
   },
   "plicea--network-client-udp": {
     "whyItMatters": "The answer of a name server in rows of bytes, valid because its first bytes match the pattern the check gives."
+  },
+  "plicea--json-file": {
+    "whyItMatters": "A JSON file in Plicea with a mistake underlined where it is and listed in the Problems as it is typed, in the online version too, with nothing installed."
+  },
+  "plicea--yaml-file": {
+    "whyItMatters": "A YAML file in Plicea whose wrong indentation is marked while it is typed, before a program that reads the file trips over it."
+  },
+  "plicea--css-file": {
+    "whyItMatters": "A style sheet in Plicea with a property that does not exist marked with a yellow wave, a mistake a browser would skip without a word."
+  },
+  "plicea--component-tscript": {
+    "whyItMatters": "A TypeScript component in Plicea: its source files and what it gives other parts of the solution in one view, with its type errors listed in the Problems."
   }
 }
