@@ -143,6 +143,17 @@
     "status": "accepted"
   },
   {
+    "file": "code-net-dependencies.png",
+    "origin": null,
+    "expectation": "How the console is put together: Program, the command runner, the four commands around their interface, and the sources and the journal, each interface with the classes that answer for it. Journal is set to file in the options, so the class that keeps nothing is faded; the legend is open in the corner of the canvas.",
+    "document": "Atlas Platform → Applications → Grid Operator Console, as Dependencies",
+    "bytes": 295004,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "code-net-packages.png",
     "origin": "adp/net-packages",
     "expectation": "The NuGet packages of the .NET example after Rider's NuGet window: the bar with Restore, Refresh and Update all, the search, the scope and Prerelease, the packages to update with their newer versions, those installed, and the details of the xUnit runner with its version, its description, its dependencies and the projects below the file.",
@@ -209,6 +220,17 @@
     "status": "accepted"
   },
   {
+    "file": "code-nodejs-dependencies.png",
+    "origin": null,
+    "expectation": "How the outage service is put together: Program, the dashboard, the control room and its rules, and the stores around their interface, of which one shows another a region at a time. Outage store is set to file in the options, so the store in memory is faded.",
+    "document": "Atlas Platform → Applications → Outage Dashboard, as Dependencies",
+    "bytes": 284885,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "code-nodejs-project-structure.png",
     "origin": "adp/nodejs-project-structure",
     "expectation": "The structure of a Node.js project on its canvas: its classes, interfaces, types and functions as UML boxes with their members, linked to each other and to the Repository, Decorator, Strategy, Composite and Observer patterns, a flowchart of what happens to an outage that is reported, two notes, one class selected, and the Toolbox with the types, modules and functions of the project.",
@@ -253,6 +275,17 @@
     "status": "accepted"
   },
   {
+    "file": "code-python-dependencies.png",
+    "origin": null,
+    "expectation": "How the collector is put together: Program, the collector with the client of the head-end system, the store and the landing zone it takes, and the simulated head-end system with its meters. Command is set to demo in the options, the only one that uses all of them.",
+    "document": "Atlas Platform → Applications → Reading collector, as Dependencies",
+    "bytes": 220896,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "code-python-project.png",
     "origin": "adp/python-project",
     "expectation": "A Python project in its designer, with the files of its folder under it in the Explorer: Install, Compile, the program to run, Run and Debug, the tabs of its pages, and on Dependencies the library it takes from the workspace and the packages of the package index, with the row that adds one.",
@@ -280,6 +313,17 @@
     "expectation": "The tests of a Python solution in its Tests view: Run All, Run Failed, Run Chosen and Refresh, the counts, the projects with their files and the tests of each, none of them run yet, and the details of the test chosen.",
     "document": "Atlas Platform → Applications → Load Forecast Studio, as Tests",
     "bytes": 283147,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
+    "file": "code-rust-dependencies.png",
+    "origin": null,
+    "expectation": "How the meter service is put together: Program, the service, the sources of its readings and the tariffs around their traits, and the watch over the usage with the log it writes to. Tariff is set to flat in the options, so the price by day and night is faded.",
+    "document": "Atlas Platform → Applications → Smart Meter Hub, as Dependencies",
+    "bytes": 234972,
     "width": 1600,
     "height": 1000,
     "budgetBytes": 307200,
@@ -330,6 +374,17 @@
     "status": "accepted"
   },
   {
+    "file": "component-tscript.png",
+    "origin": "adp/typescript-component",
+    "expectation": "The canvas of the component with its type error counted at the top, beside the buttons that install and build it, and the error in the Problems.",
+    "document": "Atlas Platform → Components → Live outage map, on the program, with one line of its `projection.ts` made wrong",
+    "bytes": 183480,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
     "file": "component.png",
     "origin": "adp/component",
     "expectation": "The component among the others of the design system, with the files it is kept in: its definition, its code and its styles, and the repository it is linked from in the Properties.",
@@ -346,6 +401,17 @@
     "expectation": "The C# program, highlighted, with its numbered lines.",
     "document": "Atlas Platform → Applications → Grid Operator Console → src → Atlas.ConsoleClient → Program.cs",
     "bytes": 245207,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
+    "file": "css-file.png",
+    "origin": "editor/css",
+    "expectation": "A CSS file as text, highlighted; a property that does not exist underlined with a yellow wave and listed in the Problems as found by CSS.",
+    "document": "Atlas Platform → Documentation → meter-card, made for the image",
+    "bytes": 212406,
     "width": 1600,
     "height": 1000,
     "budgetBytes": 307200,
@@ -489,6 +555,17 @@
     "expectation": "The picture of a substation, a JPEG file, with the rusty transformer framed and the oil under it pointed out; its size, the buttons that turn and mirror it and Save Image As beside the breadcrumbs; the Toolbox with Crop and what is drawn with.",
     "document": "Atlas Platform → Documentation → Substation inspection",
     "bytes": 128206,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
+    "file": "json-file.png",
+    "origin": "editor/json",
+    "expectation": "A JSON file as text, highlighted, with its numbered lines; a trailing comma underlined where it is and listed in the Problems as found by JSON; the status bar names the JSON language.",
+    "document": "Atlas Platform → Documentation → meter-readings, made for the image",
+    "bytes": 211783,
     "width": 1600,
     "height": 1000,
     "budgetBytes": 307200,
@@ -1028,6 +1105,17 @@
     "expectation": "The Wikipedia article on smart grids, filling the document area, with the Reload and Open in Browser symbol buttons beside the breadcrumbs; the URL in the Properties. The machine that takes it must reach en.wikipedia.org.",
     "document": "Atlas Platform → Documentation → Smart grid",
     "bytes": 157094,
+    "width": 1600,
+    "height": 1000,
+    "budgetBytes": 307200,
+    "status": "accepted"
+  },
+  {
+    "file": "yaml-file.png",
+    "origin": "editor/yaml",
+    "expectation": "A YAML file as text, highlighted; a key that is indented wrongly underlined where it is and listed in the Problems as found by YAML.",
+    "document": "Atlas Platform → Documentation → collector-settings, made for the image",
+    "bytes": 164767,
     "width": 1600,
     "height": 1000,
     "budgetBytes": 307200,

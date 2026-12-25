@@ -3210,6 +3210,35 @@
       "previousOrigin": null
     },
     {
+      "page": "441be2fd-05b6-8112-88bd-c2051e61e2d1",
+      "lastEditedTime": "2026-12-25T15:00:00.000Z",
+      "origin": "editor/css",
+      "name": "CSS editor",
+      "type": "Editor",
+      "purpose": "Edit a style sheet with its mistakes marked as you type, and properties and values offered and described.",
+      "description": "The CSS editor opens a style sheet as text, highlighted. What is wrong in it, such as a property that does not exist or a rule that is not closed, is underlined where it is and listed in the Problems while you type. Properties and their values are offered as you type, and resting the pointer on one says what it does. It works wherever Plicea runs, the online version included, with nothing to install.",
+      "whySpecialized": "A style sheet fails silently: a browser skips a property it does not know. An editor that knows CSS marks the mistake where it is made, before the page looks wrong.",
+      "fileExtension": ".css",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "CSS, the W3C's Cascading Style Sheets. Checked by the CSS language service of Visual Studio Code. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "436be2fd-05b6-8187-ba0e-d3396cf354bc",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "editor/html",
@@ -3240,7 +3269,7 @@
     },
     {
       "page": "3f8be2fd-05b6-8145-9b9b-de7ca80eb232",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "lastEditedTime": "2026-12-25T15:00:00.000Z",
       "origin": "editor/json",
       "name": "JSON editor",
       "type": "Editor",
@@ -3261,7 +3290,7 @@
         "thinkrail": null,
         "notion": null,
         "claude": null,
-        "plicea": null
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
@@ -3352,7 +3381,7 @@
     },
     {
       "page": "3f9be2fd-05b6-815a-9783-c72541086c86",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "lastEditedTime": "2026-12-25T15:00:00.000Z",
       "origin": "editor/yaml",
       "name": "YAML editor",
       "type": "Editor",
@@ -3373,7 +3402,7 @@
         "thinkrail": null,
         "notion": null,
         "claude": null,
-        "plicea": null
+        "plicea": "⚗️ Prototype"
       },
       "previousOrigin": null
     },
