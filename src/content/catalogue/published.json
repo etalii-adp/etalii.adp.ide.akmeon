@@ -37,6 +37,7 @@
   "adp/network-client-tcp",
   "adp/network-client-udp",
   "adp/network-client-websockets",
+  "adp/network-snmp",
   "adp/nodejs-project",
   "adp/nodejs-project-structure",
   "adp/nodejs-solution",

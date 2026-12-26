@@ -1126,6 +1126,36 @@
       "previousOrigin": null
     },
     {
+      "page": "442be2fd-05b6-811e-9199-e62b10b39069",
+      "lastEditedTime": "2026-12-26T21:08:00Z",
+      "origin": "adp/network-snmp",
+      "name": "SNMP Devices",
+      "type": "Designer",
+      "purpose": "Watch the devices of a network over SNMP, chart their values, and change their settings after reviewing each change.",
+      "description": "SNMP Devices holds the routers, switches, printers and servers of a network that answer over SNMP: where each one is, how it is spoken to, and which of its values matter. Read a device and see what it is, how long it runs, its interfaces and their traffic, and its values as charts, tables or a tree of objects with their names. A setting is changed in two steps: write down what you want, see it beside what the device says now, and only then apply it. Communities and passwords can be kept as secrets outside the file. Changes to the document can be undone, people can work in it together, and an agent can read devices and prepare changes.",
+      "whySpecialized": "A device answers with long numbers and bare values; names, units, charts and a reviewed change turn them into something you can judge and safely alter.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Software delivery",
+        "Service management"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The [Simple Network Management Protocol, RFC 3411](https://www.rfc-editor.org/rfc/rfc3411) and the [MIB-II objects, RFC 1213](https://www.rfc-editor.org/rfc/rfc1213). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "440be2fd-05b6-81b3-b073-cb2d2bfdc2dc",
       "lastEditedTime": "2026-12-24T05:14:20Z",
       "origin": "adp/nodejs-project",
