@@ -464,6 +464,9 @@
   "plicea--network-client-udp": {
     "whyItMatters": "The answer of a name server in rows of bytes, valid because its first bytes match the pattern the check gives."
   },
+  "plicea--network-snmp": {
+    "whyItMatters": "A switch with a lamp for each interface, and what one of them receives and sends as two lines instead of counters."
+  },
   "plicea--json-file": {
     "whyItMatters": "A JSON file in Plicea with a mistake underlined where it is and listed in the Problems as it is typed, in the online version too, with nothing installed."
   },
