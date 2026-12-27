@@ -358,6 +358,154 @@
       "previousOrigin": null
     },
     {
+      "page": "443be2fd-05b6-812f-ae68-f7831c047568",
+      "lastEditedTime": "2026-12-27T07:45:00Z",
+      "origin": "adp/data-query-cypher",
+      "name": "Cypher query",
+      "type": "Editor",
+      "purpose": "Write a Cypher query of a graph database, checked and completed as you type.",
+      "description": "Cypher query is the editor for the Cypher statements of your solution. A statement that cannot be read and a variable that was never defined are underlined and listed in Problems. Keywords, functions, and the labels, relationship types and properties the text uses elsewhere are offered at the cursor, and resting on a function shows its signature and what it does. People can write a query together, and an agent can read and change it.",
+      "whySpecialized": "A graph query is a pattern of names; an editor that knows its variables, labels and functions catches a wrong one before the database is asked.",
+      "fileExtension": ".cypher",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Cypher manual](https://neo4j.com/docs/cypher-manual/current/). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "443be2fd-05b6-8144-8b4b-fa3d0f2a112d",
+      "lastEditedTime": "2026-12-27T07:45:00Z",
+      "origin": "adp/data-query-graphql",
+      "name": "GraphQL query",
+      "type": "Editor",
+      "purpose": "Write a GraphQL query, checked against your schema and completed from it as you type.",
+      "description": "GraphQL query is the editor for a query, mutation, subscription or schema of your solution. What cannot be read, or asks for what the schema does not have, is underlined and listed in Problems. Fields, arguments, types and the values of an enum are offered at the cursor, and resting on one shows what the schema says of it. People can write a query together, and an agent can read and change it.",
+      "whySpecialized": "Whether a GraphQL query is right depends on a schema kept elsewhere; an editor that reads both finds a wrong field while you type, not when the service answers.",
+      "fileExtension": ".graphql",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Software delivery"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[GraphQL specification](https://spec.graphql.org/). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "443be2fd-05b6-8149-aded-ef5c63d7ff89",
+      "lastEditedTime": "2026-12-27T07:45:00Z",
+      "origin": "adp/data-query-kql",
+      "name": "KQL query",
+      "type": "Editor",
+      "purpose": "Write a Kusto query of logs and telemetry, checked and completed as you type.",
+      "description": "KQL query is the editor for the Kusto queries your solution asks of its logs and telemetry. A query that cannot be read, or names a column or table that is not there, is underlined and listed in Problems. Operators, functions, tables and columns are offered at the cursor, and resting on a column shows its type. People can write a query together, and an agent can read and change it.",
+      "whySpecialized": "A Kusto query is a chain of steps in which each step changes the columns; an editor that follows them knows what may be asked at every step.",
+      "fileExtension": ".kql",
+      "focusAreas": [
+        "Service management",
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Kusto Query Language overview](https://learn.microsoft.com/en-us/kusto/query/). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "443be2fd-05b6-81ce-8e62-f5f9606b2485",
+      "lastEditedTime": "2026-12-27T07:45:00Z",
+      "origin": "adp/data-query-promql",
+      "name": "PromQL query",
+      "type": "Editor",
+      "purpose": "Write a PromQL query of metrics, checked and completed as you type.",
+      "description": "PromQL query is the editor for one query of the metrics of your solution. A query that cannot be read, and a function given what it does not take, are underlined and listed in Problems. Functions, aggregations, the units of a duration, and the metrics and labels the query uses elsewhere are offered at the cursor, and resting on a function shows what it does. People can write a query together, and an agent can read and change it.",
+      "whySpecialized": "PromQL tells a value now from a range of values, and most mistakes confuse the two; an editor that knows what each function takes shows it at once.",
+      "fileExtension": ".promql",
+      "focusAreas": [
+        "Service management",
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Querying Prometheus](https://prometheus.io/docs/prometheus/latest/querying/basics/). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "443be2fd-05b6-81ef-a5cc-c28d48c87f56",
+      "lastEditedTime": "2026-12-27T07:45:00Z",
+      "origin": "adp/data-query-sparql",
+      "name": "SPARQL query editor",
+      "type": "Editor",
+      "purpose": "Write a SPARQL query of linked data, checked and completed as you type.",
+      "description": "SPARQL query editor holds one query or update of linked data. What cannot be read and a prefix that was never declared are underlined and listed in Problems. Keywords with their pattern, the variables of the query and functions are offered at the cursor. Find where a variable is used, and rename it in the whole query. People can write a query together, and an agent can read and change it.",
+      "whySpecialized": "A SPARQL query hangs together by its prefixes and variables; an editor that knows them finds the one that is misspelled, which plain text lets pass.",
+      "fileExtension": ".rq",
+      "focusAreas": [
+        "Knowledge and semantics"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[SPARQL 1.1 Query Language, W3C](https://www.w3.org/TR/sparql11-query/). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-812d-acd0-d97026c19429",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/data-source",
@@ -1509,12 +1657,12 @@
     },
     {
       "page": "437be2fd-05b6-8183-a86f-f7eca27d0c35",
-      "lastEditedTime": "2026-12-18T22:19:09.000Z",
+      "lastEditedTime": "2026-12-27T07:45:00Z",
       "origin": "adp/query",
-      "name": "Query",
+      "name": "SQL query",
       "type": "Editor",
-      "purpose": "Write a SQL query over the project's data, highlighted, kept beside the views and notebooks that use it.",
-      "description": "Query is the editor for one SQL query of your solution, highlighted, with numbered lines. It sits beside the views, notebooks and maps that use it, so the question asked of the data is kept, reviewed and versioned with the answers built on it.",
+      "purpose": "Write a SQL query, checked in its dialect and completed from your schema as you type.",
+      "description": "SQL query is the editor for one SQL query of your solution, in one of eight dialects. A statement its dialect cannot read is underlined and listed in Problems. Tables, columns by their name or alias, functions and keywords are offered at the cursor, and resting on one shows what it is. It sits beside the notebooks and maps that use it, so the question asked of the data is reviewed and versioned with the answers built on it. People can write a query together, and an agent can read and change it.",
       "whySpecialized": "A query is shared by several views and notebooks; keeping it as its own item lets the project show who uses it and keep it in one place.",
       "fileExtension": ".sql",
       "focusAreas": [

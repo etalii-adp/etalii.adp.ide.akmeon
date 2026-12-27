@@ -419,7 +419,7 @@
   },
   {
     "file": "cypher-query.png",
-    "origin": null,
+    "origin": "adp/data-query-cypher",
     "expectation": "The Cypher query, highlighted, with the properties the query uses offered at the cursor.",
     "document": "Atlas Platform → Data analysis → Queries → Customers behind a substation",
     "bytes": 186341,
@@ -529,7 +529,7 @@
   },
   {
     "file": "graphql-query.png",
-    "origin": null,
+    "origin": "adp/data-query-graphql",
     "expectation": "The GraphQL query, highlighted, with the fields of a feeder offered at the cursor, from the schema beside it.",
     "document": "Atlas Platform → Data analysis → Queries → Open outages by region",
     "bytes": 189068,
@@ -628,7 +628,7 @@
   },
   {
     "file": "kql-query.png",
-    "origin": null,
+    "origin": "adp/data-query-kql",
     "expectation": "The KQL query, highlighted, with the columns of the log offered at the cursor, from the schema beside it.",
     "document": "Atlas Platform → Data analysis → Queries → Late pipelines",
     "bytes": 196386,
@@ -848,7 +848,7 @@
   },
   {
     "file": "promql-query.png",
-    "origin": null,
+    "origin": "adp/data-query-promql",
     "expectation": "The PromQL query, highlighted, with metrics and functions offered at the cursor.",
     "document": "Atlas Platform → Data analysis → Queries → Gateway error rate",
     "bytes": 196381,
@@ -1079,7 +1079,7 @@
   },
   {
     "file": "sparql-query.png",
-    "origin": null,
+    "origin": "adp/data-query-sparql",
     "expectation": "The SPARQL query, highlighted, with functions offered at the cursor within its filter.",
     "document": "Atlas Platform → Data analysis → Queries → Overloaded transformers",
     "bytes": 224404,

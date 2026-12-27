@@ -255,7 +255,7 @@
     "whyItMatters": "Open outages drawn on the base map of Utrecht in Plicea, with the districts, feeders and substations as layers switched on beside the map and a filter above it, so a situation is read where it happens."
   },
   "plicea--query": {
-    "whyItMatters": "A SQL query kept as its own item in Plicea, highlighted, so the question asked of the data lives beside the views and notebooks built on it."
+    "whyItMatters": "A SQL query with the columns of the readings and their types offered at the cursor, read from the schema beside it, so nobody has to look up what a table holds."
   },
   "plicea--csharp-file": {
     "whyItMatters": "A C# program opened in the place it has in its application in Plicea, highlighted, next to the designs it implements."
@@ -481,5 +481,20 @@
   },
   "plicea--component-tscript": {
     "whyItMatters": "A TypeScript component in Plicea: its source files and what it gives other parts of the solution in one view, with its type errors listed in the Problems."
+  },
+  "plicea--graphql-query": {
+    "whyItMatters": "The fields of a feeder offered while the query is written, read from the schema beside it, so a query asks only for what the service has."
+  },
+  "plicea--sparql-query": {
+    "whyItMatters": "The variables of a query of linked data and the functions that fit, offered inside its filter, so a condition is made from what the query already knows."
+  },
+  "plicea--cypher-query": {
+    "whyItMatters": "A pattern of a graph with the properties used elsewhere in the query offered at the cursor, so a name is chosen and not remembered."
+  },
+  "plicea--kql-query": {
+    "whyItMatters": "The columns of a log offered at the step of the query where they exist, so a question about late pipelines is written without leaving it to look them up."
+  },
+  "plicea--promql-query": {
+    "whyItMatters": "An error rate written as one expression, with metrics and functions offered together where either may stand."
   }
 }
