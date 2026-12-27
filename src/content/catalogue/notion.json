@@ -4100,7 +4100,7 @@
       "name": "Dependency graph",
       "type": "Diagram",
       "purpose": "Draw named things and what depends on what, freely placed and connected.",
-      "description": "Dependency graph (named nodes and directed depends-on edges, freely placed and freely connected; `.dgr` — ADP's own YAML schema and extension, on the `generic/timeline` model with every time-related aspect removed: authored placement, directed depends-on edges drawn with an arrowhead, one command per edit); `dependency-graph` (specification removed from the tree; in history before `d573ad87`)",
+      "description": "Dependency graph (named nodes and directed depends-on edges, freely placed and freely connected; `.dgr` — ADP's own YAML schema and extension, on the `generic/timeline` model with every time-related aspect removed: authored placement, directed depends-on edges drawn with an arrowhead, one command per edit)",
       "whySpecialized": "Dependencies are about direction and order; a dedicated tool keeps every edge directed and readable, in ADP's own .dgr format.",
       "fileExtension": ".dgr",
       "focusAreas": [
@@ -4190,7 +4190,7 @@
       "name": "Timeline diagram",
       "type": "Diagram",
       "purpose": "Lay out activities as bars along time, on rows, with the connections between them.",
-      "description": "Timeline diagram (left-to-right, elements spanning begin→end on snap-to rows, bezier connections; `.tml` — Timeline Markup Language); `timeline-diagram` (specification removed from the tree; in history before `ece03c36`)",
+      "description": "Timeline diagram (left-to-right, elements spanning begin→end on snap-to rows, bezier connections; `.tml` — Timeline Markup Language)",
       "whySpecialized": "Time is the axis that matters; a dedicated timeline tool snaps elements to rows and dates, which a generic canvas leaves to the eye.",
       "fileExtension": ".tml",
       "focusAreas": [
@@ -4346,7 +4346,7 @@
       ],
       "family": null,
       "subfamily": null,
-      "theory": "[Helm charts guide](https://helm.sh/docs/topics/charts/) · [chart template guide](https://helm.sh/docs/chart_template_guide/) · `helm-charts` (specification removed from the tree; in history before `53f68611`)",
+      "theory": "[Helm charts guide](https://helm.sh/docs/topics/charts/) · [chart template guide](https://helm.sh/docs/chart_template_guide/)",
       "hosts": {
         "standalone": "⚗️ Prototype",
         "desktop": "⚗️ Prototype",
@@ -5175,7 +5175,7 @@
       ],
       "family": null,
       "subfamily": "PlantUML",
-      "theory": "[plantuml.com](https://plantuml.com/) · `plantuml-uml` (specification archived and removed from the tree; in history before `ece03c36`) specifies class and sequence first",
+      "theory": "[plantuml.com](https://plantuml.com/)",
       "hosts": {
         "standalone": "📝 Specified",
         "desktop": null,
@@ -5284,7 +5284,7 @@
       "name": "Causal loop diagram",
       "type": "Diagram",
       "purpose": "Aims to make the feedback structure of a system explicit, with every loop's reinforcing or balancing label checked against its own arrows.",
-      "description": "Causal loop diagram (variables joined by polarised causal links, with the feedback loops they form enumerated and labelled `R` or `B` by arithmetic rather than by assertion; `.cld` — ADP’s own line-oriented text format, adopted after XMILE was rejected for carrying stocks, flows and equations this diagram states none of, and carrying one presentation word of its own, `flipped`, which bows a link’s arc to the other side of its chord where the automatic side crosses something); `causal-loop-diagram` (specification removed from the tree; in history before `53f68611`)",
+      "description": "Causal loop diagram (variables joined by polarised causal links, with the feedback loops they form enumerated and labelled `R` or `B` by arithmetic rather than by assertion; `.cld` — ADP’s own line-oriented text format, adopted after XMILE was rejected for carrying stocks, flows and equations this diagram states none of, and carrying one presentation word of its own, `flipped`, which bows a link’s arc to the other side of its chord where the automatic side crosses something)",
       "whySpecialized": "Whether a loop reinforces or balances follows from the signs on its links; a dedicated tool works every loop's label out instead of trusting a hand-drawn R or B.",
       "fileExtension": ".cld",
       "focusAreas": [
@@ -5753,7 +5753,7 @@
       "name": "OWL ontology",
       "type": "Diagram",
       "purpose": "Explore an OWL 2 ontology's classes, hierarchy and restrictions as a VOWL-style graph.",
-      "description": "OWL 2 ontology (classes, hierarchy, restrictions and axioms in the VOWL vocabulary, asserted-only; an RDF reading over the `w3c/rdf` engine) · `owl-diagram` (specification removed from the tree; in history before `53f68611`)",
+      "description": "OWL 2 ontology (classes, hierarchy, restrictions and axioms in the VOWL vocabulary, asserted-only; an RDF reading over the `w3c/rdf` engine)",
       "whySpecialized": "OWL axioms are dense in Turtle or RDF/XML; the VOWL notation shows classes, properties and restrictions so an ontology can be checked by eye.",
       "fileExtension": null,
       "focusAreas": [
@@ -5821,7 +5821,7 @@
       ],
       "family": null,
       "subfamily": null,
-      "theory": "[W3C SHACL](https://www.w3.org/TR/shacl/) · `shacl-diagram` (specification removed from the tree; in history before `53f68611`)",
+      "theory": "[W3C SHACL](https://www.w3.org/TR/shacl/)",
       "hosts": {
         "standalone": "✅ Implemented",
         "desktop": "✅ Implemented",
@@ -5851,7 +5851,7 @@
       ],
       "family": null,
       "subfamily": null,
-      "theory": "[W3C SKOS reference](https://www.w3.org/TR/skos-reference/) · `skos-diagram` (specification removed from the tree; in history before `53f68611`)",
+      "theory": "[W3C SKOS reference](https://www.w3.org/TR/skos-reference/)",
       "hosts": {
         "standalone": "⚗️ Prototype",
         "desktop": "⚗️ Prototype",
@@ -5872,7 +5872,7 @@
       "name": "SPARQL query",
       "type": "Diagram",
       "purpose": "Read a SPARQL query as the graph pattern it matches, with variables as joins.",
-      "description": "SPARQL query (`.rq`: the basic graph pattern as a node/edge structure with variables as joins, groups as regions, filters and solution modifiers as annotation and frame; read-only). Deliberately a sibling of the `rdf-diagram` family rather than part of it — a query visualizes asking, not modeling, which is this section's whole distinction · `sparql-diagram` (specification removed from the tree; in history before `53f68611`)",
+      "description": "SPARQL query (`.rq`: the basic graph pattern as a node/edge structure with variables as joins, groups as regions, filters and solution modifiers as annotation and frame; read-only). Deliberately a sibling of the `rdf-diagram` family rather than part of it — a query visualizes asking, not modeling, which is this section's whole distinction",
       "whySpecialized": "A basic graph pattern is a shape; drawing it shows at once how variables join and which filters narrow the result.",
       "fileExtension": ".rq",
       "focusAreas": [
@@ -5913,7 +5913,7 @@
       ],
       "family": null,
       "subfamily": null,
-      "theory": "[learnwardleymapping.com](https://learnwardleymapping.com/) · reads and writes the [OnlineWardleyMaps .owm DSL](https://onlinewardleymaps.com/), keeping a map another tool wrote byte-for-byte · `wardley-map` (specification removed from the tree; in history before `ece03c36`)",
+      "theory": "[learnwardleymapping.com](https://learnwardleymapping.com/) · reads and writes the [OnlineWardleyMaps .owm DSL](https://onlinewardleymaps.com/), keeping a map another tool wrote byte-for-byte",
       "hosts": {
         "standalone": "⚗️ Prototype",
         "desktop": "⚗️ Prototype",
