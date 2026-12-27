@@ -1,6 +1,6 @@
 {
   "procedure": "refresh-screenshots",
-  "refreshedAt": "2026-12-27T07:45:37.953Z",
+  "refreshedAt": "2026-12-27T08:28:02.156Z",
   "sourceHeads": {
     "etalii-adp/etalii.adp.ide.eclipse": "44e890050aa435acc31a5797047b152fdcb9b66b",
     "etalii-adp/etalii.adp.ide.intellij": "c724660cb929f5d274d222d70d844565256c7c6e",
@@ -30,7 +30,7 @@
     }
   },
   "config": {
-    "procedures/config/screenshots.json": "0b11e50bdd14ba5a359320bf1ed796cb52bf867454f6f409a218dd47ec2a69d9",
+    "procedures/config/screenshots.json": "d4a01a4a86969b91bd19699caf67f14f9a6c961e7fb500ae724a42179584a4fd",
     "procedures/config/states.json": "cfe8f38759ff6a3a69cd736da6ed6f2c991725e5aa021f00abd0a6a124db125a"
   },
   "files": [
@@ -1689,7 +1689,7 @@
     },
     {
       "path": "plicea/screenshots.json",
-      "sha256": "9170a7cd6b9af7aa4122d8a4e09d241fdb99ee3c9792e79f383c8da51ffdea7a"
+      "sha256": "9bceba1a1c78d12ae8362cf88c3e0f79622856df41f1657037d803bcc3534ae2"
     },
     {
       "path": "standalone/screenshots.json",
