@@ -416,8 +416,11 @@
   "plicea--jupyter-notebook": {
     "whyItMatters": "A forecast error analysis read from top to bottom: the text that explains the measure, the code that works it out, and the table of the hours that are furthest off, beside the queries and data of the same project."
   },
-  "plicea--analysis-view": {
-    "whyItMatters": "The outage heatmap of the Atlas Platform as one item among the other views, with its dashboard and the queries it draws on kept together."
+  "plicea--reporting-rdl": {
+    "whyItMatters": "Where, when and why the power went out on one printed page, with the chart that is selected and what it counts beside it."
+  },
+  "plicea--reporting-jrxml": {
+    "whyItMatters": "The load against its forecast, the peak of each region and the figures behind them on one page, edited as it will print."
   },
   "plicea--component": {
     "whyItMatters": "The card grid of a design system: its definition, its code and its styles as one item, linked from the repository the design system lives in."

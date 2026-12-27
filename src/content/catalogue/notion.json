@@ -180,35 +180,6 @@
       "previousOrigin": null
     },
     {
-      "page": "440be2fd-05b6-8134-a1a0-cac635c55b00",
-      "lastEditedTime": "2026-12-24T05:14:20Z",
-      "origin": "adp/analysis-view",
-      "name": "Analysis view",
-      "type": "Designer",
-      "purpose": "Keep a dashboard of a solution together with the SQL queries its figures and charts come from.",
-      "description": "Analysis view is one item of a solution that holds a dashboard and the queries it shows, as a folder with the dashboard's definition and its SQL. For now it opens as the list of the files it is made of, each of which opens in its own editor.",
-      "whySpecialized": "A figure is only as good as the query behind it; keeping both in one item of the project means neither changes without the other.",
-      "fileExtension": null,
-      "focusAreas": [
-        "Knowledge and semantics"
-      ],
-      "family": null,
-      "subfamily": null,
-      "theory": "First built in Plicea.",
-      "hosts": {
-        "standalone": "⛔ Not planned",
-        "desktop": "⛔ Not planned",
-        "intellij": "⛔ Not planned",
-        "vscode": "⛔ Not planned",
-        "eclipse": "⛔ Not planned",
-        "thinkrail": "⛔ Not planned",
-        "notion": "⛔ Not planned",
-        "claude": "⛔ Not planned",
-        "plicea": "⚗️ Prototype"
-      },
-      "previousOrigin": null
-    },
-    {
       "page": "437be2fd-05b6-817d-b988-c1795d1b51d5",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/area",
@@ -1581,6 +1552,66 @@
       "family": null,
       "subfamily": null,
       "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "443be2fd-05b6-81c2-80ab-ed81fbdb5211",
+      "lastEditedTime": "2026-12-27T07:44:00Z",
+      "origin": "adp/reporting-jrxml",
+      "name": "JRXML Report",
+      "type": "Designer",
+      "purpose": "Turn your data into a report with charts and tables, kept as a JRXML file for JasperReports.",
+      "description": "JRXML Report shows a JasperReports template as the pages it prints, with your data in it, or as its bands with each item once. Draw charts, tables, texts and pictures on the page, group the rows, and set everything in the property grid. The data is a grid you type or paste into, or rows read from a CSV, JSON or XML file beside the report. Files of JasperReports 6 and 7 are both read and written in their own form. Every change is written into the text of the file and can be undone, people can work in the report together, and an agent can read it and add or change its charts and tables. What is wrong in the file is listed in Problems. A query on a database is kept as it is and not run.",
+      "whySpecialized": "A template is made of bands and expressions that only make sense once rows run through them; seeing the filled pages while you edit replaces the round of changing, filling and looking.",
+      "fileExtension": ".jrxml",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[JasperReports Library](https://github.com/Jaspersoft/jasperreports) and its JRXML templates. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "443be2fd-05b6-810c-beae-de36a32ec4eb",
+      "lastEditedTime": "2026-12-27T07:44:00Z",
+      "origin": "adp/reporting-rdl",
+      "name": "RDL Report",
+      "type": "Designer",
+      "purpose": "Turn your data into a report with charts and tables, kept as an RDL file for Reporting Services and Power BI.",
+      "description": "RDL Report shows a report definition as the pages it prints, with your data in it. Draw charts, tables, texts and pictures on the page and set them in the property grid: lines, bars, columns, areas, pies, scatter plots, gauges and more, 29 kinds in all as far as the format has them. The data is a grid you type or paste into, or rows read from a CSV, JSON or XML file beside the report. Every change is written into the text of the file and can be undone, people can work in the report together, and an agent can read it and add or change its charts and tables. What is wrong in the file is listed in Problems. A query on a database is kept as it is and not run.",
+      "whySpecialized": "In a report the figures, the charts and the layout belong together: moving a chart, changing what it counts and seeing the page as it prints happen in one place, while the file stays the one your report server reads.",
+      "fileExtension": ".rdl",
+      "focusAreas": [
+        "Knowledge and semantics",
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Report Definition Language](https://learn.microsoft.com/en-us/sql/reporting-services/reports/report-definition-language-ssrs), Microsoft's published XML format for reports. First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",

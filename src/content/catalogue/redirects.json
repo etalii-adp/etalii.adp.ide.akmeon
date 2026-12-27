@@ -1,5 +1,18 @@
 [
   {
+    "from": "adp/analysis-view",
+    "to": null,
+    "reason": "Plicea replaced it with two report tools: RDL Report (adp/reporting-rdl) and JRXML Report (adp/reporting-jrxml).",
+    "since": "2026-12-27",
+    "source": {
+      "kind": "notion",
+      "page": "440be2fd-05b6-8134-a1a0-cac635c55b00",
+      "revision": "2026-12-24T05:14:20Z",
+      "retrievedAt": "2026-12-24T05:14:21.170Z",
+      "licence": "Apache-2.0"
+    }
+  },
+  {
     "from": "adp/csharp-console-application",
     "to": null,
     "reason": "Plicea opens a C# console application as an ordinary .NET project, so it no longer needs a tool of its own.",
