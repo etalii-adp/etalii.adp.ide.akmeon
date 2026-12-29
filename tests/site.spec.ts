@@ -50,8 +50,9 @@ const pages = htmlFiles(dist)
 // are the slowest tests of the suite by far), and sorted they sit side by side, which put them all in the first of
 // three shards: 293 s against 136 s and 120 s (CI speed analysis, 2026-10-12). So they are spread evenly through
 // the list, ordered by version and then language so that each version's two land apart. ATD's schema browser and its
-// appendix C, which carries DISL, DESL and FBL in ATD, joined them on 2026-10-25: their WCAG checks outran 30 s.
-const slowPage = /^\/(?:(?:disl|did|atd)\/[^/]+\/schema|atd\/[^/]+\/appendix-c-[^/]+)\/$/;
+// appendix C, which carries DISL, DESL and FBL in ATD, joined them on 2026-10-25: their WCAG checks outran 30 s. DESL's and
+// FBL's, of up to 0.8 MB, joined on 2026-12-29: on a busy runner FBL 0.7's and 0.8's outran it too.
+const slowPage = /^\/(?:(?:disl|did|desl|fbl|atd)\/[^/]+\/schema|atd\/[^/]+\/appendix-c-[^/]+)\/$/;
 function spreadSlowPages(addresses: string[]): string[] {
 	const slow = addresses
 		.filter((address) => slowPage.test(address))

@@ -496,5 +496,38 @@
   },
   "plicea--promql-query": {
     "whyItMatters": "An error rate written as one expression, with metrics and functions offered together where either may stand."
+  },
+  "plicea--tension-graph": {
+    "whyItMatters": "What a city wants to know from its meters, with the wishes of every party on the same six values: a red spring shows whose wish is missed, and the count in the middle how many are left out, so the choice is discussed by who pays for it."
+  },
+  "plicea--construction-bim-ifc": {
+    "whyItMatters": "The plan of a floor beside the whole building in 3D, with the measures of the chosen window in the Properties, some of them following a parameter, so a height is changed in one place."
+  },
+  "plicea--code-net-dependencies": {
+    "whyItMatters": "A console program drawn as what takes what, each interface beside the classes that answer for it; with the journal set to a file, the class that keeps nothing fades, so only what is used stands out."
+  },
+  "plicea--code-nodejs-dependencies": {
+    "whyItMatters": "An outage service from its start to its stores, with the store in memory faded because the option is set to a file, so it shows which class really answers for the interface."
+  },
+  "plicea--code-python-dependencies": {
+    "whyItMatters": "A collector of meter readings with everything it is given: the client, the store and the landing zone, so what a command really uses is seen without following the calls."
+  },
+  "plicea--code-rust-dependencies": {
+    "whyItMatters": "A meter service with its traits and the structs that answer for them; the tariff that is not chosen is faded, so one picture tells what this program runs with."
+  },
+  "plicea--scene-usd": {
+    "whyItMatters": "A substation put together from many model files, with a drone selected in the middle of its flight and its keys on the time bar, so the scene is changed where it is seen."
+  },
+  "plicea--scene-usd-binary": {
+    "whyItMatters": "A switchgear cabinet from a USD package, with its parts in the outline and what the door holds in the Properties, so a file that no text editor can show is looked into."
+  },
+  "plicea--scene-gltf": {
+    "whyItMatters": "A cooling fan with its rotor turning, its two nodes in the outline and the rotor in the Properties, so a model that is numbers in a text file is seen at work."
+  },
+  "plicea--scene-glb": {
+    "whyItMatters": "A transformer with its four materials in a list and the colour, metal and roughness of one in the Properties, so a material is changed without a modelling program."
+  },
+  "plicea--scene-story": {
+    "whyItMatters": "The second shot of a morning round: the transformer through the camera of the shot, with smoke over its cooling and a caption, so a scene explains itself in order."
   }
 }

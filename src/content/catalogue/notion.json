@@ -209,6 +209,36 @@
       "previousOrigin": null
     },
     {
+      "page": "445be2fd-05b6-81c0-9215-f474a4e39319",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/bim-model",
+      "name": "BIM model",
+      "type": "Designer",
+      "purpose": "Model a building in plan and in 3D, with measures that follow parameters, kept in one open IFC file.",
+      "description": "BIM model shows a building information model as a floor plan per storey with the whole building in 3D beside it. Draw walls, doors, windows, slabs, rooms, roofs, stairs and furniture on the plan; walls join at their corners, and a door stays in its wall when the wall moves. A measure is a number or a formula: change a parameter such as the floor height once, and everything that follows it changes with it. Elements have types, materials and property sets. The file is IFC, as `.ifc` or `.ifcxml`, and what you did not change is written back as it was, whichever program wrote it. What is wrong in it is listed in Problems. People can work on it together, and an agent can read, build and change the model.",
+      "whySpecialized": "In a building one height decides a hundred measures; a tool that knows storeys, walls and openings carries a change through, where a drawing leaves you to find them all.",
+      "fileExtension": ".ifc, .ifcxml",
+      "focusAreas": [
+        "Clarity in textual data",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Industry Foundation Classes](https://technical.buildingsmart.org/standards/ifc/), buildingSMART's open standard for building models (ISO 16739-1). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "436be2fd-05b6-8139-a92a-d0913cc18b8a",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/cascading-dependency-graph",
@@ -949,6 +979,36 @@
       "previousOrigin": null
     },
     {
+      "page": "445be2fd-05b6-8165-8316-c65ef6cb3582",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/net-dependencies",
+      "name": ".NET C# dependencies",
+      "type": "Diagram",
+      "purpose": "See how a C# program is put together with dependency injection: what takes what, and what is never used together.",
+      "description": ".NET C# dependencies draws how a program is composed, from where it starts down: which class answers for which interface, and what each takes by its constructor, a property or a field. Look at it by interfaces, by classes or by both. Choose what the program itself chooses, such as a setting it switches on, and what is not in use then is dimmed. Each class says how long it lives, as far as the code says so. Something that does not fit is listed in Problems, such as classes that need each other in a circle. Double-click a card to open its file. The source is read and never run, on your own computer; what was read is kept beside the code, so the online version shows it too. An agent can explain how the program is composed and arrange the diagram. It follows Microsoft's container, Autofac, and programs that make their classes by hand.",
+      "whySpecialized": "Which class really answers for an interface is decided far from where it is used; one diagram shows it for the setting you choose, and what is never used together.",
+      "fileExtension": ".dependencies.adp",
+      "focusAreas": [
+        "Software delivery",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html), Martin Fowler, 2004, and [dependency injection in .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "440be2fd-05b6-81e7-b6b5-c26b8fba8b79",
       "lastEditedTime": "2026-12-24T05:14:20Z",
       "origin": "adp/net-packages",
@@ -1275,6 +1335,36 @@
       "previousOrigin": null
     },
     {
+      "page": "445be2fd-05b6-81cc-a76a-cc082fb718da",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/nodejs-dependencies",
+      "name": "TypeScript dependencies",
+      "type": "Diagram",
+      "purpose": "See how a TypeScript program is put together with dependency injection: what takes what, and what is never used together.",
+      "description": "TypeScript dependencies draws how a program is composed, from where it starts down: which class answers for which interface, and what each takes by its constructor or a property. Look at it by interfaces, by classes or by both. Choose what the program itself chooses, such as a setting it switches on, and what is not in use then is dimmed. Each class says how long it lives, as far as the code says so. Something that does not fit is listed in Problems, such as classes that need each other in a circle. Double-click a card to open its file. The source is read and never run, on your own computer; what was read is kept beside the code, so the online version shows it too. An agent can explain how the program is composed and arrange the diagram. It follows NestJS, tsyringe and InversifyJS, and programs that make their classes by hand. JavaScript is read as well, without the interfaces it does not have.",
+      "whySpecialized": "Interfaces are gone when TypeScript runs, so no running program tells which class answered for one; the diagram reads it from the source, for each setting.",
+      "fileExtension": ".dependencies.adp",
+      "focusAreas": [
+        "Software delivery",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html), Martin Fowler, 2004. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "440be2fd-05b6-81b3-b073-cb2d2bfdc2dc",
       "lastEditedTime": "2026-12-24T05:14:20Z",
       "origin": "adp/nodejs-project",
@@ -1540,6 +1630,36 @@
       "previousOrigin": null
     },
     {
+      "page": "445be2fd-05b6-8141-b5fe-fe874d834d59",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/python-dependencies",
+      "name": "Python dependencies",
+      "type": "Diagram",
+      "purpose": "See how a Python program is put together with dependency injection: what takes what, and what is never used together.",
+      "description": "Python dependencies draws how a program is composed, from where it starts down: which class answers for which protocol or abstract class, and what each takes by its constructor or a property. Look at it by protocols, by classes or by both. Choose what the program itself chooses, such as a setting it switches on, and what is not in use then is dimmed. Each class says how long it lives, as far as the code says so. Something that does not fit is listed in Problems, such as classes that need each other in a circle. Double-click a card to open its file. The source is read and never run, on your own computer; what was read is kept beside the code, so the online version shows it too. An agent can explain how the program is composed and arrange the diagram. It follows FastAPI, dependency-injector and injector, and programs that make their classes by hand.",
+      "whySpecialized": "In Python a class answers for a protocol without naming it, so a search for the name finds nothing; the diagram shows which class is really passed in.",
+      "fileExtension": ".dependencies.adp",
+      "focusAreas": [
+        "Software delivery",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html), Martin Fowler, 2004, and [PEP 544, Protocols](https://peps.python.org/pep-0544/). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "437be2fd-05b6-81ec-a8dc-d4a22fde27bd",
       "lastEditedTime": "2026-12-18T22:19:09.000Z",
       "origin": "adp/python-file",
@@ -1774,6 +1894,36 @@
       "previousOrigin": null
     },
     {
+      "page": "445be2fd-05b6-81a9-bab7-f77999a04342",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/rust-dependencies",
+      "name": "Rust dependencies",
+      "type": "Diagram",
+      "purpose": "See how a Rust program is put together: which struct answers for which trait, what takes what, and what is never used together.",
+      "description": "Rust dependencies draws how a program is composed, from its `main` down through the crates of the workspace: which struct answers for which trait, and what each takes by a parameter of `new` or as a field. Look at it by traits, by structs or by both. Choose what the program itself chooses, such as a setting it switches on, and what is not in use then is dimmed. Each struct says how long it lives, as far as the code says so. Something that does not fit is listed in Problems, such as structs that need each other in a circle. Double-click a card to open its file. The source is read and never run, on your own computer; what was read is kept beside the code, so the online version shows it too. An agent can explain how the program is composed and arrange the diagram. It follows structs passed on as they are, by reference, or in a `Box`, an `Rc` or an `Arc`.",
+      "whySpecialized": "Rust programs are wired by hand, through generics and trait objects spread over crates; one diagram shows what `main` really puts together.",
+      "fileExtension": ".dependencies.adp",
+      "focusAreas": [
+        "Software delivery",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html), Martin Fowler, 2004. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
       "page": "440be2fd-05b6-816d-af5b-d5c7f00fd9d0",
       "lastEditedTime": "2026-12-24T05:14:20Z",
       "origin": "adp/rust-file",
@@ -1906,6 +2056,151 @@
       "family": null,
       "subfamily": null,
       "theory": "cargo test, shown after the test runner of JetBrains RustRover, with test names after cargo-nextest. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "445be2fd-05b6-814d-9033-eb62a7985d62",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/scene-glb",
+      "name": "GLB model",
+      "type": "Designer",
+      "purpose": "See a GLB model in 3D and change its nodes and materials inside its one binary file.",
+      "description": "GLB model shows a `.glb` file, a glTF model in one binary file, in 3D. Walk through its nodes, meshes, materials, pictures and animations in the outline, move, turn and scale nodes with handles or by typing numbers, and play its animations. Change a material's colour, metal, roughness and glow, and add, copy or remove nodes and materials. A change is written into the file itself, and its shapes and pictures stay byte for byte as they were. What is wrong in the file is listed in Problems. People can work on it together, and an agent can read and change the model.",
+      "whySpecialized": "A GLB file is closed to a text editor, so a small change, such as the colour of one material, usually means a round trip through a modelling program; here it is made in the file.",
+      "fileExtension": ".glb",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The [glTF 2.0 specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) of the Khronos Group, which defines the GLB container. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "445be2fd-05b6-81b6-9bb9-c1249896779b",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/scene-gltf",
+      "name": "glTF model",
+      "type": "Designer",
+      "purpose": "See a glTF model in 3D and change its nodes, materials and pictures, while its file stays readable JSON.",
+      "description": "glTF model shows a `.gltf` file in 3D with the buffers and pictures it names. Walk through its nodes, meshes, materials, pictures and animations in the outline, move, turn and scale nodes with handles or by typing numbers, and play its animations. Change a material's colour, metal, roughness and glow, and give it pictures from files beside the model. Nodes and materials can be added, copied and removed; the shapes of a mesh are shown and not changed. The file can be opened as text at any time, and what is wrong in it is listed in Problems on its line. People can work on it together, and an agent can read and change the model.",
+      "whySpecialized": "In a glTF file everything points at everything else by number; an outline beside the model shows which material is on which part and lets you change it where you see it.",
+      "fileExtension": ".gltf",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The [glTF 2.0 specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) of the Khronos Group. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "445be2fd-05b6-8136-bc88-f2e5a5936674",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/scene-story",
+      "name": "Scene story",
+      "type": "Designer",
+      "purpose": "Tell the story of a 3D scene: shots through its cameras, what a click does, and effects such as smoke.",
+      "description": "Scene story lays out what a person is shown of a USD scene and in which order. Each shot is seen through a camera of the scene for some seconds, with a caption, while the scene stands still or moves. Say what a click on a part of the scene does: go to a shot, or say a text. Draw effects on the scene, such as smoke, sparks, a glow or a pulse on the ground. Play the story on the time bar or drag through it. The story is a file of its own that never changes the scene, so one scene can have several: a tour for visitors, a morning round, an incident played back. What no longer fits the scene is listed in Problems. People can work on it together, and an agent can read and change the story.",
+      "whySpecialized": "A 3D scene leaves a visitor to find the way alone; shots, captions and clicks turn the same scene into something you can show and explain.",
+      "fileExtension": ".adp",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Storyboards from film, on a scene in [OpenUSD](https://openusd.org/release/intro.html). First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "445be2fd-05b6-81c3-a8e4-e4cf3c053769",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/scene-usd",
+      "name": "USD scene",
+      "type": "Designer",
+      "purpose": "See and change a 3D scene made of many files, from its USD text file.",
+      "description": "USD scene opens a Universal Scene Description file as the 3D scene it describes, with every glTF, GLB and USD file it refers to in its place. Walk through its prims and materials in the outline; add shapes, cameras, lights, materials and model files from the Toolbox; and move, turn and scale them with handles or by typing numbers. Set keys on the time bar to make something move, look through the cameras, and try out the physics without writing anything to the file. A change touches only the lines it is about, so comments and layout stay as you wrote them. What is wrong in the file, such as a model that is not there, is listed in Problems on its line. People can work on it together, and an agent can read and change the scene.",
+      "whySpecialized": "A scene is spread over many files that refer to each other; the text shows the references and the viewport shows what they add up to, and here both are the same document.",
+      "fileExtension": ".usda",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "[OpenUSD](https://openusd.org/release/intro.html), the open format for scenes made of many layers and files. First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "445be2fd-05b6-812b-acc4-f99da7408374",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/scene-usd-binary",
+      "name": "USD scene (binary)",
+      "type": "Designer",
+      "purpose": "Look into a binary USD scene or package in 3D: its prims, materials, movement and the files it holds.",
+      "description": "USD scene (binary) shows a USD package (`.usdz`) or crate file (`.usdc`) in 3D. Turn and move the view, walk through its prims and materials in the outline, read what each prim holds in the Properties, and play what moves over time. Of a package it also lists the files inside. What is wrong is listed in Problems, such as a package whose files are not placed as the format asks. The file is only looked at and never changed; a scene that is to be changed is kept as text and opens in USD scene. People can look at it together, and an agent can read the scene.",
+      "whySpecialized": "A binary scene says nothing in a text editor; seeing it in 3D beside its prims and properties tells you what you were sent before you use it.",
+      "fileExtension": ".usdz, .usdc, .usd",
+      "focusAreas": [
+        "Clarity in textual data"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "The [USDZ file format specification](https://openusd.org/release/spec_usdz.html). First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
@@ -2084,6 +2379,36 @@
       "family": null,
       "subfamily": null,
       "theory": "First built in Plicea.",
+      "hosts": {
+        "standalone": "⛔ Not planned",
+        "desktop": "⛔ Not planned",
+        "intellij": "⛔ Not planned",
+        "vscode": "⛔ Not planned",
+        "eclipse": "⛔ Not planned",
+        "thinkrail": "⛔ Not planned",
+        "notion": "⛔ Not planned",
+        "claude": "⛔ Not planned",
+        "plicea": "⚗️ Prototype"
+      },
+      "previousOrigin": null
+    },
+    {
+      "page": "445be2fd-05b6-818c-af69-d8a38f900161",
+      "lastEditedTime": "2026-12-29T13:35:00Z",
+      "origin": "adp/tension-graph",
+      "name": "Tension Graph",
+      "type": "Diagram",
+      "purpose": "Show what people want of the same values, how far each is from what they can live with, and who is left out.",
+      "description": "Tension Graph is a wheel for questions that have no setting everybody can live with. Its spokes are the values that can be set; around them stand the parties with a stake in them and the needs of the situation that nobody speaks for. Drag a party to a value to say where it wants it, how much room it gives, how strongly and why. Drag a knob to decide a value and see at once who that satisfies and who it leaves out. Keep attempts and compare them, or let the graph move, so that whoever is worst off pulls hardest. It never names a best setting: it shows who a setting leaves out, and leaves the choice to you. Values and parties can be linked with items of other documents, people can work in it together, and an agent can change it and try settings.",
+      "whySpecialized": "A list of pros and cons hides that every choice shifts the burden to someone else; a wheel where all wishes pull at the same values shows it while you turn a knob.",
+      "fileExtension": ".tg",
+      "focusAreas": [
+        "Psychological and societal insights",
+        "Systems and strategy"
+      ],
+      "family": null,
+      "subfamily": null,
+      "theory": "Wicked problems, from [Dilemmas in a General Theory of Planning](https://doi.org/10.1007/BF01405730), Rittel and Webber, 1973. First built in Plicea.",
       "hosts": {
         "standalone": "⛔ Not planned",
         "desktop": "⛔ Not planned",
