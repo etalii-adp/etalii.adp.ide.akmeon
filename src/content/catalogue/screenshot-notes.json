@@ -347,22 +347,43 @@
   "plicea--code-net-solution": {
     "whyItMatters": "The Grid Loss Explorer of the Atlas Platform: its class library, its Windows Forms and WPF applications and its tests in their solution folders, with the startup project below them, so the whole solution is changed without touching its XML."
   },
+  "plicea--code-dotnet-solution": {
+    "whyItMatters": "The Grid Loss Explorer of the Atlas Platform: its class library, its Windows Forms and WPF applications and its tests in their solution folders, with the startup project below them, so the whole solution is changed without touching its XML."
+  },
   "plicea--code-net-run-configurations": {
+    "whyItMatters": "Everything that can be started, in one list as Rider shows it: what ran last, then the builds, the tests and the applications of the solution under their headings, each with Run and Debug."
+  },
+  "plicea--code-dotnet-run-configurations": {
     "whyItMatters": "Everything that can be started, in one list as Rider shows it: what ran last, then the builds, the tests and the applications of the solution under their headings, each with Run and Debug."
   },
   "plicea--code-net-project": {
     "whyItMatters": "The project of a WPF application: what it is built as, the framework it targets and its use of WPF are fields to choose, with the files of the project beside them in the Explorer."
   },
+  "plicea--code-dotnet-project": {
+    "whyItMatters": "The project of a WPF application: what it is built as, the framework it targets and its use of WPF are fields to choose, with the files of the project beside them in the Explorer."
+  },
   "plicea--code-net-packages": {
+    "whyItMatters": "The packages of the Grid Loss Explorer: those with a newer version stand first, and beside the chosen one its description, its dependencies and the projects that use it show what an update reaches."
+  },
+  "plicea--code-dotnet-packages": {
     "whyItMatters": "The packages of the Grid Loss Explorer: those with a newer version stand first, and beside the chosen one its description, its dependencies and the projects that use it show what an update reaches."
   },
   "plicea--code-net-project-structure": {
     "whyItMatters": "The types of a class library that works out grid losses, drawn as UML boxes that follow the C# source, and linked to the Observer, Strategy, Decorator and Template Method patterns they play a part in."
   },
+  "plicea--code-dotnet-project-structure": {
+    "whyItMatters": "The types of a class library that works out grid losses, drawn as UML boxes that follow the C# source, and linked to the Observer, Strategy, Decorator and Template Method patterns they play a part in."
+  },
   "plicea--code-net-tests-xunit": {
     "whyItMatters": "The xUnit tests of the Grid Loss Explorer listed by class before anything is built: each fact and theory by its name, with the buttons that run all, those that failed or those that are chosen."
   },
+  "plicea--code-dotnet-tests-xunit": {
+    "whyItMatters": "The xUnit tests of the Grid Loss Explorer listed by class before anything is built: each fact and theory by its name, with the buttons that run all, those that failed or those that are chosen."
+  },
   "plicea--code-net-analysis-sonar": {
+    "whyItMatters": "One report over a .NET solution: the quality gate, the files as a heat map coloured by their findings, what to do first, and how it went over the last analyses, so it is clear where to start."
+  },
+  "plicea--code-dotnet-analysis-sonar": {
     "whyItMatters": "One report over a .NET solution: the quality gate, the files as a heat map coloured by their findings, what to do first, and how it went over the last analyses, so it is clear where to start."
   },
   "plicea--code-nodejs-solution": {
@@ -482,6 +503,9 @@
   "plicea--component-tscript": {
     "whyItMatters": "A TypeScript component in Plicea: its source files and what it gives other parts of the solution in one view, with its type errors listed in the Problems."
   },
+  "plicea--component-typescript": {
+    "whyItMatters": "A TypeScript component in Plicea: its source files and what it gives other parts of the solution in one view, with its type errors listed in the Problems."
+  },
   "plicea--graphql-query": {
     "whyItMatters": "The fields of a feeder offered while the query is written, read from the schema beside it, so a query asks only for what the service has."
   },
@@ -504,6 +528,9 @@
     "whyItMatters": "The plan of a floor beside the whole building in 3D, with the measures of the chosen window in the Properties, some of them following a parameter, so a height is changed in one place."
   },
   "plicea--code-net-dependencies": {
+    "whyItMatters": "A console program drawn as what takes what, each interface beside the classes that answer for it; with the journal set to a file, the class that keeps nothing fades, so only what is used stands out."
+  },
+  "plicea--code-dotnet-dependencies": {
     "whyItMatters": "A console program drawn as what takes what, each interface beside the classes that answer for it; with the journal set to a file, the class that keeps nothing fades, so only what is used stands out."
   },
   "plicea--code-nodejs-dependencies": {
